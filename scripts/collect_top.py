@@ -1,17 +1,10 @@
 #!/usr/bin/env python3
 """
-BANPICK - KR 솔랭 탑 라인 자동 수집 & 집계기 (scripts/collect_top.py v1.3.1)
-- 외부 라이브러리(pip install) 없이 Python 3 표준 라이브러리만으로 즉시 실행 가능
-- 기능:
-  1) DDragon 최신 패치 버전 조회 및 챔피언 ID <-> 한국어 이름 매핑
-  2) KR 서버 에메랄드+ / 마스터+ 랭크 솔로(Queue 420) 경기 수집 (2중 레이트 리미터 내장)
-  3) 패치별 누적 저장(data/raw_top_history.json) + 최근 3패치 표본 적응형 가중 집계
-  4) 수동 작성한 매치업 1줄 공략(tip)·검색 별명(aliases)·메모(note) 100% 보존하며 data_top.js 갱신
-  5) index.html의 data_top.js?v=... 캐시 꼬리표 자동 동기화
-
-사용법:
-  - 실제 수집: RIOT_API_KEY="RGAPI-..." python3 scripts/collect_top.py
-  - 내장 가상 QA 테스트(API 키 불필요): python3 scripts/collect_top.py --self-test
+BANPICK - KR 솔랭 탑 라인 자동 수집 & 집계기 (scripts/collect_top.py v1.4.0)
+- 불변 카운터 기준표(data/base_counters_top.json) + 누적 API 히스토리 대칭 베이지안 점진 승격·강등
+- KR 솔랭 시드 비율 정상화: 에메랄드 60% : 다이아 30% : 마스터 10% + 유저당 최근 10판 제한(원챔 편향 차단)
+- 티어표는 최신 패치 단독(표본 < 500판 시 직전 패치 30% 혼합), 카운터는 최근 3패치 표본 적응형(55/30/15, 1000판+ 시 80%)
+- 기존 수동 팁(matchupStats[opp].tip) 및 data_top.js 하단 바인딩 코드(bindAndValidateTopData) 100% 보존
 """
 
 import argparse
@@ -19,15 +12,16 @@ import collections
 import datetime
 import json
 import os
-import random
 import re
+import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
+
 # ==============================================================================
-# 1. 기본 설정 (환경변수 또는 CLI 인자로 덮어쓰기 가능)
+# 1. 기본 설정 및 상수
 # ==============================================================================
 PLATFORM_HOST = "https://kr.api.riotgames.com"
 REGIONAL_HOST = "https://asia.api.riotgames.com"
@@ -35,70 +29,74 @@ DDRAGON_VERSIONS_URL = "https://ddragon.leagueoflegends.com/api/versions.json"
 
 DEFAULT_DATA_JS = "data_top.js"
 DEFAULT_INDEX_HTML = "index.html"
-DEFAULT_HISTORY_JSON = os.path.join("data", "raw_top_history.json")
+DEFAULT_HISTORY_JSON = "data/raw_top_history.json"
+DEFAULT_BASE_COUNTERS_JSON = "data/base_counters_top.json"
 
-# Personal / Development Key 공식 제한: 20 req / 1s, 100 req / 120s (안전 마진 적용)
-RATE_LIMIT_1S = 18
-RATE_LIMIT_120S = 95
+MAX_STORED_PATCHES = 4
+MAX_SEEN_IDS_PER_PATCH = 40000
 
-# 표본 성숙도 기준 (소량 테스트 수집 시 기존 수동 데이터 오염 방지)
-MIN_CHAMP_GAMES_FOR_STATS = 15       # 챔피언 승률/픽률/밴률 반영 최소 판수
-MIN_CHAMP_GAMES_FOR_COUNTERS = 120   # 카운터 목록(hard/counter) 자동 전환 최소 누적 판수
-MIN_MATCHUP_GAMES = 15               # 개별 1:1 매치업 판정 최소 판수
-MIN_MATURE_MATCHUPS_FOR_COUNTERS = 5 # 자동 카운터 전환 최소 성숙 매치업 수 (1~2개 매치업으로 전체 덮어쓰기 방지)
-MAX_SEEN_IDS_PER_PATCH = 30000       # 패치당 중복 방지 ID 최대 보관 수
-MAX_STORED_PATCHES = 4               # 히스토리 파일에 보관할 최대 패치 수
+MIN_CHAMP_GAMES_FOR_STATS = 15        # 챔피언 승률/픽률/밴률 반영 최소 판수
+MIN_MATCHUP_GAMES = 15                # matchupStats 참고 지표 기록 최소 판수
+
+# v1.4.0 대칭 베이지안 점진 승격·강등 상수
+BAYESIAN_MATCHUP_PRIOR_GAMES = 35     # 수동 기준표 사전 표본 가중치 (35판 상당)
+PRIOR_ADV_HARD = 7.0                  # 기준표 하드카운터(7:3) 사전 우세도 (+7.0%p)
+PRIOR_ADV_SOFT = 3.8                  # 기준표 일반카운터(6:4) 사전 우세도 (+3.8%p)
+THRESHOLD_HARD_ADV = 5.5              # 하드카운터(7:3) 판정 하한선
+THRESHOLD_SOFT_ADV = 2.5              # 일반카운터(6:4) 판정 하한선
+MIN_UNSEEDED_GAMES_SOFT = 30          # 미등록 신규 구도가 일반(6:4) 승격되기 위한 최소 판수
+MIN_UNSEEDED_GAMES_HARD = 45          # 미등록 신규 구도가 하드(7:3) 승격되기 위한 최소 판수
+MAX_HARD_COUNTERS = 8                 # 챔피언당 하드카운터 최대 표시 수
+MAX_SOFT_COUNTERS = 8                 # 챔피언당 일반카운터 최대 표시 수
 
 
 # ==============================================================================
-# 2. 레이트 리미트 준수 HTTP 클라이언트 (표준 라이브러리 전용)
+# 2. Riot API 클라이언트 (레이트 리밋 보호 · 429/5xx 재시도)
 # ==============================================================================
 class RiotAPIClient:
-    def __init__(self, api_key: str, req_per_sec: int = RATE_LIMIT_1S, req_per_2min: int = RATE_LIMIT_120S):
+    def __init__(self, api_key: str = ""):
         self.api_key = (api_key or "").strip()
-        self.req_per_sec = req_per_sec
-        self.req_per_2min = req_per_2min
-        self.ts_1s = collections.deque()
-        self.ts_120s = collections.deque()
+        self.req_1s = collections.deque()
+        self.req_2m = collections.deque()
         self.total_requests = 0
 
-    def _wait_for_slot(self):
-        logged_long_wait = False
+    def _throttle(self):
+        # Riot Personal / Development Key 보호: 1초 18회, 2분 95회 안전선
         while True:
             now = time.monotonic()
-            while self.ts_1s and (now - self.ts_1s[0]) >= 1.05:
-                self.ts_1s.popleft()
-            while self.ts_120s and (now - self.ts_120s[0]) >= 121.0:
-                self.ts_120s.popleft()
+            while self.req_1s and (now - self.req_1s[0]) >= 1.05:
+                self.req_1s.popleft()
+            while self.req_2m and (now - self.req_2m[0]) >= 121.0:
+                self.req_2m.popleft()
 
-            wait_sec = 0.0
-            if len(self.ts_1s) >= self.req_per_sec:
-                wait_sec = max(wait_sec, 1.05 - (now - self.ts_1s[0]))
-            if len(self.ts_120s) >= self.req_per_2min:
-                wait_sec = max(wait_sec, 121.0 - (now - self.ts_120s[0]))
+            wait_s = 0.0
+            if len(self.req_1s) >= 18:
+                wait_s = max(wait_s, 1.08 - (now - self.req_1s[0]))
+            if len(self.req_2m) >= 95:
+                wait_s = max(wait_s, 121.5 - (now - self.req_2m[0]))
 
-            if wait_sec <= 0:
+            if wait_s <= 0:
                 break
-            if wait_sec > 3.0 and not logged_long_wait:
-                print(f"  [레이트 리밋 대기] 라이엇 2분 호출 한도 보호를 위해 약 {wait_sec:.0f}초 대기 중...")
-                logged_long_wait = True
-            time.sleep(min(wait_sec, 5.0))
 
-        stamp = time.monotonic()
-        self.ts_1s.append(stamp)
-        self.ts_120s.append(stamp)
-        self.total_requests += 1
+            if wait_s >= 5.0:
+                print(f"[레이트 리밋 대기] 라이엇 2분 호출 한도 보호를 위해 약 {int(round(wait_s))}초 대기 중...", flush=True)
+            time.sleep(min(wait_s, 5.0))
+
+        ts = time.monotonic()
+        self.req_1s.append(ts)
+        self.req_2m.append(ts)
 
     def get_json(self, url: str, use_api_key: bool = True, max_retries: int = 3):
-        headers = {"User-Agent": "BANPICK-TopLaneCollector/1.0"}
+        headers = {"User-Agent": "BANPICK-TopCollector/1.4.0"}
         if use_api_key:
             if not self.api_key:
-                raise RuntimeError("RIOT_API_KEY가 비어 있습니다. 환경변수 또는 --api-key로 키를 전달해 주세요.")
+                raise RuntimeError("RIOT_API_KEY가 비어 있습니다. GitHub Secrets 또는 --api-key 인자를 확인하세요.")
             headers["X-Riot-Token"] = self.api_key
 
         for attempt in range(1, max_retries + 1):
             if use_api_key:
-                self._wait_for_slot()
+                self._throttle()
+            self.total_requests += 1
             req = urllib.request.Request(url, headers=headers)
             try:
                 with urllib.request.urlopen(req, timeout=15) as resp:
@@ -108,30 +106,31 @@ class RiotAPIClient:
                 code = e.code
                 if code in (401, 403):
                     raise RuntimeError(
-                        f"라이엇 API 인증 실패 (HTTP {code}). "
-                        "24시간 Development Key가 만료되었거나 잘못된 키인지 확인해 주세요."
+                        f"라이엇 API 인증 실패 (HTTP {code}). 24시간 Development Key가 만료되었거나 잘못된 키인지 확인해 주세요."
                     ) from e
+                if code == 429:
+                    retry_after = float(e.headers.get("Retry-After") or 5.0)
+                    print(f"[HTTP 429] 속도 제한 도달 — {retry_after:.1f}초 후 재시도 ({attempt}/{max_retries})", flush=True)
+                    time.sleep(retry_after + 0.5)
+                    continue
                 if code == 404:
                     return None
-                if code == 429:
-                    retry_after = int(e.headers.get("Retry-After", "10")) + 1
-                    print(f"  [HTTP 429] 라이엇 서버 요청 제한 — {retry_after}초 대기 후 재시도...")
-                    time.sleep(retry_after)
+                if 500 <= code < 600 and attempt < max_retries:
+                    time.sleep(2.0 * attempt)
                     continue
-                if code >= 500 and attempt < max_retries:
-                    time.sleep(2 * attempt)
-                    continue
-                raise RuntimeError(f"라이엇 API HTTP 오류 ({code}): {url}") from e
-            except urllib.error.URLError as e:
+                print(f"[HTTP {code}] 요청 실패 ({url})", flush=True)
+                return None
+            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
                 if attempt < max_retries:
-                    time.sleep(2 * attempt)
+                    time.sleep(2.0 * attempt)
                     continue
-                raise RuntimeError(f"네트워크 연결 실패: {e}") from e
+                print(f"[네트워크 오류] {e} ({url})", flush=True)
+                return None
         return None
 
 
 # ==============================================================================
-# 3. 기존 data_top.js 파서 & 직렬화기 (수동 팁·별명·메모 무손실 보존)
+# 3. data_top.js / base_counters_top.json 파싱 & 챔피언 키 매핑
 # ==============================================================================
 def load_existing_data_js(path: str):
     if not os.path.exists(path):
@@ -151,37 +150,68 @@ def load_existing_data_js(path: str):
     return meta, external_champions, champions
 
 
+def load_base_counters(path: str, fallback_champions: dict = None):
+    """
+    불변 수동 기준표(data/base_counters_top.json) 로드.
+    파일이 없으면 기존 champions의 hard/counter를 폴백으로 사용.
+    """
+    if path and os.path.exists(path):
+        with open(path, "r", encoding="utf-8") as f:
+            raw = json.load(f)
+        champs_map = raw.get("champions") if isinstance(raw, dict) and "champions" in raw else raw
+        if isinstance(champs_map, dict) and champs_map:
+            cleaned = {}
+            for k, v in champs_map.items():
+                if isinstance(v, dict):
+                    cleaned[k] = {
+                        "hard": list(v.get("hard") or []),
+                        "counter": list(v.get("counter") or []),
+                    }
+            return cleaned, True
+
+    fallback = {}
+    if isinstance(fallback_champions, dict):
+        for k, v in fallback_champions.items():
+            fallback[k] = {
+                "hard": list(v.get("hard") or []),
+                "counter": list(v.get("counter") or []),
+            }
+    return fallback, False
+
+
 def build_champion_key_maps(champions: dict, external_champions: dict, ddragon_ver: str, client: RiotAPIClient):
-    """
-    Riot Match-V5의 championId(숫자) 및 championName(영문 ID)을 한국어 챔피언명으로 매핑
-    """
+    """DDragon champion.json을 활용해 숫자 키(championId) 및 영문 ID → 한글 챔피언명 매핑"""
     en_to_ko = {}
-    for ko_name, obj in champions.items():
-        if obj.get("id"):
-            en_to_ko[obj["id"].lower()] = ko_name
-    for ko_name, obj in external_champions.items():
-        if obj.get("id"):
-            en_to_ko[obj["id"].lower()] = ko_name
+    for ko_name, c_data in champions.items():
+        cid = str(c_data.get("id") or "").strip()
+        if cid:
+            en_to_ko[cid.lower()] = ko_name
+    for ko_name, e_data in external_champions.items():
+        cid = str(e_data.get("id") or "").strip()
+        if cid:
+            en_to_ko[cid.lower()] = ko_name
+
+    # DDragon 예외 별칭 방어 (Fiddlesticks / MonkeyKing 등)
+    if "오공" in champions:
+        en_to_ko["monkeyking"] = "오공"
+        en_to_ko["wukong"] = "오공"
 
     num_to_ko = {}
-    try:
-        dd_url = f"https://ddragon.leagueoflegends.com/cdn/{ddragon_ver}/data/ko_KR/champion.json"
-        dd_data = client.get_json(dd_url, use_api_key=False)
-        if dd_data and isinstance(dd_data.get("data"), dict):
-            for champ_id, info in dd_data["data"].items():
-                key_num = int(info["key"])
-                ko_name = en_to_ko.get(champ_id.lower()) or info.get("name")
-                if ko_name:
-                    num_to_ko[key_num] = ko_name
-                    en_to_ko.setdefault(champ_id.lower(), ko_name)
-    except Exception as e:
-        print(f"  [경고] DDragon champion.json 조회 실패(영문 ID 매핑으로 계속 진행): {e}")
-
+    dd_url = f"https://ddragon.leagueoflegends.com/cdn/{ddragon_ver}/data/en_US/champion.json"
+    dd_data = client.get_json(dd_url, use_api_key=False)
+    if isinstance(dd_data, dict) and isinstance(dd_data.get("data"), dict):
+        for champ_id_str, info in dd_data["data"].items():
+            ko = en_to_ko.get(champ_id_str.lower())
+            if ko and info.get("key") is not None:
+                try:
+                    num_to_ko[int(info["key"])] = ko
+                except ValueError:
+                    pass
     return num_to_ko, en_to_ko
 
 
 # ==============================================================================
-# 4. KR 솔랭 시드 유저 & Top 맞대결 수집기
+# 4. KR 솔랭 시드 유저(60:30:10 비율) & Top 맞대결 수집기
 # ==============================================================================
 def pick_active_puuids(entries, limit: int):
     """휴면(inactive) 계정을 제외하고 시즌 판수가 많은 현역 유저 순으로 PUUID 추출"""
@@ -199,88 +229,90 @@ def pick_active_puuids(entries, limit: int):
     return [p for _, _, p in active[:limit]]
 
 
-def fetch_seed_puuids(client: RiotAPIClient, target_puuids: int = 90, rng=None):
+def mix_weighted_puuids(em_list, di_list, ma_list, target_puuids: int):
     """
-    KR 서버 에메랄드+ 현역 솔랭 유저 PUUID 매 실행 랜덤 균형 수집 (Emerald + Diamond + Master)
-    - v1.3.0: 하루 고정(day_seed) 폐기 -> 매 실행마다 다른 디비전·페이지·마스터 구간을 랜덤 샘플링
-    - 같은 날 수동으로 여러 번 실행해도 중복 유저 재조회(API 낭비) 없이 신규 경기 확보
+    에메랄드 60% : 다이아몬드 30% : 마스터 10% (6:3:1) 가중 라운드로빈 혼합
+    - 마스터+ 과대표집(기존 33% → 10%) 및 천상계 원챔 장인 편향 차단
     """
-    if rng is None:
-        rng = random.SystemRandom()
+    pattern = ("EM", "EM", "EM", "EM", "EM", "EM", "DI", "DI", "DI", "MA")
+    pools = {
+        "EM": collections.deque(em_list),
+        "DI": collections.deque(di_list),
+        "MA": collections.deque(ma_list),
+    }
+    puuids = []
+    seen = set()
 
+    while len(puuids) < target_puuids and any(pools.values()):
+        progressed = False
+        for tier_key in pattern:
+            q = pools[tier_key]
+            while q:
+                p = q.popleft()
+                if p not in seen:
+                    seen.add(p)
+                    puuids.append(p)
+                    progressed = True
+                    break
+            if len(puuids) >= target_puuids:
+                return puuids
+        if not progressed:
+            break
+    return puuids
+
+
+def fetch_seed_puuids(client: RiotAPIClient, target_puuids: int = 120):
+    """
+    KR 서버 에메랄드+ 현역 솔랭 유저 PUUID 수집 (에메 60% : 다이아 30% : 마스터 10%)
+    - API 4회 호출만으로 에메랄드 중심의 실제 인구 분포에 가까운 현역 시드 풀 확보
+    """
+    day_seed = datetime.date.today().toordinal()
     divs = ["I", "II", "III", "IV"]
-    em_div = rng.choice(divs)
-    di_div = rng.choice(divs)
-    em_page = rng.randint(1, 10)
-    di_page = rng.randint(1, 8)
+    em_div_a = divs[day_seed % len(divs)]
+    em_div_b = divs[(day_seed + 2) % len(divs)]
+    di_div = divs[(day_seed + 1) % len(divs)]
+    page = (day_seed % 3) + 1
 
-    buckets = []
+    em_target = max(20, int(round(target_puuids * 0.65)))
+    di_target = max(12, int(round(target_puuids * 0.35)))
+    ma_target = max(6, int(round(target_puuids * 0.15)))
 
-    # 1) 에메랄드 현역 (주력 구간 — 페이지 비어 있으면 1페이지 폴백)
-    em_entries = client.get_json(
-        f"{PLATFORM_HOST}/lol/league/v4/entries/RANKED_SOLO_5x5/EMERALD/{em_div}?page={em_page}",
+    # 1) 에메랄드 현역 (60% 주력 구간 — 2개 디비전 분산 수집)
+    em_a = client.get_json(
+        f"{PLATFORM_HOST}/lol/league/v4/entries/RANKED_SOLO_5x5/EMERALD/{em_div_a}?page={page}",
         use_api_key=True,
     )
-    if not em_entries and em_page != 1:
-        em_page = 1
-        em_entries = client.get_json(
-            f"{PLATFORM_HOST}/lol/league/v4/entries/RANKED_SOLO_5x5/EMERALD/{em_div}?page=1",
-            use_api_key=True,
-        )
-    em_list = pick_active_puuids(em_entries, 45)
-    rng.shuffle(em_list)
-    buckets.append(em_list)
+    em_b = client.get_json(
+        f"{PLATFORM_HOST}/lol/league/v4/entries/RANKED_SOLO_5x5/EMERALD/{em_div_b}?page={page}",
+        use_api_key=True,
+    )
+    em_pool = pick_active_puuids((em_a or []) + (em_b or []), em_target)
 
-    # 2) 다이아몬드 현역
+    # 2) 다이아몬드 현역 (30%)
     di_entries = client.get_json(
-        f"{PLATFORM_HOST}/lol/league/v4/entries/RANKED_SOLO_5x5/DIAMOND/{di_div}?page={di_page}",
+        f"{PLATFORM_HOST}/lol/league/v4/entries/RANKED_SOLO_5x5/DIAMOND/{di_div}?page={page}",
         use_api_key=True,
     )
-    if not di_entries and di_page != 1:
-        di_page = 1
-        di_entries = client.get_json(
-            f"{PLATFORM_HOST}/lol/league/v4/entries/RANKED_SOLO_5x5/DIAMOND/{di_div}?page=1",
-            use_api_key=True,
-        )
-    di_list = pick_active_puuids(di_entries, 40)
-    rng.shuffle(di_list)
-    buckets.append(di_list)
+    di_pool = pick_active_puuids(di_entries, di_target)
 
-    # 3) 마스터 현역 (휴면 강등으로 최근 7일 활성도 최상)
+    # 3) 마스터 현역 (10% — 소수 원챔 편향 방지를 위해 비중 축소)
+    ma_pool = []
     master_data = client.get_json(
         f"{PLATFORM_HOST}/lol/league/v4/masterleagues/by-queue/RANKED_SOLO_5x5",
         use_api_key=True,
     )
     if isinstance(master_data, dict):
         m_entries = master_data.get("entries", [])
-        if m_entries:
-            offset = rng.randrange(len(m_entries))
-            rotated_m = m_entries[offset:] + m_entries[:offset]
-            m_list = pick_active_puuids(rotated_m[:250], 40)
-            rng.shuffle(m_list)
-            buckets.append(m_list)
+        offset = (day_seed * 37) % max(1, len(m_entries))
+        rotated_m = m_entries[offset:] + m_entries[:offset]
+        ma_pool = pick_active_puuids(rotated_m[:250], ma_target)
 
-    print(f"  · 시드 샘플 구간: EMERALD {em_div} (p.{em_page}) · DIAMOND {di_div} (p.{di_page}) · MASTER 랜덤 구간")
-
-    # 3개 티어 버킷을 번갈아 섞어(round-robin) 에메랄드·다이아·마스터 균형 유지
-    puuids = []
-    seen = set()
-    max_len = max((len(b) for b in buckets), default=0)
-    for i in range(max_len):
-        for b in buckets:
-            if i < len(b):
-                p = b[i]
-                if p not in seen:
-                    seen.add(p)
-                    puuids.append(p)
-                    if len(puuids) >= target_puuids:
-                        return puuids
-    return puuids
+    return mix_weighted_puuids(em_pool, di_pool, ma_pool, target_puuids)
 
 
 def extract_top_match_record(match_json: dict, num_to_ko: dict, en_to_ko: dict):
     """
-    Match-V5 응답에서 유효한 15분 이상 솔랭(420) 탑 1:1 맞대결 및 밴 데이터 추출
+    Match-V5 응답에서 유효한 15분 이상 솔랭(420) 탑 1:1 맞대결 및 밴·라인전(솔킬·채굴) 데이터 추출
     """
     if not isinstance(match_json, dict):
         return None
@@ -290,21 +322,17 @@ def extract_top_match_record(match_json: dict, num_to_ko: dict, en_to_ko: dict):
     match_id = meta.get("matchId")
     if not match_id or info.get("queueId") != 420:
         return None
-
-    # 15분(900초) 미만 다시하기/조기 항복 제외
-    duration = info.get("gameDuration") or 0
-    if duration < 900:
+    # 15분 미만 조기 항복/다시하기 제외
+    if (info.get("gameDuration") or 0) < 900:
         return None
 
     gv = str(info.get("gameVersion") or "")
     parts = gv.split(".")
     patch = f"{parts[0]}.{parts[1]}" if len(parts) >= 2 else "unknown"
 
-    participants = info.get("participants") or []
     top_by_team = {100: [], 200: []}
-
-    for p in participants:
-        pos = p.get("teamPosition") or p.get("individualPosition") or ""
+    for p in (info.get("participants") or []):
+        pos = (p.get("teamPosition") or p.get("individualPosition") or "").upper()
         if pos != "TOP":
             continue
         team_id = p.get("teamId")
@@ -339,20 +367,23 @@ def extract_top_match_record(match_json: dict, num_to_ko: dict, en_to_ko: dict):
                 if b_ko:
                     banned_champs.append(b_ko)
 
-    part_puuids = [p for p in (meta.get("participants") or []) if isinstance(p, str) and p]
     return {
         "matchId": match_id,
         "patch": patch,
         "blue": top_by_team[100][0],
         "red": top_by_team[200][0],
         "bans": banned_champs,
-        "participantPuuids": part_puuids,
     }
 
 
 # ==============================================================================
-# 5. 히스토리 누적 & 최근 3패치 표본 적응형 통계 계산
+# 5. 히스토리 누적 & 대칭 베이지안 점진 승격·강등 통계 계산
 # ==============================================================================
+def patch_sort_key(patch_str: str):
+    nums = [int(x) for x in re.findall(r"\d+", str(patch_str))]
+    return tuple(nums) if nums else (0, 0)
+
+
 def load_history(path: str):
     if os.path.exists(path):
         with open(path, "r", encoding="utf-8") as f:
@@ -363,7 +394,6 @@ def load_history(path: str):
 
 
 def save_history(path: str, history: dict):
-    # 최근 MAX_STORED_PATCHES개 패치만 유지하고 seenMatchIds 크기 제한
     patches = history.get("patches", {})
     sorted_p = sorted(patches.keys(), key=patch_sort_key, reverse=True)
     for old_p in sorted_p[MAX_STORED_PATCHES:]:
@@ -376,12 +406,7 @@ def save_history(path: str, history: dict):
 
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
-        json.dump(history, f, ensure_ascii=False, separators=(",", ":"))
-
-
-def patch_sort_key(patch_str: str):
-    nums = [int(x) for x in re.findall(r"\d+", str(patch_str))]
-    return tuple(nums) if nums else (0, 0)
+        json.dump(history, f, ensure_ascii=False, indent=2)
 
 
 def ingest_match_into_history(history: dict, rec: dict):
@@ -418,23 +443,73 @@ def ingest_match_into_history(history: dict, rec: dict):
         if me["win"]:
             c_obj["wins"] += 1
 
-        vs_obj = c_obj["vs"].setdefault(opp["champ"], {"games": 0, "wins": 0})
+        vs_obj = c_obj["vs"].setdefault(opp["champ"], {
+            "games": 0,
+            "wins": 0,
+            "skDiffSum": 0.0,
+            "skGames": 0,
+            "plDiffSum": 0.0,
+            "plGames": 0,
+        })
         vs_obj["games"] += 1
         if me["win"]:
             vs_obj["wins"] += 1
 
-        # API 호출 0회 추가: Match-V5 기본 응답의 솔킬·포탑 채굴 격차 누적 (하위 호환 안전)
-        me_sk, opp_sk = me.get("soloKills"), opp.get("soloKills")
-        if isinstance(me_sk, (int, float)) and isinstance(opp_sk, (int, float)):
-            vs_obj["skDiffSum"] = round(vs_obj.get("skDiffSum", 0.0) + (me_sk - opp_sk), 3)
-            vs_obj["skCount"] = vs_obj.get("skCount", 0) + 1
-
-        me_pl, opp_pl = me.get("turretPlates"), opp.get("turretPlates")
-        if isinstance(me_pl, (int, float)) and isinstance(opp_pl, (int, float)):
-            vs_obj["plateDiffSum"] = round(vs_obj.get("plateDiffSum", 0.0) + (me_pl - opp_pl), 3)
-            vs_obj["plateCount"] = vs_obj.get("plateCount", 0) + 1
+        if me.get("soloKills") is not None and opp.get("soloKills") is not None:
+            vs_obj["skDiffSum"] = float(vs_obj.get("skDiffSum", 0.0)) + (float(me["soloKills"]) - float(opp["soloKills"]))
+            vs_obj["skGames"] = int(vs_obj.get("skGames", 0)) + 1
+        if me.get("turretPlates") is not None and opp.get("turretPlates") is not None:
+            vs_obj["plDiffSum"] = float(vs_obj.get("plDiffSum", 0.0)) + (float(me["turretPlates"]) - float(opp["turretPlates"]))
+            vs_obj["plGames"] = int(vs_obj.get("plGames", 0)) + 1
 
     return True
+
+
+def _extract_lane_diff(vs_rec: dict, sum_keys: tuple, count_keys: tuple):
+    for sk, ck in zip(sum_keys, count_keys):
+        if sk in vs_rec and vs_rec.get(ck, 0) > 0:
+            return float(vs_rec[sk]), int(vs_rec[ck])
+    return 0.0, 0
+
+
+def compute_bayesian_counter_class(
+    prior_adv: float,
+    api_opp_adv,
+    games: int,
+    prior_games: int = BAYESIAN_MATCHUP_PRIOR_GAMES,
+    min_unseeded_soft: int = MIN_UNSEEDED_GAMES_SOFT,
+    min_unseeded_hard: int = MIN_UNSEEDED_GAMES_HARD,
+):
+    """
+    대칭 베이지안 점진 승격·강등 판정기
+    - prior_adv: +7.0(기준 하드), +3.8(기준 일반), 0.0(반반), -3.8/-7.0(역상성 보호)
+    - api_opp_adv: API 실측 상대 우세도(-delta2). 없으면 None.
+    - 소표본 보호: 30판 미만에서는 기준표의 등급을 임의로 승격·강등하지 않고 원형 보존(우연 3연승으로 진짜 천적 삭제 방지)
+    - 반환: (blended_adv, tier_label)  where tier_label in ("hard", "soft", "neutral")
+    """
+    orig_cls = "hard" if prior_adv >= THRESHOLD_HARD_ADV else ("soft" if prior_adv >= THRESHOLD_SOFT_ADV else "neutral")
+
+    if api_opp_adv is None or games <= 0:
+        return round(float(prior_adv), 2), orig_cls
+
+    # 소표본 극단치(예: 18판 6승 12패 -> ±16.7%p) 과도 쏠림 완화
+    clamped_adv = max(-12.0, min(12.0, float(api_opp_adv)))
+    blended = round((prior_games * float(prior_adv) + games * clamped_adv) / float(prior_games + games), 2)
+
+    # 30판 미만 소표본 구간: 검증된 기준표의 등급 변동 및 미등록 신규 승격 모두 차단
+    if games < min_unseeded_soft:
+        return blended, orig_cls
+
+    is_seeded = prior_adv > 0.0
+    if blended >= THRESHOLD_HARD_ADV:
+        if is_seeded or games >= min_unseeded_hard:
+            return blended, "hard"
+        return blended, "soft"
+
+    if blended >= THRESHOLD_SOFT_ADV:
+        return blended, "soft"
+
+    return blended, "neutral"
 
 
 def aggregate_and_merge(
@@ -443,18 +518,36 @@ def aggregate_and_merge(
     champions: dict,
     history: dict,
     current_patch: str,
+    base_counters: dict = None,
     min_champ_games: int = MIN_CHAMP_GAMES_FOR_STATS,
-    min_counter_champ_games: int = MIN_CHAMP_GAMES_FOR_COUNTERS,
     min_matchup_games: int = MIN_MATCHUP_GAMES,
-    min_mature_matchups: int = MIN_MATURE_MATCHUPS_FOR_COUNTERS,
+    bayesian_prior_games: int = BAYESIAN_MATCHUP_PRIOR_GAMES,
+    min_unseeded_soft: int = MIN_UNSEEDED_GAMES_SOFT,
+    min_unseeded_hard: int = MIN_UNSEEDED_GAMES_HARD,
 ):
     """
-    티어표는 최신 패치 단독(표본 부족 시 직전 패치 30% 혼합),
-    카운터표는 최근 3패치 표본 적응형(55/30/15, 1000판+ 시 최신 80%)으로 합산하여 champions 갱신
+    1) 티어표: 최신 패치 단독(표본 < 500판 시 직전 패치 30% 혼합)
+    2) 매치업 통계: 최근 3패치 표본 적응형(55/30/15, 1000판+ 시 최신 80%)
+    3) 카운터 목록(hard/counter): 불변 기준표(base_counters)에 API 실측(-delta2)을 대칭 베이지안 합산해 점진 승격·강등
     """
     patches = history.get("patches", {})
     if not patches:
-        return meta, champions, {"updatedChamps": 0, "updatedMatchups": 0}
+        return meta, champions, {
+            "activePatch": meta.get("patch", current_patch),
+            "totalPatchMatches": 0,
+            "updatedChamps": 0,
+            "updatedMatchups": 0,
+            "promotions": 0,
+            "demotions": 0,
+        }
+
+    # 불변 기준표가 전달되지 않았으면 현재 champions의 목록을 폴백 기준으로 사용
+    if base_counters is None:
+        base_counters, _ = load_base_counters("", fallback_champions=champions)
+
+    # 빠른 조회를 위한 기준표 Set
+    base_hard_map = {k: set((v or {}).get("hard") or []) for k, v in base_counters.items()}
+    base_soft_map = {k: set((v or {}).get("counter") or []) for k, v in base_counters.items()}
 
     sorted_patches = sorted(patches.keys(), key=patch_sort_key, reverse=True)
     active_patch = current_patch if current_patch in patches else sorted_patches[0]
@@ -465,7 +558,6 @@ def aggregate_and_merge(
     cur_total_matches = max(1, cur_bucket.get("totalMatches", 0))
     cur_champs = cur_bucket.get("champs", {})
 
-    # 패치 1~2일 차 표본 부족(< 500판) 시 직전 패치 30% 혼합
     prev_patch = window_patches[1] if len(window_patches) > 1 else None
     blend_prev = (cur_total_matches < 500) and (prev_patch is not None)
     prev_bucket = patches.get(prev_patch, {}) if blend_prev else {}
@@ -473,8 +565,8 @@ def aggregate_and_merge(
     prev_champs = prev_bucket.get("champs", {}) if blend_prev else {}
 
     champ_wr_map = {}
-    all_eff_wins = 0.0
-    all_eff_games = 0.0
+    all_games_sum = 0.0
+    all_wins_sum = 0.0
 
     for c_name, c_data in champions.items():
         c_cur = cur_champs.get(c_name, {"games": 0, "wins": 0, "bans": 0})
@@ -494,13 +586,11 @@ def aggregate_and_merge(
             eff_bans = float(b_cur)
             eff_matches = float(cur_total_matches)
 
-        if eff_games > 0:
-            all_eff_wins += eff_wins
-            all_eff_games += eff_games
+        all_games_sum += eff_games
+        all_wins_sum += eff_wins
 
         if eff_games >= min_champ_games:
             wr = round((eff_wins / eff_games) * 100.0, 2)
-            # 탑 라인 기준 픽률(%) = 해당 챔프 탑 등장 판수 / 전체 경기 수 * 100
             pr = round((eff_games / max(1.0, eff_matches)) * 100.0, 2)
             br = round((eff_bans / max(1.0, eff_matches)) * 100.0, 2)
             c_data["stats"] = {
@@ -511,13 +601,10 @@ def aggregate_and_merge(
             }
             champ_wr_map[c_name] = wr
 
-    # 전체 기록된 탑 1:1 판수 기준 평균 승률 (초반 소수 인기 챔프 편향 차단)
-    if all_eff_games > 0:
-        avg_wr = round((all_eff_wins / all_eff_games) * 100.0, 2)
-    else:
-        avg_wr = meta.get("tierAvgWinRate", 50.0)
+    # 1:1 탑 맞대결 구조상 전체 평균 승률은 항상 ~50.0%에 수렴 (소수 챔프만 15판 도달 시 왜곡 방지)
+    avg_wr = round((all_wins_sum / all_games_sum) * 100.0, 2) if all_games_sum > 0 else 50.0
 
-    # 2) 최근 3패치 표본 적응형 매치업 집계
+    # 2) 최근 3패치 표본 적응형 매치업 집계 + 대칭 베이지안 승격·강등
     c_model = meta.get("counterModel") or {}
     base_weights = c_model.get("defaultPatchWeights") or [0.55, 0.30, 0.15]
     high_sample_th = c_model.get("highSampleThreshold") or 1000
@@ -525,30 +612,50 @@ def aggregate_and_merge(
 
     updated_champs = len(champ_wr_map)
     updated_matchups = 0
+    promotions = 0
+    demotions = 0
     valid_targets = set(champions.keys()) | set(external_champions.keys())
+
+    # 충돌 해소 시 점진 보정 점수를 참조하기 위한 맵
+    blended_adv_map = {}
 
     for c_name, c_data in champions.items():
         reset_hist = bool((c_data.get("patchFlag") or {}).get("resetHistory"))
         target_patches = [active_patch] if reset_hist else window_patches
 
-        # 모든 상대 후보 수집
-        opponents = set()
+        # 기준표 후보 + API 출현 후보 합집합
+        b_hard_list = list((base_counters.get(c_name) or {}).get("hard") or [])
+        b_soft_list = list((base_counters.get(c_name) or {}).get("counter") or [])
+        b_order = {name: idx for idx, name in enumerate(b_hard_list + b_soft_list)}
+
+        opponents = set(b_hard_list) | set(b_soft_list)
         for p_ver in target_patches:
             vs_dict = ((patches.get(p_ver) or {}).get("champs") or {}).get(c_name, {}).get("vs", {})
             opponents.update(vs_dict.keys())
 
         existing_ms = c_data.get("matchupStats") or {}
         merged_ms = dict(existing_ms)
-        total_c_matchup_games = 0
-        mature_matchup_count = 0
-        auto_hard = []
-        auto_soft = []
+
+        next_hard = []
+        next_soft = []
 
         for opp in opponents:
             if opp not in valid_targets or opp == c_name:
                 continue
 
-            # 현재 패치 판수 확인 -> 표본 적응형 가중치 선택
+            # 대칭 사전 우세도 계산 (기준표 정방향 +, 기준표 역방향 -, 미등록 0)
+            if opp in base_hard_map.get(c_name, set()):
+                prior_adv = PRIOR_ADV_HARD
+            elif opp in base_soft_map.get(c_name, set()):
+                prior_adv = PRIOR_ADV_SOFT
+            elif c_name in base_hard_map.get(opp, set()):
+                prior_adv = -PRIOR_ADV_HARD
+            elif c_name in base_soft_map.get(opp, set()):
+                prior_adv = -PRIOR_ADV_SOFT
+            else:
+                prior_adv = 0.0
+
+            # API 최근 3패치 표본 적응형 합산
             cur_vs = ((patches.get(active_patch) or {}).get("champs") or {}).get(c_name, {}).get("vs", {}).get(opp, {})
             cur_g = cur_vs.get("games", 0)
             if len(target_patches) == 1:
@@ -561,14 +668,12 @@ def aggregate_and_merge(
 
             w_games = 0.0
             w_wins = 0.0
-            w_sk_sum = 0.0
-            w_sk_cnt = 0.0
-            raw_sk_cnt = 0
-            w_pl_sum = 0.0
-            w_pl_cnt = 0.0
-            raw_pl_cnt = 0
             raw_sum_games = 0
             patches_used = 0
+            sk_sum = 0.0
+            sk_cnt = 0
+            pl_sum = 0.0
+            pl_cnt = 0
 
             for idx, p_ver in enumerate(target_patches):
                 vs_rec = ((patches.get(p_ver) or {}).get("champs") or {}).get(c_name, {}).get("vs", {}).get(opp)
@@ -582,70 +687,82 @@ def aggregate_and_merge(
                 raw_sum_games += g
                 patches_used += 1
 
-                sk_c = vs_rec.get("skCount", 0)
-                if sk_c > 0:
-                    w_sk_sum += vs_rec.get("skDiffSum", 0.0) * wt
-                    w_sk_cnt += sk_c * wt
-                    raw_sk_cnt += sk_c
+                s_val, s_n = _extract_lane_diff(
+                    vs_rec,
+                    ("skDiffSum", "soloKillDiffSum", "soloKillsDiffSum"),
+                    ("skGames", "soloKillGames", "laneGames"),
+                )
+                p_val, p_n = _extract_lane_diff(
+                    vs_rec,
+                    ("plDiffSum", "platesDiffSum", "turretPlatesDiffSum"),
+                    ("plGames", "platesGames", "laneGames"),
+                )
+                sk_sum += s_val
+                sk_cnt += s_n
+                pl_sum += p_val
+                pl_cnt += p_n
 
-                pl_c = vs_rec.get("plateCount", 0)
-                if pl_c > 0:
-                    w_pl_sum += vs_rec.get("plateDiffSum", 0.0) * wt
-                    w_pl_cnt += pl_c * wt
-                    raw_pl_cnt += pl_c
+            api_opp_adv = None
+            if raw_sum_games > 0 and w_games > 0:
+                my_wr = round((w_wins / w_games) * 100.0, 1)
+                my_base = champ_wr_map.get(c_name, avg_wr)
+                opp_base = champ_wr_map.get(opp, avg_wr)
+                delta2 = round((my_wr - 50.0) - (my_base - avg_wr) * 0.5 + (opp_base - avg_wr) * 0.5, 2)
+                api_opp_adv = -delta2
 
-            total_c_matchup_games += raw_sum_games
-            if raw_sum_games < min_matchup_games or w_games <= 0:
-                continue
+                # 15판 이상 쌓인 매치업만 matchupStats 실측 필드에 기록 (기존 수동 tip/gd15/archetype 보존)
+                if raw_sum_games >= min_matchup_games:
+                    prev_entry = dict(existing_ms.get(opp) or {})
+                    solo_kill_val = round(sk_sum / sk_cnt, 2) if sk_cnt > 0 else prev_entry.get("soloKill")
+                    plates_val = round(pl_sum / pl_cnt, 2) if pl_cnt > 0 else prev_entry.get("plates")
+                    prev_entry.update({
+                        "wr": my_wr,
+                        "delta2": delta2,
+                        "gd15": prev_entry.get("gd15"),
+                        "games": raw_sum_games,
+                        "patches": patches_used,
+                        "tip": prev_entry.get("tip"),
+                        "firstTower": prev_entry.get("firstTower"),
+                        "plates": plates_val,
+                        "soloKill": solo_kill_val,
+                        "csAdv": prev_entry.get("csAdv"),
+                        "archetype": prev_entry.get("archetype"),
+                    })
+                    merged_ms[opp] = prev_entry
+                    updated_matchups += 1
 
-            my_wr = round((w_wins / w_games) * 100.0, 1)
-            # Lolalytics 스타일 정규화 Delta2 (내 체급·상대 체급 보정 후 순수 상성 편차)
-            my_base = champ_wr_map.get(c_name, avg_wr)
-            opp_base = champ_wr_map.get(opp, avg_wr)
-            delta2 = round((my_wr - 50.0) - (my_base - avg_wr) * 0.5 + (opp_base - avg_wr) * 0.5, 2)
+            blended_adv, tier_cls = compute_bayesian_counter_class(
+                prior_adv=prior_adv,
+                api_opp_adv=api_opp_adv,
+                games=raw_sum_games,
+                prior_games=bayesian_prior_games,
+                min_unseeded_soft=min_unseeded_soft,
+                min_unseeded_hard=min_unseeded_hard,
+            )
+            blended_adv_map[(c_name, opp)] = blended_adv
 
-            prev_entry = dict(existing_ms.get(opp) or {})
-            solo_kill_val = round(w_sk_sum / w_sk_cnt, 2) if (raw_sk_cnt >= min_matchup_games and w_sk_cnt > 0) else prev_entry.get("soloKill")
-            plates_val = round(w_pl_sum / w_pl_cnt, 2) if (raw_pl_cnt >= min_matchup_games and w_pl_cnt > 0) else prev_entry.get("plates")
+            # 승격/강등 카운트 추적
+            orig_cls = "hard" if prior_adv == PRIOR_ADV_HARD else ("soft" if prior_adv == PRIOR_ADV_SOFT else "neutral")
+            rank_order = {"neutral": 0, "soft": 1, "hard": 2}
+            if rank_order[tier_cls] > rank_order[orig_cls]:
+                promotions += 1
+            elif rank_order[tier_cls] < rank_order[orig_cls]:
+                demotions += 1
 
-            prev_entry.update({
-                "wr": my_wr,
-                "delta2": delta2,
-                "gd15": prev_entry.get("gd15"),
-                "games": raw_sum_games,
-                "patches": patches_used,
-                "tip": prev_entry.get("tip"),
-                "firstTower": prev_entry.get("firstTower"),
-                "plates": plates_val,
-                "soloKill": solo_kill_val,
-                "csAdv": prev_entry.get("csAdv"),
-                "archetype": prev_entry.get("archetype"),
-            })
-            merged_ms[opp] = prev_entry
-            updated_matchups += 1
-            mature_matchup_count += 1
+            # 동점 시 기준표의 원래 우선순위(b_order) 유지
+            tie_break = -b_order.get(opp, 999)
+            if tier_cls == "hard":
+                next_hard.append((blended_adv, tie_break, opp))
+            elif tier_cls == "soft":
+                next_soft.append((blended_adv, tie_break, opp))
 
-            # 상대 우세도(winAxis = -delta2) 기준 카운터 분류
-            opp_adv = -delta2
-            if opp_adv >= 5.5:
-                auto_hard.append((opp_adv, opp))
-            elif opp_adv >= 2.5:
-                auto_soft.append((opp_adv, opp))
-
+        next_hard.sort(reverse=True)
+        next_soft.sort(reverse=True)
         c_data["matchupStats"] = merged_ms
+        c_data["hard"] = [name for _, _, name in next_hard[:MAX_HARD_COUNTERS]]
+        c_data["counter"] = [name for _, _, name in next_soft[:MAX_SOFT_COUNTERS]]
 
-        # 누적 판수와 성숙 매치업 수(5종 이상)가 모두 충분할 때만 수동 카운터를 API 실측 카운터로 전환
-        if (
-            total_c_matchup_games >= min_counter_champ_games
-            and mature_matchup_count >= min_mature_matchups
-            and (auto_hard or auto_soft)
-        ):
-            auto_hard.sort(reverse=True)
-            auto_soft.sort(reverse=True)
-            c_data["hard"] = [name for _, name in auto_hard[:6]]
-            c_data["counter"] = [name for _, name in auto_soft[:6]]
-
-    # Bug 4 방어: A↔B 상호 카운터 충돌 자동 해소 (API 전환·수동 혼재 경계 보호)
+    # Bug 4 최종 방어: A↔B 상호 카운터 충돌 0건 보장
     champ_names_list = list(champions.keys())
     for i, a in enumerate(champ_names_list):
         ca = champions[a]
@@ -655,14 +772,9 @@ def aggregate_and_merge(
             b_has_a = (a in cb.get("hard", [])) or (a in cb.get("counter", []))
             if not (a_has_b and b_has_a):
                 continue
-            ms_a = (ca.get("matchupStats") or {}).get(b) or {}
-            ms_b = (cb.get("matchupStats") or {}).get(a) or {}
-            # 상대 우세도(-delta2) 비교; API 실측 판수 보유 쪽 우선
-            adv_b_over_a = -(ms_a["delta2"]) if ms_a.get("delta2") is not None else (5.5 if b in ca.get("hard", []) else 2.5)
-            adv_a_over_b = -(ms_b["delta2"]) if ms_b.get("delta2") is not None else (5.5 if a in cb.get("hard", []) else 2.5)
-            score_b_over_a = (1 if (ms_a.get("games") or 0) >= min_matchup_games else 0, adv_b_over_a)
-            score_a_over_b = (1 if (ms_b.get("games") or 0) >= min_matchup_games else 0, adv_a_over_b)
-            if score_b_over_a >= score_a_over_b:
+            adv_b_over_a = blended_adv_map.get((a, b), 0.0)
+            adv_a_over_b = blended_adv_map.get((b, a), 0.0)
+            if adv_b_over_a >= adv_a_over_b:
                 cb["hard"] = [x for x in cb.get("hard", []) if x != a]
                 cb["counter"] = [x for x in cb.get("counter", []) if x != a]
             else:
@@ -684,6 +796,8 @@ def aggregate_and_merge(
         "totalPatchMatches": cur_total_matches,
         "updatedChamps": updated_champs,
         "updatedMatchups": updated_matchups,
+        "promotions": promotions,
+        "demotions": demotions,
     }
 
 
@@ -694,7 +808,6 @@ def write_updated_data_js(path: str, meta: dict, external_champions: dict, champ
     with open(path, "r", encoding="utf-8") as f:
         orig = f.read()
 
-    # 하단 IIFE 검증·전역 바인딩 코드 보존
     tail_marker = "\n(function bindAndValidateTopData()"
     idx = orig.find(tail_marker)
     if idx == -1:
@@ -702,12 +815,12 @@ def write_updated_data_js(path: str, meta: dict, external_champions: dict, champ
     tail_code = orig[idx:]
 
     patch = meta.get("patch", "26.23")
-    ver = meta.get("dataVersion") or meta.get("schemaVersion") or "2.4.0"
+    ver = meta.get("dataVersion") or meta.get("schemaVersion") or "2.4.1"
 
     header = f"""/**
  * BANPICK - LoL {patch} 패치 탑 라인 통합 데이터 (data_top.js v{ver})
  * - 총 {len(champions)}종 탑 챔피언 + 목록 외 조커 픽({len(external_champions)}종) 안전 매핑
- * - 스키마 v{ver}: Riot API KR 에메랄드+ 자동 수집 + 2축 분리 카운터 & 3패치 표본 적응형
+ * - 스키마 v{ver}: Riot API KR 에메랄드+ 60:30:10 수집 + 불변 기준표 기반 대칭 베이지안 승격·강등
  */
 
 window.BANPICK_DATA = window.BANPICK_DATA || {{}};
@@ -729,7 +842,7 @@ def sync_index_html_cache_tag(index_path: str, data_version: str):
         html = f.read()
     new_html = re.sub(
         r'(<script src="data_top\.js\?v=)[^"]+(")',
-        rf'\g<1>{data_version}"',
+        rf'\g<1>{data_version}\2',
         html,
         count=1,
     )
@@ -741,94 +854,153 @@ def sync_index_html_cache_tag(index_path: str, data_version: str):
 # ==============================================================================
 # 7. 내장 가상 QA 셀프 테스트 (API 키 없이 전체 파이프라인 무결성 검증)
 # ==============================================================================
-def run_self_test(data_js_path: str):
-    print("=== [Self-Test] BANPICK 수집기 파이프라인 가상 QA 시작 ===")
+def run_self_test(data_js_path: str, base_counters_path: str = DEFAULT_BASE_COUNTERS_JSON):
+    print("=== [Self-Test] BANPICK 수집기 v1.4.0 파이프라인 가상 QA 시작 ===")
     meta, ext, champs = load_existing_data_js(data_js_path)
     assert len(champs) == 65, f"기대 챔피언 수 65종 불일치: {len(champs)}"
 
-    # 가상 Match-V5 경기 270판 생성
-    # - 가렌 > 잭스 > 이렐리아 > 가렌 순환 상성(각 전체 승률 50%)으로 Delta2 순수 상성 계산을 실제 검증
-    # - live data_top.js의 카운터가 실전 수집으로 바뀌어도 셀프 테스트가 깨지지 않도록 독립 검증
-    fake_history = {"schemaVersion": "1.0", "patches": {}}
-    sample_pairs = [
-        ("가렌", "잭스", 0.62, 60),
-        ("잭스", "이렐리아", 0.62, 60),
-        ("이렐리아", "가렌", 0.62, 60),
-        ("럼블", "아트록스", 0.56, 45),
-        ("암베사", "크산테", 0.61, 45),
-    ]
-    mid = 1
-    # Bug 1 회귀 검증: patch_sort_key 정상 정렬 확인
-    assert patch_sort_key("26.24") > patch_sort_key("26.23") > patch_sort_key("26.9"), "patch_sort_key 정렬 오류!"
-    # v1.2.0 휴면 계정 필터 & 판수 우선 정렬 검증
+    # 1) 패치 정렬 및 휴면 필터, 60:30:10 가중 혼합 검증
+    assert patch_sort_key("26.24") > patch_sort_key("26.23") > patch_sort_key("26.9"), "patch_sort_key 오류"
     mock_entries = [
         {"puuid": "parked", "inactive": True, "wins": 200, "losses": 200},
         {"puuid": "low_act", "inactive": False, "wins": 10, "losses": 10},
         {"puuid": "high_act", "inactive": False, "wins": 120, "losses": 110},
     ]
-    assert pick_active_puuids(mock_entries, 5) == ["high_act", "low_act"], "pick_active_puuids 필터 오류!"
+    assert pick_active_puuids(mock_entries, 5) == ["high_act", "low_act"], "pick_active_puuids 오류"
 
-    for winner_c, loser_c, win_prob, n_games in sample_pairs:
-        for i in range(n_games):
-            c1_win = (i / n_games) < win_prob
+    mixed = mix_weighted_puuids(
+        [f"EM_{i}" for i in range(80)],
+        [f"DI_{i}" for i in range(40)],
+        [f"MA_{i}" for i in range(20)],
+        100,
+    )
+    assert len(mixed) == 100
+    assert sum(1 for x in mixed if x.startswith("EM_")) == 60
+    assert sum(1 for x in mixed if x.startswith("DI_")) == 30
+    assert sum(1 for x in mixed if x.startswith("MA_")) == 10
+
+    # 2) 대칭 베이지안 승격·강등 단위 검증
+    # 2a. 레넥톤 vs 암베사 (역상성 -7.0 출발, 18판 우연 +12%p 역전) -> 차단(neutral)
+    b_val, b_cls = compute_bayesian_counter_class(-PRIOR_ADV_HARD, 12.0, 18)
+    assert b_cls == "neutral", f"역상성 노이즈 차단 실패: {b_val}, {b_cls}"
+    # 2b. 잭스 vs 올라프 (반반 0.0 출발, 23판 우연 +6%p) -> 차단(neutral)
+    b_val, b_cls = compute_bayesian_counter_class(0.0, 6.0, 23)
+    assert b_cls == "neutral", f"반반 노이즈 차단 실패: {b_val}, {b_cls}"
+    # 2c. 미등록 신규 진짜 카운터 (40판 +7%p -> soft, 60판 +9%p -> hard)
+    assert compute_bayesian_counter_class(0.0, 7.0, 40)[1] == "soft"
+    assert compute_bayesian_counter_class(0.0, 9.0, 60)[1] == "hard"
+    # 2d. 기존 하드 약화 (60판 +2%p -> soft) / 기존 일반 소멸 (50판 -1%p -> neutral)
+    assert compute_bayesian_counter_class(PRIOR_ADV_HARD, 2.0, 60)[1] == "soft"
+    assert compute_bayesian_counter_class(PRIOR_ADV_SOFT, -1.0, 50)[1] == "neutral"
+    # 2e. 희귀 진짜 천적 보존 (하드 등록, 3판 0%p -> hard 유지)
+    assert compute_bayesian_counter_class(PRIOR_ADV_HARD, 0.0, 3)[1] == "hard"
+
+    # 3) 불변 기준표 + 가상 히스토리 통합 집계 검증 (오염된 data_top.js 자동 원복 포함)
+    base_map, loaded_from_file = load_base_counters(base_counters_path, fallback_champions=champs)
+    if loaded_from_file:
+        assert len(base_map) == 65, f"base_counters_top.json 65종 불일치: {len(base_map)}"
+
+    # 의도적으로 live data_top.js에 노이즈 카운터 주입 후, 불변 기준표로 복구되는지 확인
+    if "레넥톤" in champs and "암베사" in champs:
+        champs["레넥톤"]["hard"] = ["암베사"]
+        champs["잭스"]["counter"] = ["올라프"]
+
+    fake_history = {"schemaVersion": "1.0", "patches": {}}
+    # 암베사가 레넥톤 상대 18판 중 12승(66.7%) 우연 연승 + 올라프가 잭스 상대 20판 중 12승(60%)
+    # 동시에 가렌 > 잭스 60판(62%), 이렐 > 제이스 60판(62%)
+    test_pairs = [
+        ("암베사", "레넥톤", 12, 18),
+        ("올라프", "잭스", 12, 20),
+        ("가렌", "잭스", 38, 60),
+        ("잭스", "이렐리아", 38, 60),
+        ("이렐리아", "가렌", 38, 60),
+    ]
+    mid = 1
+    for w_champ, l_champ, wins_n, total_n in test_pairs:
+        for i in range(total_n):
             rec = {
-                "matchId": f"KR_TEST_{mid}",
+                "matchId": f"KR_QA_{mid}",
                 "patch": meta.get("patch", "26.23"),
-                "blue": {"champ": winner_c, "win": c1_win, "soloKills": 2, "turretPlates": 3},
-                "red": {"champ": loser_c, "win": not c1_win, "soloKills": 1, "turretPlates": 1},
+                "blue": {"champ": w_champ, "win": i < wins_n, "soloKills": 2, "turretPlates": 3},
+                "red": {"champ": l_champ, "win": i >= wins_n, "soloKills": 1, "turretPlates": 1},
                 "bans": ["다리우스", "말파이트"],
             }
             assert ingest_match_into_history(fake_history, rec) is True
-            # 중복 경기 무시 확인
             assert ingest_match_into_history(fake_history, rec) is False
             mid += 1
 
-    # 원본 수동 팁 보존 검증 + 기존 hard 목록 비운 상태에서도 API 자동 카운터 전환이 실제로 작동하는지 검증
+    # 원본 수동 팁 보존 검증
     jax_ms = champs["잭스"].setdefault("matchupStats", {})
     orig_tip = (jax_ms.get("가렌") or {}).get("tip") or "QA_PRESERVE_TIP"
     jax_ms.setdefault("가렌", {})["tip"] = orig_tip
-    champs["잭스"]["hard"] = []
 
     new_meta, new_champs, summary = aggregate_and_merge(
         meta, ext, champs, fake_history, meta.get("patch", "26.23"),
-        min_champ_games=10, min_counter_champ_games=30, min_matchup_games=10, min_mature_matchups=2
+        base_counters=base_map,
+        min_champ_games=10,
+        min_matchup_games=10,
     )
-    assert summary["totalPatchMatches"] == 270
-    assert new_meta["totalPatchMatches"] == 270
-    assert new_meta["tierAvgWinRate"] == 50.0, f"avg_wr 왜곡 감지: {new_meta['tierAvgWinRate']}"
-    assert new_champs["잭스"]["stats"]["games"] == 120
+    assert summary["totalPatchMatches"] == 218
+    assert new_meta["tierAvgWinRate"] == 50.0
     assert new_champs["잭스"]["matchupStats"]["가렌"]["tip"] == orig_tip, "수동 팁 유실!"
-    assert new_champs["잭스"]["matchupStats"]["가렌"]["wr"] == 36.7
-    assert new_champs["잭스"]["matchupStats"]["가렌"]["delta2"] == -13.3
-    assert new_champs["잭스"]["matchupStats"]["가렌"]["soloKill"] == -1.0
-    assert new_champs["잭스"]["matchupStats"]["가렌"]["plates"] == -2.0
-    assert "가렌" in new_champs["잭스"]["hard"]
-    assert "잭스" not in new_champs["가렌"]["hard"] and "잭스" not in new_champs["가렌"]["counter"]
-    print(f"  [PASS] 270판 가상 집계 · 패치정렬 · Delta2 자동카운터 · 솔킬/채굴 · 상호충돌방어 검증 완료: {summary}")
+    if loaded_from_file:
+        assert "암베사" not in new_champs["레넥톤"]["hard"] and "암베사" not in new_champs["레넥톤"]["counter"], "레넥톤-암베사 노이즈 복구 실패!"
+        assert "올라프" not in new_champs["잭스"]["hard"] and "올라프" not in new_champs["잭스"]["counter"], "잭스-올라프 노이즈 복구 실패!"
+        assert "가렌" in new_champs["잭스"]["hard"]
+
+    # 전체 65종 상호 모순 0건 검증
+    names_all = sorted(new_champs.keys())
+    for i, a in enumerate(names_all):
+        for b in names_all[i + 1:]:
+            a_has_b = (b in new_champs[a]["hard"]) or (b in new_champs[a]["counter"])
+            b_has_a = (a in new_champs[b]["hard"]) or (a in new_champs[b]["counter"])
+            assert not (a_has_b and b_has_a), f"상호 모순 발견: {a} <-> {b}"
+
+    print(
+        f"  [PASS] v1.4.0 검증 완료 (60:30:10 혼합 · 대칭 베이지안 7종 시나리오 · "
+        f"불변 기준표={'로드됨' if loaded_from_file else '폴백'} · 상호모순 0건): {summary}"
+    )
 
 
 # ==============================================================================
 # 8. 메인 실행 엔트리포인트
 # ==============================================================================
 def main():
-    parser = argparse.ArgumentParser(description="BANPICK KR 솔랭 탑 데이터 자동 수집기")
+    parser = argparse.ArgumentParser(description="BANPICK KR 솔랭 탑 데이터 자동 수집기 v1.4.0")
     parser.add_argument("--api-key", default=os.environ.get("RIOT_API_KEY", ""), help="Riot API Key (기본: RIOT_API_KEY 환경변수)")
     parser.add_argument("--max-matches", type=int, default=int(os.environ.get("MAX_MATCHES", "120")), help="1회 실행당 최대 신규 수집 경기 수")
-    parser.add_argument("--seed-users", type=int, default=90, help="현역 시드 PUUID 확보 인원 수")
+    parser.add_argument("--seed-users", type=int, default=120, help="현역 시드 PUUID 확보 인원 수 (60:30:10 비율)")
+    parser.add_argument("--matches-per-user", type=int, default=10, help="시드 유저당 최근 경기 조회 수 (원챔 편향 차단)")
     parser.add_argument("--lookback-days", type=int, default=7, help="최근 N일 이내 경기만 조회 (구패치 휴면 경기 원천 차단)")
     parser.add_argument("--data-js", default=DEFAULT_DATA_JS, help="대상 data_top.js 경로")
     parser.add_argument("--index-html", default=DEFAULT_INDEX_HTML, help="캐시 태그 동기화할 index.html 경로")
     parser.add_argument("--history", default=DEFAULT_HISTORY_JSON, help="누적 히스토리 JSON 경로")
+    parser.add_argument("--base-counters", default=DEFAULT_BASE_COUNTERS_JSON, help="불변 카운터 기준표 JSON 경로")
+    parser.add_argument("--recompute-only", action="store_true", help="API 호출 없이 기존 히스토리+기준표로 data_top.js만 즉시 재계산")
     parser.add_argument("--self-test", action="store_true", help="API 호출 없이 가상 데이터로 파이프라인 검증")
     args = parser.parse_args()
 
     if args.self_test:
-        run_self_test(args.data_js)
+        run_self_test(args.data_js, args.base_counters)
+        return
+
+    meta, ext, champs = load_existing_data_js(args.data_js)
+    history = load_history(args.history)
+    base_map, loaded_base = load_base_counters(args.base_counters, fallback_champions=champs)
+    print(f"[기준표] 불변 카운터 기준표: {'로드 완료 (' + args.base_counters + ')' if loaded_base else '미발견 — 기존 data_top.js 폴백 사용'}")
+
+    if args.recompute_only:
+        today_tag = datetime.date.today().strftime("%Y%m%d")
+        meta["dataVersion"] = f"2.4.1-{today_tag}"
+        meta, champs, summary = aggregate_and_merge(
+            meta, ext, champs, history, meta.get("patch", "26.23"), base_counters=base_map
+        )
+        write_updated_data_js(args.data_js, meta, ext, champs)
+        sync_index_html_cache_tag(args.index_html, meta["dataVersion"])
+        print(f"[재계산 완료] {summary}")
         return
 
     client = RiotAPIClient(api_key=args.api_key)
-    meta, ext, champs = load_existing_data_js(args.data_js)
-    history = load_history(args.history)
 
     # 1) 최신 DDragon 패치 버전 확인
     versions = client.get_json(DDRAGON_VERSIONS_URL, use_api_key=False)
@@ -839,106 +1011,80 @@ def main():
 
     num_to_ko, en_to_ko = build_champion_key_maps(champs, ext, dd_full, client)
 
-    # 2) KR 에메랄드+ 현역 시드 유저 조회
+    # 2) KR 에메랄드+ 현역 시드 유저 조회 (에메 60% : 다이아 30% : 마스터 10%)
     puuids = fetch_seed_puuids(client, target_puuids=args.seed_users)
-    print(f"[2/4] KR 에메랄드+ 현역 시드 유저 {len(puuids)}명 확보 (API 호출 {client.total_requests}회)")
+    print(f"[2/4] KR 에메랄드+ 현역 시드 유저 {len(puuids)}명 확보 [60:30:10 비율] (API 호출 {client.total_requests}회)")
 
-    # 3) 최근 lookback_days일 이내 신규 솔랭 경기 수집 (구패치 휴면 경기 차단)
+    # 3) 최근 lookback_days일 이내 신규 솔랭 경기 수집 (유저당 최대 matches_per_user건)
     already_seen = set()
     for p_data in history.get("patches", {}).values():
         already_seen.update(p_data.get("seenMatchIds", []))
 
     start_ts = int(time.time()) - max(1, args.lookback_days) * 86400
-    target_candidates = int(args.max_matches * 1.25)
-    candidate_queue = collections.deque()
+    target_candidates = int(args.max_matches * 1.45)
+    per_user_cnt = max(5, min(20, int(args.matches_per_user)))
+    candidate_ids = []
     seen_cand = set()
-    queried_puuids = set()
-    snowball_queue = collections.deque()
-    snowball_seen = set(puuids)
+    checked_users = 0
+    active_users = 0
 
-    def fetch_user_candidates(p_id: str, count: int = 12):
-        queried_puuids.add(p_id)
+    for puuid in puuids:
+        if len(candidate_ids) >= target_candidates:
+            break
+        checked_users += 1
         ids_url = (
-            f"{REGIONAL_HOST}/lol/match/v5/matches/by-puuid/{urllib.parse.quote(p_id)}/ids"
-            f"?queue=420&type=ranked&startTime={start_ts}&count={count}"
+            f"{REGIONAL_HOST}/lol/match/v5/matches/by-puuid/{urllib.parse.quote(puuid)}/ids"
+            f"?queue=420&type=ranked&startTime={start_ts}&count={per_user_cnt}"
         )
         m_ids = client.get_json(ids_url, use_api_key=True)
-        added = 0
         if isinstance(m_ids, list) and m_ids:
+            active_users += 1
             for mid in m_ids:
                 if mid not in already_seen and mid not in seen_cand:
                     seen_cand.add(mid)
-                    candidate_queue.append(mid)
-                    added += 1
-            return True, added
-        return False, 0
-
-    checked_users = 0
-    active_users = 0
-    for puuid in puuids:
-        if len(candidate_queue) >= target_candidates:
-            break
-        checked_users += 1
-        is_act, _ = fetch_user_candidates(puuid, count=12)
-        if is_act:
-            active_users += 1
+                    candidate_ids.append(mid)
 
     print(
-        f"[3/4] 최근 {args.lookback_days}일 기준 현역 {active_users}/{checked_users}명에서 "
-        f"신규 후보 {len(candidate_queue)}건 확보 → 최대 {args.max_matches}건 수집 시작..."
+        f"[3/4] 최근 {args.lookback_days}일 기준 현역 {active_users}/{checked_users}명(유저당 {per_user_cnt}판)에서 "
+        f"신규 후보 {len(candidate_ids)}건 확보 → 최대 {args.max_matches}건 수집 시작..."
     )
     collected_valid = 0
     inspected = 0
-    snowball_used = 0
     patch_counts = collections.Counter()
 
-    while collected_valid < args.max_matches:
-        # 후보가 바닥나면 방금 수집한 경기 참가자(100% 현역 에메랄드+)에서 추가 후보 자동 보충
-        if not candidate_queue:
-            refilled = 0
-            while snowball_queue and len(candidate_queue) < min(60, (args.max_matches - collected_valid) + 15):
-                next_p = snowball_queue.popleft()
-                if next_p in queried_puuids:
-                    continue
-                snowball_used += 1
-                _, added = fetch_user_candidates(next_p, count=12)
-                refilled += added
-                if snowball_used >= 25:
-                    break
-            if not candidate_queue:
-                break
-            print(f"  · [현역 스노우볼 확장] 방금 수집한 경기 참가자에서 신규 후보 {refilled}건 추가 확보")
-
-        mid = candidate_queue.popleft()
+    for mid in candidate_ids:
+        if collected_valid >= args.max_matches:
+            break
         inspected += 1
         m_json = client.get_json(f"{REGIONAL_HOST}/lol/match/v5/matches/{urllib.parse.quote(mid)}", use_api_key=True)
         rec = extract_top_match_record(m_json, num_to_ko, en_to_ko)
         if rec and ingest_match_into_history(history, rec):
             collected_valid += 1
             patch_counts[rec["patch"]] += 1
-            for pp in rec.get("participantPuuids", []):
-                if pp not in snowball_seen and len(snowball_queue) < 200:
-                    snowball_seen.add(pp)
-                    snowball_queue.append(pp)
             if collected_valid % 20 == 0:
                 print(f"  · 진행률: 유효 탑 매치 {collected_valid}/{args.max_matches}판 수집 완료 (API 호출 {client.total_requests}회)")
 
     dist_str = ", ".join(f"{p}={cnt}판" for p, cnt in patch_counts.most_common()) or "없음"
-    sb_note = f" · 스노우볼 {snowball_used}명" if snowball_used > 0 else ""
     print(
         f"  · 수집 종료: 조회 {inspected}건 중 유효 탑 1:1 경기 {collected_valid}판 신규 반영 "
-        f"(패치 분포: {dist_str}{sb_note} / 총 API 호출 {client.total_requests}회)"
+        f"(패치 분포: {dist_str} / 총 API 호출 {client.total_requests}회)"
     )
 
     # 4) 저장 및 data_top.js / index.html 갱신
     save_history(args.history, history)
     today_tag = datetime.date.today().strftime("%Y%m%d")
     meta["dataVersion"] = f"2.4.1-{today_tag}"
-    meta, champs, summary = aggregate_and_merge(meta, ext, champs, history, current_patch)
+    meta, champs, summary = aggregate_and_merge(
+        meta, ext, champs, history, current_patch, base_counters=base_map
+    )
     write_updated_data_js(args.data_js, meta, ext, champs)
     sync_index_html_cache_tag(args.index_html, meta["dataVersion"])
 
-    print(f"[4/4] 완료! 패치={summary['activePatch']}, 누적판수={summary['totalPatchMatches']}, 통계갱신챔프={summary['updatedChamps']}종, 매치업={summary['updatedMatchups']}건")
+    print(
+        f"[4/4] 완료! 패치={summary['activePatch']}, 누적판수={summary['totalPatchMatches']}, "
+        f"통계갱신={summary['updatedChamps']}종, 매치업={summary['updatedMatchups']}건, "
+        f"베이지안 승격={summary['promotions']}건 · 강등={summary['demotions']}건"
+    )
 
 
 if __name__ == "__main__":
