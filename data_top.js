@@ -50,7 +50,7 @@ window.BANPICK_DATA.top = {
       "lane_trap": "⚠ 초반 압박 주의"
     }
   },
-  "totalPatchMatches": 12208
+  "totalPatchMatches": 12508
 },
   externalChampions: {
   "카르마": {
@@ -96,10 +96,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 50.94,
-      "pr": 2.6,
-      "br": 0.89,
-      "games": 318
+      "wr": 50.15,
+      "pr": 2.61,
+      "br": 0.88,
+      "games": 327
     },
     "patchFlag": {
       "status": null,
@@ -148,21 +148,21 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       },
       "잭스": {
-        "wr": 58.0,
-        "delta2": 6.92,
+        "wr": 56.9,
+        "delta2": 6.27,
         "gd15": null,
-        "games": 50,
+        "games": 51,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 2.88,
-        "soloKill": 1.78,
+        "plates": 2.9,
+        "soloKill": 1.75,
         "csAdv": null,
         "archetype": null
       },
       "크산테": {
         "wr": 56.0,
-        "delta2": 4.69,
+        "delta2": 5.26,
         "gd15": null,
         "games": 25,
         "patches": 1,
@@ -175,7 +175,7 @@ window.BANPICK_DATA.top = {
       },
       "요네": {
         "wr": 62.5,
-        "delta2": 10.85,
+        "delta2": 11.23,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -212,10 +212,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "OP",
     "stats": {
-      "wr": 52.33,
-      "pr": 5.09,
-      "br": 25.18,
-      "games": 621
+      "wr": 52.85,
+      "pr": 5.05,
+      "br": 25.21,
+      "games": 632
     },
     "patchFlag": {
       "status": "meta_up",
@@ -224,11 +224,11 @@ window.BANPICK_DATA.top = {
     },
     "hard": [
       "제이스",
-      "요네"
+      "요네",
+      "아트록스"
     ],
     "counter": [
-      "아트록스",
-      "모데카이저",
+      "트린다미어",
       "잭스"
     ],
     "matchupStats": {
@@ -246,21 +246,21 @@ window.BANPICK_DATA.top = {
         "archetype": "late_turnaround"
       },
       "이렐리아": {
-        "wr": 55.9,
-        "delta2": 5.85,
+        "wr": 57.1,
+        "delta2": 6.54,
         "gd15": null,
-        "games": 34,
+        "games": 35,
         "patches": 1,
         "tip": "이렐리아 Q로 화약통을 지우기 쉬우므로 발밑에 통을 미리 깔아두고 4스택 타이밍을 피하세요.",
         "firstTower": null,
-        "plates": -3.65,
-        "soloKill": -1.03,
+        "plates": -3.34,
+        "soloKill": -0.89,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "아트록스": {
         "wr": 45.5,
-        "delta2": -5.45,
+        "delta2": -5.75,
         "gd15": null,
         "games": 33,
         "patches": 1,
@@ -272,34 +272,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "제이스": {
-        "wr": 34.1,
-        "delta2": -17.92,
+        "wr": 35.7,
+        "delta2": -16.71,
         "gd15": null,
-        "games": 41,
+        "games": 42,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -4.02,
-        "soloKill": -0.73,
+        "plates": -3.71,
+        "soloKill": -0.76,
         "csAdv": null,
         "archetype": null
       },
       "크산테": {
-        "wr": 60.0,
-        "delta2": 7.99,
+        "wr": 61.9,
+        "delta2": 9.81,
         "gd15": null,
-        "games": 20,
+        "games": 21,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -1.25,
-        "soloKill": -0.85,
+        "plates": -0.76,
+        "soloKill": -0.9,
         "csAdv": null,
         "archetype": null
       },
       "요네": {
         "wr": 42.9,
-        "delta2": -9.45,
+        "delta2": -9.72,
         "gd15": null,
         "games": 21,
         "patches": 1,
@@ -311,34 +311,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "모데카이저": {
-        "wr": 47.1,
-        "delta2": -3.66,
+        "wr": 50.0,
+        "delta2": -0.96,
         "gd15": null,
-        "games": 17,
+        "games": 18,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.47,
-        "soloKill": -2.53,
+        "plates": -0.5,
+        "soloKill": -2.56,
         "csAdv": null,
         "archetype": null
       },
       "트린다미어": {
-        "wr": 46.7,
-        "delta2": -1.94,
+        "wr": 43.8,
+        "delta2": -4.83,
         "gd15": null,
-        "games": 15,
+        "games": 16,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -6.4,
-        "soloKill": -1.53,
+        "plates": -6.56,
+        "soloKill": -1.62,
         "csAdv": null,
         "archetype": null
       },
       "올라프": {
         "wr": 60.0,
-        "delta2": 10.5,
+        "delta2": 10.05,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -351,7 +351,7 @@ window.BANPICK_DATA.top = {
       },
       "잭스": {
         "wr": 49.1,
-        "delta2": -2.67,
+        "delta2": -2.88,
         "gd15": null,
         "games": 16,
         "patches": 3,
@@ -363,15 +363,15 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "카밀": {
-        "wr": 53.3,
-        "delta2": 3.23,
+        "wr": 50.0,
+        "delta2": -0.25,
         "gd15": null,
-        "games": 15,
+        "games": 16,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -2.0,
-        "soloKill": -0.93,
+        "plates": -2.81,
+        "soloKill": -0.81,
         "csAdv": null,
         "archetype": null
       }
@@ -401,10 +401,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 52.34,
-      "pr": 2.63,
-      "br": 0.25,
-      "games": 321
+      "wr": 52.71,
+      "pr": 2.65,
+      "br": 0.24,
+      "games": 332
     },
     "patchFlag": {
       "status": null,
@@ -433,21 +433,21 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       },
       "잭스": {
-        "wr": 55.3,
-        "delta2": 3.52,
+        "wr": 56.4,
+        "delta2": 4.49,
         "gd15": null,
-        "games": 38,
+        "games": 39,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -1.45,
-        "soloKill": -0.21,
+        "plates": -1.26,
+        "soloKill": -0.05,
         "csAdv": null,
         "archetype": null
       },
       "제이스": {
         "wr": 51.5,
-        "delta2": -0.53,
+        "delta2": -0.84,
         "gd15": null,
         "games": 33,
         "patches": 1,
@@ -483,10 +483,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 49.2,
-      "pr": 2.55,
+      "wr": 49.05,
+      "pr": 2.53,
       "br": 0.77,
-      "games": 311
+      "games": 316
     },
     "patchFlag": {
       "status": null,
@@ -506,28 +506,28 @@ window.BANPICK_DATA.top = {
     ],
     "matchupStats": {
       "크산테": {
-        "wr": 56.2,
-        "delta2": 5.76,
-        "gd15": null,
-        "games": 16,
-        "patches": 1,
-        "tip": null,
-        "firstTower": null,
-        "plates": 0.69,
-        "soloKill": -0.75,
-        "csAdv": null,
-        "archetype": null
-      },
-      "사이온": {
-        "wr": 38.9,
-        "delta2": -9.39,
+        "wr": 61.1,
+        "delta2": 10.91,
         "gd15": null,
         "games": 18,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.61,
-        "soloKill": -0.06,
+        "plates": 2.06,
+        "soloKill": -0.83,
+        "csAdv": null,
+        "archetype": null
+      },
+      "사이온": {
+        "wr": 35.0,
+        "delta2": -13.2,
+        "gd15": null,
+        "games": 20,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": 0.5,
+        "soloKill": -0.15,
         "csAdv": null,
         "archetype": null
       }
@@ -556,10 +556,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 50.57,
-      "pr": 5.07,
-      "br": 2.97,
-      "games": 619
+      "wr": 50.94,
+      "pr": 5.08,
+      "br": 2.93,
+      "games": 636
     },
     "patchFlag": {
       "status": "buff",
@@ -574,66 +574,63 @@ window.BANPICK_DATA.top = {
       "신지드",
       "잭스"
     ],
-    "counter": [
-      "사일러스",
-      "아트록스"
-    ],
+    "counter": [],
     "matchupStats": {
       "암베사": {
-        "wr": 38.9,
-        "delta2": -11.87,
+        "wr": 42.1,
+        "delta2": -8.87,
         "gd15": null,
-        "games": 18,
+        "games": 19,
         "patches": 1,
         "tip": "미니 나르 상태에서 암베사 연속 돌진에 취약하므로 E(폴짝)를 아끼고 분노를 관리하세요.",
         "firstTower": null,
-        "plates": -0.28,
-        "soloKill": -0.39,
+        "plates": -0.74,
+        "soloKill": -0.95,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "제이스": {
-        "wr": 54.1,
-        "delta2": 2.96,
+        "wr": 55.3,
+        "delta2": 3.84,
         "gd15": null,
-        "games": 37,
+        "games": 38,
         "patches": 1,
         "tip": "제이스 해머 Q 진입 타이밍에 E로 거리를 벌리고 메가 나르 타이밍에 반격하세요.",
         "firstTower": null,
-        "plates": -3.89,
-        "soloKill": -1.54,
+        "plates": -3.45,
+        "soloKill": -1.47,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "크산테": {
-        "wr": 55.0,
-        "delta2": 3.87,
+        "wr": 54.8,
+        "delta2": 3.66,
         "gd15": null,
-        "games": 60,
+        "games": 62,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.2,
-        "soloKill": -0.55,
+        "plates": 0.16,
+        "soloKill": -0.56,
         "csAdv": null,
         "archetype": null
       },
       "요네": {
-        "wr": 58.3,
-        "delta2": 6.83,
+        "wr": 56.0,
+        "delta2": 4.34,
         "gd15": null,
-        "games": 24,
+        "games": 25,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -1.12,
-        "soloKill": 0.04,
+        "plates": -1.24,
+        "soloKill": 0.08,
         "csAdv": null,
         "archetype": null
       },
       "레넥톤": {
         "wr": 39.1,
-        "delta2": -12.88,
+        "delta2": -13.2,
         "gd15": null,
         "games": 23,
         "patches": 1,
@@ -645,60 +642,60 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "사일러스": {
-        "wr": 47.6,
-        "delta2": -3.91,
+        "wr": 50.0,
+        "delta2": -1.79,
+        "gd15": null,
+        "games": 22,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": 0.77,
+        "soloKill": -1.5,
+        "csAdv": null,
+        "archetype": null
+      },
+      "잭스": {
+        "wr": 45.3,
+        "delta2": -5.73,
+        "gd15": null,
+        "games": 19,
+        "patches": 2,
+        "tip": null,
+        "firstTower": null,
+        "plates": -4.28,
+        "soloKill": 0.44,
+        "csAdv": null,
+        "archetype": null
+      },
+      "이렐리아": {
+        "wr": 28.6,
+        "delta2": -21.01,
         "gd15": null,
         "games": 21,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.05,
-        "soloKill": -1.81,
-        "csAdv": null,
-        "archetype": null
-      },
-      "잭스": {
-        "wr": 42.1,
-        "delta2": -8.79,
-        "gd15": null,
-        "games": 18,
-        "patches": 2,
-        "tip": null,
-        "firstTower": null,
-        "plates": -4.94,
-        "soloKill": 0.47,
-        "csAdv": null,
-        "archetype": null
-      },
-      "이렐리아": {
-        "wr": 26.3,
-        "delta2": -22.87,
-        "gd15": null,
-        "games": 19,
-        "patches": 1,
-        "tip": null,
-        "firstTower": null,
-        "plates": -4.84,
-        "soloKill": -2.0,
+        "plates": -4.52,
+        "soloKill": -1.76,
         "csAdv": null,
         "archetype": null
       },
       "아트록스": {
-        "wr": 47.4,
-        "delta2": -2.67,
+        "wr": 52.4,
+        "delta2": 2.11,
         "gd15": null,
-        "games": 19,
+        "games": 21,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 1.21,
-        "soloKill": -0.21,
+        "plates": 2.19,
+        "soloKill": -0.33,
         "csAdv": null,
         "archetype": null
       },
       "카밀": {
         "wr": 28.6,
-        "delta2": -20.59,
+        "delta2": -20.69,
         "gd15": null,
         "games": 21,
         "patches": 1,
@@ -711,7 +708,7 @@ window.BANPICK_DATA.top = {
       },
       "신지드": {
         "wr": 40.0,
-        "delta2": -8.94,
+        "delta2": -8.64,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -747,10 +744,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 46.32,
-      "pr": 2.33,
+      "wr": 46.44,
+      "pr": 2.36,
       "br": 2.48,
-      "games": 285
+      "games": 295
     },
     "patchFlag": {
       "status": null,
@@ -770,7 +767,7 @@ window.BANPICK_DATA.top = {
     "matchupStats": {
       "말파이트": {
         "wr": 49.2,
-        "delta2": 1.24,
+        "delta2": 1.54,
         "gd15": null,
         "games": 17,
         "patches": 2,
@@ -805,10 +802,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 51.1,
-      "pr": 4.47,
-      "br": 6.66,
-      "games": 546
+      "wr": 50.81,
+      "pr": 4.45,
+      "br": 6.72,
+      "games": 557
     },
     "patchFlag": {
       "status": "buff",
@@ -819,6 +816,7 @@ window.BANPICK_DATA.top = {
       "올라프"
     ],
     "counter": [
+      "카밀",
       "세트",
       "아트록스"
     ],
@@ -838,7 +836,7 @@ window.BANPICK_DATA.top = {
       },
       "크산테": {
         "wr": 53.7,
-        "delta2": 2.31,
+        "delta2": 2.63,
         "gd15": null,
         "games": 41,
         "patches": 1,
@@ -850,21 +848,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "잭스": {
-        "wr": 66.7,
-        "delta2": 15.54,
+        "wr": 65.2,
+        "delta2": 14.24,
         "gd15": null,
-        "games": 21,
+        "games": 23,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -2.67,
-        "soloKill": -0.29,
+        "plates": -2.87,
+        "soloKill": -0.04,
         "csAdv": null,
         "archetype": null
       },
       "아트록스": {
         "wr": 47.6,
-        "delta2": -2.73,
+        "delta2": -2.63,
         "gd15": null,
         "games": 21,
         "patches": 1,
@@ -877,7 +875,7 @@ window.BANPICK_DATA.top = {
       },
       "암베사": {
         "wr": 63.6,
-        "delta2": 12.57,
+        "delta2": 12.69,
         "gd15": null,
         "games": 22,
         "patches": 1,
@@ -890,7 +888,7 @@ window.BANPICK_DATA.top = {
       },
       "레넥톤": {
         "wr": 65.0,
-        "delta2": 12.75,
+        "delta2": 12.76,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -903,7 +901,7 @@ window.BANPICK_DATA.top = {
       },
       "요네": {
         "wr": 50.0,
-        "delta2": -1.73,
+        "delta2": -1.6,
         "gd15": null,
         "games": 18,
         "patches": 1,
@@ -915,21 +913,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "올라프": {
-        "wr": 35.0,
-        "delta2": -13.89,
+        "wr": 33.3,
+        "delta2": -15.63,
         "gd15": null,
-        "games": 20,
+        "games": 21,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.3,
-        "soloKill": 0.75,
+        "plates": -0.19,
+        "soloKill": 0.52,
         "csAdv": null,
         "archetype": null
       },
       "세트": {
         "wr": 46.7,
-        "delta2": -3.22,
+        "delta2": -3.29,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -942,7 +940,7 @@ window.BANPICK_DATA.top = {
       },
       "피오라": {
         "wr": 47.1,
-        "delta2": -2.25,
+        "delta2": -1.97,
         "gd15": null,
         "games": 17,
         "patches": 1,
@@ -950,6 +948,32 @@ window.BANPICK_DATA.top = {
         "firstTower": null,
         "plates": -6.65,
         "soloKill": 0.12,
+        "csAdv": null,
+        "archetype": null
+      },
+      "카밀": {
+        "wr": 43.9,
+        "delta2": -5.33,
+        "gd15": null,
+        "games": 15,
+        "patches": 2,
+        "tip": null,
+        "firstTower": null,
+        "plates": null,
+        "soloKill": null,
+        "csAdv": null,
+        "archetype": null
+      },
+      "자헨": {
+        "wr": 60.0,
+        "delta2": 9.45,
+        "gd15": null,
+        "games": 15,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": -0.2,
+        "soloKill": 0.13,
         "csAdv": null,
         "archetype": null
       }
@@ -977,10 +1001,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 47.66,
-      "pr": 0.88,
+      "wr": 48.15,
+      "pr": 0.86,
       "br": 0.54,
-      "games": 107
+      "games": 108
     },
     "patchFlag": {
       "status": null,
@@ -1019,10 +1043,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 44.7,
-      "pr": 2.86,
-      "br": 1.9,
-      "games": 349
+      "wr": 44.79,
+      "pr": 2.84,
+      "br": 1.91,
+      "games": 355
     },
     "patchFlag": {
       "status": null,
@@ -1039,7 +1063,7 @@ window.BANPICK_DATA.top = {
     "matchupStats": {
       "제이스": {
         "wr": 66.7,
-        "delta2": 18.5,
+        "delta2": 18.32,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -1051,15 +1075,15 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       },
       "요네": {
-        "wr": 33.3,
-        "delta2": -15.23,
+        "wr": 34.6,
+        "delta2": -13.99,
         "gd15": null,
-        "games": 24,
+        "games": 26,
         "patches": 1,
         "tip": "요네 E 영혼 해방 진입 때 화염방사기(Q)를 켜고 과열 평타로 맞딜하세요.",
         "firstTower": null,
-        "plates": -6.08,
-        "soloKill": -1.71,
+        "plates": -5.5,
+        "soloKill": -1.5,
         "csAdv": null,
         "archetype": "late_turnaround"
       },
@@ -1091,7 +1115,7 @@ window.BANPICK_DATA.top = {
       },
       "크산테": {
         "wr": 57.1,
-        "delta2": 8.91,
+        "delta2": 9.04,
         "gd15": null,
         "games": 28,
         "patches": 1,
@@ -1126,10 +1150,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 46.61,
-      "pr": 6.17,
-      "br": 4.81,
-      "games": 753
+      "wr": 46.33,
+      "pr": 6.09,
+      "br": 4.78,
+      "games": 762
     },
     "patchFlag": {
       "status": "meta_up",
@@ -1139,8 +1163,8 @@ window.BANPICK_DATA.top = {
     "hard": [
       "판테온",
       "다리우스",
-      "모데카이저",
       "세트",
+      "모데카이저",
       "아트록스"
     ],
     "counter": [
@@ -1148,73 +1172,73 @@ window.BANPICK_DATA.top = {
     ],
     "matchupStats": {
       "요네": {
-        "wr": 54.2,
-        "delta2": 4.72,
+        "wr": 53.3,
+        "delta2": 3.94,
         "gd15": null,
-        "games": 59,
+        "games": 60,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 1.8,
-        "soloKill": 0.41,
+        "plates": 1.73,
+        "soloKill": 0.38,
         "csAdv": null,
         "archetype": null
       },
       "암베사": {
         "wr": 47.8,
-        "delta2": -0.99,
+        "delta2": -0.87,
         "gd15": null,
-        "games": 67,
+        "games": 69,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 1.49,
-        "soloKill": 1.1,
+        "plates": 1.74,
+        "soloKill": 1.09,
         "csAdv": null,
         "archetype": null
       },
       "크산테": {
+        "wr": 46.9,
+        "delta2": -1.93,
+        "gd15": null,
+        "games": 32,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": 0.28,
+        "soloKill": -0.03,
+        "csAdv": null,
+        "archetype": null
+      },
+      "카밀": {
+        "wr": 52.8,
+        "delta2": 5.81,
+        "gd15": null,
+        "games": 36,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": 1.75,
+        "soloKill": 0.67,
+        "csAdv": null,
+        "archetype": null
+      },
+      "이렐리아": {
         "wr": 48.4,
-        "delta2": -0.75,
+        "delta2": 1.09,
         "gd15": null,
         "games": 31,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.39,
-        "soloKill": -0.19,
-        "csAdv": null,
-        "archetype": null
-      },
-      "카밀": {
-        "wr": 54.3,
-        "delta2": 7.09,
-        "gd15": null,
-        "games": 35,
-        "patches": 1,
-        "tip": null,
-        "firstTower": null,
-        "plates": 2.0,
-        "soloKill": 0.57,
-        "csAdv": null,
-        "archetype": null
-      },
-      "이렐리아": {
-        "wr": 50.0,
-        "delta2": 2.81,
-        "gd15": null,
-        "games": 30,
-        "patches": 1,
-        "tip": null,
-        "firstTower": null,
-        "plates": -1.93,
-        "soloKill": -0.63,
+        "plates": -1.94,
+        "soloKill": -0.58,
         "csAdv": null,
         "archetype": null
       },
       "아트록스": {
         "wr": 40.3,
-        "delta2": -7.79,
+        "delta2": -7.69,
         "gd15": null,
         "games": 33,
         "patches": 2,
@@ -1227,7 +1251,7 @@ window.BANPICK_DATA.top = {
       },
       "잭스": {
         "wr": 45.8,
-        "delta2": -3.12,
+        "delta2": -2.92,
         "gd15": null,
         "games": 24,
         "patches": 1,
@@ -1240,7 +1264,7 @@ window.BANPICK_DATA.top = {
       },
       "나르": {
         "wr": 60.9,
-        "delta2": 12.88,
+        "delta2": 13.2,
         "gd15": null,
         "games": 23,
         "patches": 1,
@@ -1253,7 +1277,7 @@ window.BANPICK_DATA.top = {
       },
       "피오라": {
         "wr": 48.1,
-        "delta2": 0.99,
+        "delta2": 1.27,
         "gd15": null,
         "games": 20,
         "patches": 2,
@@ -1266,7 +1290,7 @@ window.BANPICK_DATA.top = {
       },
       "자헨": {
         "wr": 47.8,
-        "delta2": -0.56,
+        "delta2": -0.51,
         "gd15": null,
         "games": 23,
         "patches": 1,
@@ -1278,21 +1302,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "제이스": {
-        "wr": 57.1,
-        "delta2": 7.94,
+        "wr": 54.5,
+        "delta2": 5.35,
         "gd15": null,
-        "games": 21,
+        "games": 22,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -1.1,
-        "soloKill": -1.24,
+        "plates": -1.32,
+        "soloKill": -1.18,
         "csAdv": null,
         "archetype": null
       },
       "모데카이저": {
         "wr": 37.5,
-        "delta2": -10.41,
+        "delta2": -10.2,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -1305,7 +1329,7 @@ window.BANPICK_DATA.top = {
       },
       "다리우스": {
         "wr": 35.0,
-        "delta2": -12.75,
+        "delta2": -12.76,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -1318,7 +1342,7 @@ window.BANPICK_DATA.top = {
       },
       "말파이트": {
         "wr": 50.0,
-        "delta2": 1.89,
+        "delta2": 2.39,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -1331,7 +1355,7 @@ window.BANPICK_DATA.top = {
       },
       "세트": {
         "wr": 37.5,
-        "delta2": -10.18,
+        "delta2": -10.25,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -1344,7 +1368,7 @@ window.BANPICK_DATA.top = {
       },
       "아칼리": {
         "wr": 62.5,
-        "delta2": 15.3,
+        "delta2": 15.1,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -1357,7 +1381,7 @@ window.BANPICK_DATA.top = {
       },
       "판테온": {
         "wr": 31.2,
-        "delta2": -16.66,
+        "delta2": -16.64,
         "gd15": null,
         "games": 15,
         "patches": 2,
@@ -1393,10 +1417,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 52.31,
-      "pr": 0.53,
-      "br": 2.09,
-      "games": 65
+      "wr": 53.62,
+      "pr": 0.55,
+      "br": 2.16,
+      "games": 69
     },
     "patchFlag": {
       "status": null,
@@ -1435,10 +1459,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 51.67,
-      "pr": 1.47,
+      "wr": 50.8,
+      "pr": 1.5,
       "br": 0.14,
-      "games": 180
+      "games": 187
     },
     "patchFlag": {
       "status": null,
@@ -1488,7 +1512,7 @@ window.BANPICK_DATA.top = {
       },
       "잭스": {
         "wr": 56.2,
-        "delta2": 4.76,
+        "delta2": 5.25,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -1523,10 +1547,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 42.11,
+      "wr": 43.3,
       "pr": 0.78,
-      "br": 2.14,
-      "games": 95
+      "br": 2.12,
+      "games": 97
     },
     "patchFlag": {
       "status": "meta_up",
@@ -1566,10 +1590,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 47.37,
+      "wr": 47.96,
       "pr": 0.78,
-      "br": 0.19,
-      "games": 95
+      "br": 0.18,
+      "games": 98
     },
     "patchFlag": {
       "status": null,
@@ -1609,10 +1633,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 50.4,
-      "pr": 6.08,
-      "br": 11.44,
-      "games": 742
+      "wr": 51.11,
+      "pr": 6.1,
+      "br": 11.3,
+      "games": 763
     },
     "patchFlag": {
       "status": "meta_up",
@@ -1628,47 +1652,47 @@ window.BANPICK_DATA.top = {
     "counter": [],
     "matchupStats": {
       "사일러스": {
-        "wr": 33.3,
-        "delta2": -18.13,
+        "wr": 34.3,
+        "delta2": -17.57,
         "gd15": null,
-        "games": 33,
+        "games": 35,
         "patches": 1,
         "tip": "사일러스가 말파 궁을 뺏으면 한타 가치가 역전되므로 선픽 금지, 밴 필수 상성입니다.",
         "firstTower": null,
-        "plates": -0.64,
-        "soloKill": -2.18,
+        "plates": -0.06,
+        "soloKill": -2.0,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "제이스": {
-        "wr": 55.0,
-        "delta2": 3.95,
+        "wr": 54.8,
+        "delta2": 3.26,
         "gd15": null,
-        "games": 96,
+        "games": 100,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": -1.18,
+        "plates": -1.43,
         "soloKill": 0.59,
         "csAdv": null,
         "archetype": null
       },
       "이렐리아": {
-        "wr": 50.0,
-        "delta2": 0.91,
+        "wr": 52.9,
+        "delta2": 3.2,
         "gd15": null,
-        "games": 30,
+        "games": 34,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -4.57,
-        "soloKill": -1.1,
+        "plates": -4.59,
+        "soloKill": -0.91,
         "csAdv": null,
         "archetype": null
       },
       "요네": {
         "wr": 31.0,
-        "delta2": -20.38,
+        "delta2": -20.75,
         "gd15": null,
         "games": 29,
         "patches": 1,
@@ -1681,7 +1705,7 @@ window.BANPICK_DATA.top = {
       },
       "잭스": {
         "wr": 54.5,
-        "delta2": 3.69,
+        "delta2": 3.39,
         "gd15": null,
         "games": 22,
         "patches": 1,
@@ -1694,7 +1718,7 @@ window.BANPICK_DATA.top = {
       },
       "피오라": {
         "wr": 48.3,
-        "delta2": -0.71,
+        "delta2": -0.92,
         "gd15": null,
         "games": 29,
         "patches": 1,
@@ -1707,7 +1731,7 @@ window.BANPICK_DATA.top = {
       },
       "크산테": {
         "wr": 63.2,
-        "delta2": 12.16,
+        "delta2": 11.98,
         "gd15": null,
         "games": 19,
         "patches": 1,
@@ -1719,34 +1743,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "암베사": {
-        "wr": 52.6,
-        "delta2": 1.92,
+        "wr": 55.0,
+        "delta2": 3.94,
         "gd15": null,
-        "games": 19,
+        "games": 20,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 1.74,
-        "soloKill": -0.53,
+        "plates": 1.75,
+        "soloKill": -0.65,
         "csAdv": null,
         "archetype": null
       },
       "케넨": {
-        "wr": 68.4,
-        "delta2": 17.78,
+        "wr": 70.0,
+        "delta2": 18.86,
         "gd15": null,
-        "games": 19,
+        "games": 20,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 3.37,
-        "soloKill": 0.53,
+        "plates": 3.8,
+        "soloKill": 0.55,
         "csAdv": null,
         "archetype": null
       },
       "레넥톤": {
         "wr": 50.0,
-        "delta2": -1.89,
+        "delta2": -2.39,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -1759,7 +1783,7 @@ window.BANPICK_DATA.top = {
       },
       "나서스": {
         "wr": 50.8,
-        "delta2": -1.24,
+        "delta2": -1.54,
         "gd15": null,
         "games": 17,
         "patches": 2,
@@ -1772,7 +1796,7 @@ window.BANPICK_DATA.top = {
       },
       "판테온": {
         "wr": 56.2,
-        "delta2": 6.45,
+        "delta2": 5.98,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -1785,7 +1809,7 @@ window.BANPICK_DATA.top = {
       },
       "트린다미어": {
         "wr": 47.1,
-        "delta2": -0.57,
+        "delta2": -0.66,
         "gd15": null,
         "games": 17,
         "patches": 1,
@@ -1798,7 +1822,7 @@ window.BANPICK_DATA.top = {
       },
       "사이온": {
         "wr": 49.0,
-        "delta2": 0.11,
+        "delta2": -0.23,
         "gd15": null,
         "games": 15,
         "patches": 2,
@@ -1811,7 +1835,7 @@ window.BANPICK_DATA.top = {
       },
       "문도 박사": {
         "wr": 44.4,
-        "delta2": -6.74,
+        "delta2": -7.21,
         "gd15": null,
         "games": 18,
         "patches": 1,
@@ -1824,7 +1848,7 @@ window.BANPICK_DATA.top = {
       },
       "아칼리": {
         "wr": 40.0,
-        "delta2": -9.09,
+        "delta2": -9.79,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -1859,10 +1883,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 50.8,
-      "pr": 3.08,
-      "br": 1.38,
-      "games": 376
+      "wr": 50.92,
+      "pr": 3.05,
+      "br": 1.34,
+      "games": 381
     },
     "patchFlag": {
       "status": "meta_up",
@@ -1891,15 +1915,15 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       },
       "갱플랭크": {
-        "wr": 52.9,
-        "delta2": 3.66,
+        "wr": 50.0,
+        "delta2": 0.96,
         "gd15": null,
-        "games": 17,
+        "games": 18,
         "patches": 1,
         "tip": "갱플 귤(W)이 모데 궁을 바로 해제하므로 귤이 빠진 걸 확인하거나 1:1 킬각을 무리하지 마세요.",
         "firstTower": null,
-        "plates": 0.47,
-        "soloKill": 2.53,
+        "plates": 0.5,
+        "soloKill": 2.56,
         "csAdv": null,
         "archetype": "late_turnaround"
       },
@@ -1918,7 +1942,7 @@ window.BANPICK_DATA.top = {
       },
       "잭스": {
         "wr": 40.0,
-        "delta2": -11.01,
+        "delta2": -11.02,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -1931,7 +1955,7 @@ window.BANPICK_DATA.top = {
       },
       "레넥톤": {
         "wr": 62.5,
-        "delta2": 10.41,
+        "delta2": 10.2,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -1944,7 +1968,7 @@ window.BANPICK_DATA.top = {
       },
       "크산테": {
         "wr": 47.1,
-        "delta2": -4.14,
+        "delta2": -4.02,
         "gd15": null,
         "games": 17,
         "patches": 1,
@@ -1957,7 +1981,7 @@ window.BANPICK_DATA.top = {
       },
       "제이스": {
         "wr": 68.8,
-        "delta2": 17.54,
+        "delta2": 17.35,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -1970,7 +1994,7 @@ window.BANPICK_DATA.top = {
       },
       "아트록스": {
         "wr": 33.3,
-        "delta2": -16.89,
+        "delta2": -16.99,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -2006,10 +2030,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 48.12,
-      "pr": 2.62,
-      "br": 0.46,
-      "games": 320
+      "wr": 47.89,
+      "pr": 2.65,
+      "br": 0.45,
+      "games": 332
     },
     "patchFlag": {
       "status": null,
@@ -2044,21 +2068,21 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       },
       "잭스": {
-        "wr": 27.3,
-        "delta2": -22.37,
+        "wr": 25.0,
+        "delta2": -24.5,
         "gd15": null,
-        "games": 22,
+        "games": 24,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -3.82,
-        "soloKill": -0.41,
+        "plates": -4.29,
+        "soloKill": -0.29,
         "csAdv": null,
         "archetype": null
       },
       "요네": {
         "wr": 50.0,
-        "delta2": -0.24,
+        "delta2": -0.14,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -2070,21 +2094,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "제이스": {
-        "wr": 88.2,
-        "delta2": 38.28,
+        "wr": 83.3,
+        "delta2": 33.37,
         "gd15": null,
-        "games": 17,
+        "games": 18,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 9.82,
-        "soloKill": 1.35,
+        "plates": 9.56,
+        "soloKill": 1.22,
         "csAdv": null,
         "archetype": null
       },
       "말파이트": {
         "wr": 55.6,
-        "delta2": 6.74,
+        "delta2": 7.21,
         "gd15": null,
         "games": 18,
         "patches": 1,
@@ -2119,10 +2143,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 32.93,
-      "pr": 0.67,
-      "br": 0.91,
-      "games": 82
+      "wr": 33.73,
+      "pr": 0.66,
+      "br": 0.9,
+      "games": 83
     },
     "patchFlag": {
       "status": "nerf",
@@ -2162,10 +2186,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 49.35,
-      "pr": 1.89,
-      "br": 2.19,
-      "games": 231
+      "wr": 48.95,
+      "pr": 1.91,
+      "br": 2.18,
+      "games": 239
     },
     "patchFlag": {
       "status": null,
@@ -2196,7 +2220,7 @@ window.BANPICK_DATA.top = {
       },
       "크산테": {
         "wr": 47.8,
-        "delta2": -2.72,
+        "delta2": -2.34,
         "gd15": null,
         "games": 36,
         "patches": 2,
@@ -2232,10 +2256,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 54.09,
-      "pr": 3.1,
-      "br": 1.06,
-      "games": 379
+      "wr": 53.51,
+      "pr": 3.08,
+      "br": 1.07,
+      "games": 385
     },
     "patchFlag": {
       "status": null,
@@ -2254,7 +2278,7 @@ window.BANPICK_DATA.top = {
     "matchupStats": {
       "잭스": {
         "wr": 57.9,
-        "delta2": 5.24,
+        "delta2": 5.59,
         "gd15": null,
         "games": 19,
         "patches": 1,
@@ -2266,21 +2290,21 @@ window.BANPICK_DATA.top = {
         "archetype": "late_turnaround"
       },
       "이렐리아": {
-        "wr": 37.5,
-        "delta2": -13.43,
+        "wr": 35.3,
+        "delta2": -15.6,
         "gd15": null,
-        "games": 16,
+        "games": 17,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -3.5,
-        "soloKill": -0.56,
+        "plates": -3.24,
+        "soloKill": -0.41,
         "csAdv": null,
         "archetype": null
       },
       "크산테": {
         "wr": 56.2,
-        "delta2": 3.31,
+        "delta2": 3.78,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -2292,15 +2316,15 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "요네": {
-        "wr": 52.9,
-        "delta2": -0.33,
+        "wr": 55.6,
+        "delta2": 2.65,
         "gd15": null,
-        "games": 17,
+        "games": 18,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 2.59,
-        "soloKill": 1.65,
+        "plates": 2.56,
+        "soloKill": 1.5,
         "csAdv": null,
         "archetype": null
       }
@@ -2328,10 +2352,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 39.39,
-      "pr": 1.08,
+      "wr": 39.85,
+      "pr": 1.06,
       "br": 0.34,
-      "games": 132
+      "games": 133
     },
     "patchFlag": {
       "status": null,
@@ -2371,10 +2395,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 50.87,
-      "pr": 1.42,
-      "br": 9.81,
-      "games": 173
+      "wr": 51.43,
+      "pr": 1.4,
+      "br": 9.93,
+      "games": 175
     },
     "patchFlag": {
       "status": "meta_up",
@@ -2416,10 +2440,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.62,
-      "pr": 3.91,
+      "wr": 52.65,
+      "pr": 3.92,
       "br": 0.63,
-      "games": 477
+      "games": 490
     },
     "patchFlag": {
       "status": "meta_up",
@@ -2434,7 +2458,7 @@ window.BANPICK_DATA.top = {
     "matchupStats": {
       "제이스": {
         "wr": 53.9,
-        "delta2": 1.73,
+        "delta2": 1.59,
         "gd15": null,
         "games": 32,
         "patches": 2,
@@ -2447,7 +2471,7 @@ window.BANPICK_DATA.top = {
       },
       "요네": {
         "wr": 64.4,
-        "delta2": 11.91,
+        "delta2": 11.88,
         "gd15": null,
         "games": 37,
         "patches": 2,
@@ -2460,7 +2484,7 @@ window.BANPICK_DATA.top = {
       },
       "올라프": {
         "wr": 38.9,
-        "delta2": -10.75,
+        "delta2": -10.95,
         "gd15": null,
         "games": 18,
         "patches": 1,
@@ -2473,7 +2497,7 @@ window.BANPICK_DATA.top = {
       },
       "암베사": {
         "wr": 42.1,
-        "delta2": -9.69,
+        "delta2": -9.73,
         "gd15": null,
         "games": 19,
         "patches": 1,
@@ -2486,7 +2510,7 @@ window.BANPICK_DATA.top = {
       },
       "크산테": {
         "wr": 52.6,
-        "delta2": 0.45,
+        "delta2": 0.61,
         "gd15": null,
         "games": 19,
         "patches": 1,
@@ -2498,34 +2522,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "아트록스": {
-        "wr": 64.7,
-        "delta2": 13.61,
-        "gd15": null,
-        "games": 17,
-        "patches": 1,
-        "tip": null,
-        "firstTower": null,
-        "plates": -0.24,
-        "soloKill": -1.47,
-        "csAdv": null,
-        "archetype": null
-      },
-      "그웬": {
         "wr": 61.1,
-        "delta2": 9.39,
+        "delta2": 9.95,
         "gd15": null,
         "games": 18,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.61,
-        "soloKill": 0.06,
+        "plates": -0.28,
+        "soloKill": -1.22,
+        "csAdv": null,
+        "archetype": null
+      },
+      "그웬": {
+        "wr": 65.0,
+        "delta2": 13.2,
+        "gd15": null,
+        "games": 20,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": -0.5,
+        "soloKill": 0.15,
         "csAdv": null,
         "archetype": null
       },
       "말파이트": {
         "wr": 51.0,
-        "delta2": -0.11,
+        "delta2": 0.23,
         "gd15": null,
         "games": 15,
         "patches": 2,
@@ -2561,10 +2585,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 47.55,
+      "wr": 47.37,
       "pr": 1.67,
       "br": 24.11,
-      "games": 204
+      "games": 209
     },
     "patchFlag": {
       "status": null,
@@ -2585,28 +2609,28 @@ window.BANPICK_DATA.top = {
     ],
     "matchupStats": {
       "말파이트": {
-        "wr": 66.7,
-        "delta2": 18.13,
+        "wr": 65.7,
+        "delta2": 17.57,
         "gd15": null,
-        "games": 33,
+        "games": 35,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.64,
-        "soloKill": 2.18,
+        "plates": 0.06,
+        "soloKill": 2.0,
         "csAdv": null,
         "archetype": null
       },
       "나르": {
-        "wr": 52.4,
-        "delta2": 3.91,
+        "wr": 50.0,
+        "delta2": 1.79,
         "gd15": null,
-        "games": 21,
+        "games": 22,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.05,
-        "soloKill": 1.81,
+        "plates": -0.77,
+        "soloKill": 1.5,
         "csAdv": null,
         "archetype": null
       }
@@ -2634,10 +2658,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 51.25,
-      "pr": 2.96,
-      "br": 0.54,
-      "games": 361
+      "wr": 50.82,
+      "pr": 2.94,
+      "br": 0.57,
+      "games": 368
     },
     "patchFlag": {
       "status": null,
@@ -2645,11 +2669,10 @@ window.BANPICK_DATA.top = {
       "resetHistory": false
     },
     "hard": [
-      "이렐리아"
-    ],
-    "counter": [
+      "이렐리아",
       "아트록스"
     ],
+    "counter": [],
     "matchupStats": {
       "판테온": {
         "wr": 37.4,
@@ -2666,7 +2689,7 @@ window.BANPICK_DATA.top = {
       },
       "다리우스": {
         "wr": 53.3,
-        "delta2": 3.22,
+        "delta2": 3.29,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -2678,21 +2701,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "이렐리아": {
-        "wr": 36.4,
-        "delta2": -13.11,
+        "wr": 39.1,
+        "delta2": -10.45,
         "gd15": null,
-        "games": 22,
+        "games": 23,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -2.73,
-        "soloKill": -0.59,
+        "plates": -2.26,
+        "soloKill": -0.52,
         "csAdv": null,
         "archetype": null
       },
       "레넥톤": {
         "wr": 62.5,
-        "delta2": 10.18,
+        "delta2": 10.25,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -2705,7 +2728,7 @@ window.BANPICK_DATA.top = {
       },
       "요네": {
         "wr": 82.4,
-        "delta2": 30.6,
+        "delta2": 30.8,
         "gd15": null,
         "games": 17,
         "patches": 1,
@@ -2717,15 +2740,15 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "아트록스": {
-        "wr": 46.7,
-        "delta2": -3.71,
+        "wr": 43.8,
+        "delta2": -6.44,
         "gd15": null,
-        "games": 15,
+        "games": 16,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 3.4,
-        "soloKill": -1.07,
+        "plates": 2.81,
+        "soloKill": -1.19,
         "csAdv": null,
         "archetype": null
       }
@@ -2752,10 +2775,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 49.07,
-      "pr": 1.77,
-      "br": 0.23,
-      "games": 216
+      "wr": 48.86,
+      "pr": 1.75,
+      "br": 0.22,
+      "games": 219
     },
     "patchFlag": {
       "status": null,
@@ -2813,7 +2836,7 @@ window.BANPICK_DATA.top = {
     "tier": "4티어",
     "stats": {
       "wr": 58.33,
-      "pr": 0.2,
+      "pr": 0.19,
       "br": 0.17,
       "games": 24
     },
@@ -2855,10 +2878,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 50.0,
-      "pr": 0.36,
+      "wr": 52.17,
+      "pr": 0.37,
       "br": 0.85,
-      "games": 44
+      "games": 46
     },
     "patchFlag": {
       "status": null,
@@ -2898,10 +2921,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 52.69,
+      "wr": 53.66,
       "pr": 2.29,
-      "br": 0.7,
-      "games": 279
+      "br": 0.71,
+      "games": 287
     },
     "patchFlag": {
       "status": "meta_up",
@@ -2922,7 +2945,7 @@ window.BANPICK_DATA.top = {
     "matchupStats": {
       "나르": {
         "wr": 60.0,
-        "delta2": 8.94,
+        "delta2": 8.64,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -2956,10 +2979,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 52.22,
-      "pr": 3.69,
-      "br": 19.46,
-      "games": 450
+      "wr": 51.53,
+      "pr": 3.66,
+      "br": 19.48,
+      "games": 458
     },
     "patchFlag": {
       "status": null,
@@ -2976,34 +2999,34 @@ window.BANPICK_DATA.top = {
     ],
     "matchupStats": {
       "요네": {
-        "wr": 69.4,
-        "delta2": 17.11,
+        "wr": 65.8,
+        "delta2": 13.84,
         "gd15": null,
-        "games": 36,
+        "games": 38,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.61,
-        "soloKill": 2.64,
+        "plates": -0.89,
+        "soloKill": 2.45,
         "csAdv": null,
         "archetype": null
       },
       "잭스": {
-        "wr": 43.6,
-        "delta2": -8.12,
+        "wr": 44.1,
+        "delta2": -7.22,
         "gd15": null,
-        "games": 25,
+        "games": 27,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": -2.27,
-        "soloKill": 2.03,
+        "plates": -2.7,
+        "soloKill": 1.74,
         "csAdv": null,
         "archetype": null
       },
       "올라프": {
         "wr": 58.8,
-        "delta2": 9.35,
+        "delta2": 9.51,
         "gd15": null,
         "games": 17,
         "patches": 1,
@@ -3016,7 +3039,7 @@ window.BANPICK_DATA.top = {
       },
       "제이스": {
         "wr": 47.4,
-        "delta2": -4.57,
+        "delta2": -4.35,
         "gd15": null,
         "games": 19,
         "patches": 1,
@@ -3029,7 +3052,7 @@ window.BANPICK_DATA.top = {
       },
       "이렐리아": {
         "wr": 65.0,
-        "delta2": 15.0,
+        "delta2": 15.09,
         "gd15": null,
         "games": 15,
         "patches": 2,
@@ -3042,7 +3065,7 @@ window.BANPICK_DATA.top = {
       },
       "레넥톤": {
         "wr": 37.5,
-        "delta2": -15.3,
+        "delta2": -15.1,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -3055,7 +3078,7 @@ window.BANPICK_DATA.top = {
       },
       "말파이트": {
         "wr": 60.0,
-        "delta2": 9.09,
+        "delta2": 9.79,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -3068,7 +3091,7 @@ window.BANPICK_DATA.top = {
       },
       "크산테": {
         "wr": 40.0,
-        "delta2": -11.95,
+        "delta2": -11.43,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -3103,10 +3126,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 50.43,
+      "wr": 50.35,
       "pr": 5.75,
-      "br": 2.9,
-      "games": 702
+      "br": 2.89,
+      "games": 719
     },
     "patchFlag": {
       "status": null,
@@ -3115,18 +3138,17 @@ window.BANPICK_DATA.top = {
     },
     "hard": [
       "카밀",
-      "사이온",
       "이렐리아",
       "판테온",
+      "사이온",
+      "크산테",
       "잭스"
     ],
-    "counter": [
-      "크산테"
-    ],
+    "counter": [],
     "matchupStats": {
       "갱플랭크": {
         "wr": 54.5,
-        "delta2": 5.45,
+        "delta2": 5.75,
         "gd15": null,
         "games": 33,
         "patches": 1,
@@ -3139,7 +3161,7 @@ window.BANPICK_DATA.top = {
       },
       "레넥톤": {
         "wr": 59.7,
-        "delta2": 7.79,
+        "delta2": 7.69,
         "gd15": null,
         "games": 33,
         "patches": 2,
@@ -3152,7 +3174,7 @@ window.BANPICK_DATA.top = {
       },
       "카밀": {
         "wr": 35.0,
-        "delta2": -14.12,
+        "delta2": -14.0,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -3177,60 +3199,60 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_trap"
       },
       "제이스": {
-        "wr": 48.8,
-        "delta2": -2.27,
+        "wr": 51.2,
+        "delta2": 0.04,
         "gd15": null,
-        "games": 41,
+        "games": 43,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -2.07,
-        "soloKill": 0.29,
+        "plates": -2.3,
+        "soloKill": 0.42,
         "csAdv": null,
         "archetype": null
       },
       "요네": {
-        "wr": 63.7,
-        "delta2": 12.31,
+        "wr": 65.9,
+        "delta2": 14.53,
         "gd15": null,
-        "games": 31,
+        "games": 33,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": 0.07,
-        "soloKill": -1.03,
+        "plates": 0.19,
+        "soloKill": -0.91,
         "csAdv": null,
         "archetype": null
       },
       "피오라": {
-        "wr": 53.1,
-        "delta2": 4.08,
+        "wr": 50.0,
+        "delta2": 1.16,
         "gd15": null,
-        "games": 32,
+        "games": 34,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -4.91,
-        "soloKill": 0.06,
+        "plates": -5.35,
+        "soloKill": -0.03,
         "csAdv": null,
         "archetype": null
       },
       "암베사": {
-        "wr": 64.5,
-        "delta2": 13.8,
+        "wr": 61.8,
+        "delta2": 11.12,
         "gd15": null,
-        "games": 23,
+        "games": 24,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": 1.95,
-        "soloKill": 0.58,
+        "plates": 2.29,
+        "soloKill": 0.51,
         "csAdv": null,
         "archetype": null
       },
       "잭스": {
         "wr": 45.0,
-        "delta2": -5.82,
+        "delta2": -5.73,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -3242,21 +3264,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "크산테": {
-        "wr": 46.2,
-        "delta2": -4.86,
+        "wr": 44.4,
+        "delta2": -6.44,
         "gd15": null,
-        "games": 26,
+        "games": 27,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -3.35,
-        "soloKill": -0.27,
+        "plates": -3.26,
+        "soloKill": -0.15,
         "csAdv": null,
         "archetype": null
       },
       "자헨": {
         "wr": 52.6,
-        "delta2": 2.34,
+        "delta2": 2.29,
         "gd15": null,
         "games": 19,
         "patches": 1,
@@ -3269,7 +3291,7 @@ window.BANPICK_DATA.top = {
       },
       "다리우스": {
         "wr": 52.4,
-        "delta2": 2.73,
+        "delta2": 2.63,
         "gd15": null,
         "games": 21,
         "patches": 1,
@@ -3282,7 +3304,7 @@ window.BANPICK_DATA.top = {
       },
       "이렐리아": {
         "wr": 36.0,
-        "delta2": -13.1,
+        "delta2": -13.32,
         "gd15": null,
         "games": 25,
         "patches": 1,
@@ -3294,34 +3316,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "나르": {
-        "wr": 52.6,
-        "delta2": 2.67,
+        "wr": 47.6,
+        "delta2": -2.11,
         "gd15": null,
-        "games": 19,
+        "games": 21,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -1.21,
-        "soloKill": 0.21,
+        "plates": -2.19,
+        "soloKill": 0.33,
         "csAdv": null,
         "archetype": null
       },
       "사이온": {
-        "wr": 35.3,
-        "delta2": -13.61,
+        "wr": 38.9,
+        "delta2": -9.95,
         "gd15": null,
-        "games": 17,
+        "games": 18,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.24,
-        "soloKill": 1.47,
+        "plates": 0.28,
+        "soloKill": 1.22,
         "csAdv": null,
         "archetype": null
       },
       "판테온": {
         "wr": 37.5,
-        "delta2": -12.27,
+        "delta2": -12.35,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -3334,7 +3356,7 @@ window.BANPICK_DATA.top = {
       },
       "모데카이저": {
         "wr": 66.7,
-        "delta2": 16.89,
+        "delta2": 16.99,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -3346,15 +3368,15 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "세트": {
-        "wr": 53.3,
-        "delta2": 3.71,
+        "wr": 56.2,
+        "delta2": 6.44,
         "gd15": null,
-        "games": 15,
+        "games": 16,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -3.4,
-        "soloKill": 1.07,
+        "plates": -2.81,
+        "soloKill": 1.19,
         "csAdv": null,
         "archetype": null
       }
@@ -3382,10 +3404,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 49.03,
-      "pr": 6.35,
-      "br": 3.21,
-      "games": 775
+      "wr": 48.99,
+      "pr": 6.36,
+      "br": 3.24,
+      "games": 796
     },
     "patchFlag": {
       "status": null,
@@ -3393,54 +3415,57 @@ window.BANPICK_DATA.top = {
       "resetHistory": false
     },
     "hard": [
-      "아트록스",
       "다리우스",
+      "아트록스",
       "제이스"
     ],
-    "counter": [],
+    "counter": [
+      "요네",
+      "말파이트"
+    ],
     "matchupStats": {
       "아트록스": {
-        "wr": 35.5,
-        "delta2": -13.8,
+        "wr": 38.2,
+        "delta2": -11.12,
         "gd15": null,
-        "games": 23,
+        "games": 24,
         "patches": 2,
         "tip": "스킬 후 돌진으로 아트록스 Q 끝자락 안쪽으로 파고들면 딜교 이득을 볼 수 있습니다.",
         "firstTower": null,
-        "plates": -1.95,
-        "soloKill": -0.58,
+        "plates": -2.29,
+        "soloKill": -0.51,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "레넥톤": {
         "wr": 52.2,
-        "delta2": 0.99,
+        "delta2": 0.87,
         "gd15": null,
-        "games": 67,
+        "games": 69,
         "patches": 1,
         "tip": "강화 W로 보호막(W)이 깨지므로 레넥톤 분노 50 미만일 때만 짧게 딜교하세요.",
         "firstTower": null,
-        "plates": -1.49,
-        "soloKill": -1.1,
+        "plates": -1.74,
+        "soloKill": -1.09,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "자헨": {
-        "wr": 58.4,
-        "delta2": 8.83,
+        "wr": 55.7,
+        "delta2": 6.07,
         "gd15": null,
-        "games": 21,
+        "games": 22,
         "patches": 2,
         "tip": "장기전으로 가면 밀리므로 스킬 사이클을 돌린 뒤 빠르게 빠져나오세요.",
         "firstTower": null,
-        "plates": 1.65,
-        "soloKill": 0.25,
+        "plates": 0.76,
+        "soloKill": 0.33,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "이렐리아": {
         "wr": 52.0,
-        "delta2": 3.6,
+        "delta2": 3.36,
         "gd15": -1324,
         "games": 25,
         "patches": 1,
@@ -3452,21 +3477,21 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       },
       "크산테": {
-        "wr": 51.3,
-        "delta2": 0.94,
+        "wr": 48.8,
+        "delta2": -1.36,
         "gd15": null,
-        "games": 39,
+        "games": 43,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.74,
-        "soloKill": -0.46,
+        "plates": 0.95,
+        "soloKill": -0.47,
         "csAdv": null,
         "archetype": null
       },
       "제이스": {
         "wr": 41.0,
-        "delta2": -9.37,
+        "delta2": -9.48,
         "gd15": null,
         "games": 39,
         "patches": 1,
@@ -3478,34 +3503,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "요네": {
-        "wr": 48.7,
-        "delta2": -1.99,
+        "wr": 46.3,
+        "delta2": -4.39,
         "gd15": null,
-        "games": 39,
+        "games": 41,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.82,
-        "soloKill": 0.87,
+        "plates": 0.22,
+        "soloKill": 0.73,
         "csAdv": null,
         "archetype": null
       },
       "카밀": {
-        "wr": 50.0,
-        "delta2": 1.58,
+        "wr": 52.4,
+        "delta2": 4.08,
         "gd15": null,
-        "games": 40,
+        "games": 42,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.83,
-        "soloKill": -0.12,
+        "plates": -0.6,
+        "soloKill": -0.24,
         "csAdv": null,
         "archetype": null
       },
       "잭스": {
         "wr": 55.2,
-        "delta2": 5.08,
+        "delta2": 5.15,
         "gd15": null,
         "games": 29,
         "patches": 1,
@@ -3518,7 +3543,7 @@ window.BANPICK_DATA.top = {
       },
       "피오라": {
         "wr": 50.0,
-        "delta2": 1.68,
+        "delta2": 1.84,
         "gd15": null,
         "games": 24,
         "patches": 1,
@@ -3530,21 +3555,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "말파이트": {
-        "wr": 47.4,
-        "delta2": -1.92,
+        "wr": 45.0,
+        "delta2": -3.94,
         "gd15": null,
-        "games": 19,
+        "games": 20,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -1.74,
-        "soloKill": 0.53,
+        "plates": -1.75,
+        "soloKill": 0.65,
         "csAdv": null,
         "archetype": null
       },
       "다리우스": {
         "wr": 36.4,
-        "delta2": -12.57,
+        "delta2": -12.69,
         "gd15": null,
         "games": 22,
         "patches": 1,
@@ -3557,7 +3582,7 @@ window.BANPICK_DATA.top = {
       },
       "사이온": {
         "wr": 57.9,
-        "delta2": 9.69,
+        "delta2": 9.73,
         "gd15": null,
         "games": 19,
         "patches": 1,
@@ -3570,7 +3595,7 @@ window.BANPICK_DATA.top = {
       },
       "트린다미어": {
         "wr": 56.2,
-        "delta2": 9.21,
+        "delta2": 9.5,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -3582,15 +3607,15 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "나르": {
-        "wr": 61.1,
-        "delta2": 11.87,
+        "wr": 57.9,
+        "delta2": 8.87,
         "gd15": null,
-        "games": 18,
+        "games": 19,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.28,
-        "soloKill": 0.39,
+        "plates": 0.74,
+        "soloKill": 0.95,
         "csAdv": null,
         "archetype": null
       }
@@ -3619,10 +3644,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 49.03,
-      "pr": 2.52,
-      "br": 19.66,
-      "games": 308
+      "wr": 50.16,
+      "pr": 2.53,
+      "br": 19.57,
+      "games": 317
     },
     "patchFlag": {
       "status": null,
@@ -3640,7 +3665,7 @@ window.BANPICK_DATA.top = {
     "matchupStats": {
       "제이스": {
         "wr": 55.6,
-        "delta2": 5.23,
+        "delta2": 4.54,
         "gd15": null,
         "games": 18,
         "patches": 1,
@@ -3653,7 +3678,7 @@ window.BANPICK_DATA.top = {
       },
       "요네": {
         "wr": 50.7,
-        "delta2": 0.01,
+        "delta2": -0.57,
         "gd15": null,
         "games": 21,
         "patches": 2,
@@ -3665,15 +3690,15 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "잭스": {
-        "wr": 47.4,
-        "delta2": -2.73,
+        "wr": 50.0,
+        "delta2": -0.63,
         "gd15": null,
-        "games": 19,
+        "games": 20,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -2.21,
-        "soloKill": -1.47,
+        "plates": -1.8,
+        "soloKill": -1.25,
         "csAdv": null,
         "archetype": null
       }
@@ -3700,10 +3725,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 51.06,
-      "pr": 1.15,
+      "wr": 51.37,
+      "pr": 1.17,
       "br": 2.38,
-      "games": 141
+      "games": 146
     },
     "patchFlag": {
       "status": null,
@@ -3747,10 +3772,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 53.96,
+      "wr": 54.23,
       "pr": 1.14,
-      "br": 4.19,
-      "games": 139
+      "br": 4.12,
+      "games": 142
     },
     "patchFlag": {
       "status": null,
@@ -3792,10 +3817,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 52.04,
-      "pr": 0.8,
+      "wr": 51.96,
+      "pr": 0.82,
       "br": 0.57,
-      "games": 98
+      "games": 102
     },
     "patchFlag": {
       "status": null,
@@ -3835,10 +3860,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.1,
-      "pr": 2.34,
-      "br": 0.12,
-      "games": 286
+      "wr": 51.55,
+      "pr": 2.33,
+      "br": 0.13,
+      "games": 291
     },
     "patchFlag": {
       "status": "meta_up",
@@ -3886,7 +3911,7 @@ window.BANPICK_DATA.top = {
       },
       "제이스": {
         "wr": 66.7,
-        "delta2": 14.8,
+        "delta2": 14.94,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -3899,7 +3924,7 @@ window.BANPICK_DATA.top = {
       },
       "크산테": {
         "wr": 46.7,
-        "delta2": -5.19,
+        "delta2": -4.74,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -3933,10 +3958,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 53.33,
-      "pr": 5.41,
-      "br": 8.11,
-      "games": 660
+      "wr": 52.95,
+      "pr": 5.42,
+      "br": 8.15,
+      "games": 678
     },
     "patchFlag": {
       "status": null,
@@ -3944,16 +3969,16 @@ window.BANPICK_DATA.top = {
       "resetHistory": false
     },
     "hard": [
-      "트런들",
-      "갱플랭크",
       "크산테",
-      "아칼리"
+      "갱플랭크",
+      "아칼리",
+      "트런들"
     ],
     "counter": [],
     "matchupStats": {
       "아칼리": {
         "wr": 41.2,
-        "delta2": -9.35,
+        "delta2": -9.51,
         "gd15": null,
         "games": 17,
         "patches": 1,
@@ -3965,47 +3990,47 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       },
       "제이스": {
-        "wr": 58.1,
-        "delta2": 5.58,
+        "wr": 57.8,
+        "delta2": 5.34,
         "gd15": null,
-        "games": 53,
+        "games": 55,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": 2.33,
-        "soloKill": 0.58,
+        "plates": 2.43,
+        "soloKill": 0.57,
         "csAdv": null,
         "archetype": null
       },
       "카밀": {
-        "wr": 50.0,
-        "delta2": -0.57,
+        "wr": 48.7,
+        "delta2": -1.6,
         "gd15": null,
-        "games": 38,
+        "games": 39,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.24,
-        "soloKill": 0.47,
+        "plates": -0.05,
+        "soloKill": 0.31,
         "csAdv": null,
         "archetype": null
       },
       "잭스": {
-        "wr": 61.4,
-        "delta2": 9.12,
+        "wr": 60.0,
+        "delta2": 7.97,
         "gd15": null,
-        "games": 44,
+        "games": 45,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.39,
-        "soloKill": 0.3,
+        "plates": 0.22,
+        "soloKill": 0.2,
         "csAdv": null,
         "archetype": null
       },
       "사이온": {
         "wr": 61.1,
-        "delta2": 10.75,
+        "delta2": 10.95,
         "gd15": null,
         "games": 18,
         "patches": 1,
@@ -4017,21 +4042,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "요네": {
-        "wr": 55.6,
-        "delta2": 2.76,
+        "wr": 57.9,
+        "delta2": 5.23,
         "gd15": null,
-        "games": 18,
+        "games": 19,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 3.56,
-        "soloKill": 1.11,
+        "plates": 3.84,
+        "soloKill": 1.32,
         "csAdv": null,
         "archetype": null
       },
       "티모": {
         "wr": 57.1,
-        "delta2": 5.86,
+        "delta2": 6.04,
         "gd15": null,
         "games": 21,
         "patches": 1,
@@ -4043,34 +4068,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "크산테": {
-        "wr": 42.9,
-        "delta2": -9.61,
+        "wr": 40.9,
+        "delta2": -11.24,
+        "gd15": null,
+        "games": 22,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": 1.14,
+        "soloKill": 0.32,
+        "csAdv": null,
+        "archetype": null
+      },
+      "다리우스": {
+        "wr": 66.7,
+        "delta2": 15.63,
         "gd15": null,
         "games": 21,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 1.1,
-        "soloKill": 0.43,
-        "csAdv": null,
-        "archetype": null
-      },
-      "다리우스": {
-        "wr": 65.0,
-        "delta2": 13.89,
-        "gd15": null,
-        "games": 20,
-        "patches": 1,
-        "tip": null,
-        "firstTower": null,
-        "plates": 0.3,
-        "soloKill": -0.75,
+        "plates": 0.19,
+        "soloKill": -0.52,
         "csAdv": null,
         "archetype": null
       },
       "갱플랭크": {
         "wr": 40.0,
-        "delta2": -10.5,
+        "delta2": -10.05,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -4083,7 +4108,7 @@ window.BANPICK_DATA.top = {
       },
       "클레드": {
         "wr": 50.0,
-        "delta2": -0.73,
+        "delta2": -0.57,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -4095,28 +4120,28 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "자헨": {
-        "wr": 62.5,
-        "delta2": 10.79,
+        "wr": 64.7,
+        "delta2": 13.09,
+        "gd15": null,
+        "games": 17,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": 2.88,
+        "soloKill": 0.71,
+        "csAdv": null,
+        "archetype": null
+      },
+      "트런들": {
+        "wr": 43.8,
+        "delta2": -7.4,
         "gd15": null,
         "games": 16,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 2.75,
-        "soloKill": 0.75,
-        "csAdv": null,
-        "archetype": null
-      },
-      "트런들": {
-        "wr": 40.0,
-        "delta2": -11.09,
-        "gd15": null,
-        "games": 15,
-        "patches": 1,
-        "tip": null,
-        "firstTower": null,
-        "plates": -5.4,
-        "soloKill": 0.53,
+        "plates": -5.12,
+        "soloKill": 0.81,
         "csAdv": null,
         "archetype": null
       }
@@ -4143,10 +4168,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 47.64,
-      "pr": 8.51,
-      "br": 13.6,
-      "games": 1039
+      "wr": 47.61,
+      "pr": 8.55,
+      "br": 13.52,
+      "games": 1069
     },
     "patchFlag": {
       "status": null,
@@ -4156,123 +4181,125 @@ window.BANPICK_DATA.top = {
     "hard": [
       "세트",
       "티모",
-      "아칼리",
       "아트록스",
+      "아칼리",
       "사이온",
       "가렌"
     ],
     "counter": [
+      "올라프",
+      "나르",
       "레넥톤",
-      "올라프"
+      "볼리베어"
     ],
     "matchupStats": {
       "잭스": {
-        "wr": 54.5,
-        "delta2": 5.07,
+        "wr": 54.4,
+        "delta2": 5.04,
         "gd15": null,
-        "games": 66,
+        "games": 68,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -1.77,
-        "soloKill": -1.53,
+        "plates": -1.65,
+        "soloKill": -1.56,
         "csAdv": null,
         "archetype": null
       },
       "제이스": {
-        "wr": 40.8,
-        "delta2": -8.88,
+        "wr": 40.1,
+        "delta2": -9.69,
         "gd15": null,
-        "games": 62,
+        "games": 63,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": -2.38,
-        "soloKill": -0.59,
+        "plates": -2.57,
+        "soloKill": -0.6,
         "csAdv": null,
         "archetype": null
       },
       "레넥톤": {
-        "wr": 45.8,
-        "delta2": -4.72,
+        "wr": 46.7,
+        "delta2": -3.94,
         "gd15": null,
-        "games": 59,
+        "games": 60,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -1.8,
-        "soloKill": -0.41,
+        "plates": -1.73,
+        "soloKill": -0.38,
         "csAdv": null,
         "archetype": null
       },
       "크산테": {
-        "wr": 54.9,
-        "delta2": 5.23,
+        "wr": 53.6,
+        "delta2": 4.13,
         "gd15": null,
-        "games": 46,
+        "games": 49,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": 1.8,
-        "soloKill": -0.22,
+        "plates": 1.15,
+        "soloKill": -0.37,
         "csAdv": null,
         "archetype": null
       },
       "아칼리": {
-        "wr": 30.6,
-        "delta2": -17.11,
+        "wr": 34.2,
+        "delta2": -13.84,
         "gd15": null,
-        "games": 36,
+        "games": 38,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.61,
-        "soloKill": -2.64,
+        "plates": 0.89,
+        "soloKill": -2.45,
         "csAdv": null,
         "archetype": null
       },
       "암베사": {
-        "wr": 51.3,
-        "delta2": 1.99,
+        "wr": 53.7,
+        "delta2": 4.39,
         "gd15": null,
-        "games": 39,
+        "games": 41,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.82,
-        "soloKill": -0.87,
+        "plates": -0.22,
+        "soloKill": -0.73,
         "csAdv": null,
         "archetype": null
       },
       "이렐리아": {
-        "wr": 57.5,
-        "delta2": 9.79,
+        "wr": 55.9,
+        "delta2": 7.95,
         "gd15": null,
-        "games": 37,
+        "games": 38,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": -3.47,
-        "soloKill": -1.61,
+        "plates": -3.89,
+        "soloKill": -1.59,
         "csAdv": null,
         "archetype": null
       },
       "나르": {
-        "wr": 41.7,
-        "delta2": -6.83,
+        "wr": 44.0,
+        "delta2": -4.34,
         "gd15": null,
-        "games": 24,
+        "games": 25,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 1.12,
-        "soloKill": -0.04,
+        "plates": 1.24,
+        "soloKill": -0.08,
         "csAdv": null,
         "archetype": null
       },
       "사이온": {
         "wr": 35.6,
-        "delta2": -11.91,
+        "delta2": -11.88,
         "gd15": null,
         "games": 37,
         "patches": 2,
@@ -4284,21 +4311,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "아트록스": {
-        "wr": 36.3,
-        "delta2": -12.31,
+        "wr": 34.1,
+        "delta2": -14.53,
         "gd15": null,
-        "games": 31,
+        "games": 33,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": -0.07,
-        "soloKill": 1.03,
+        "plates": -0.19,
+        "soloKill": 0.91,
         "csAdv": null,
         "archetype": null
       },
       "피오라": {
         "wr": 38.9,
-        "delta2": -8.73,
+        "delta2": -8.57,
         "gd15": null,
         "games": 36,
         "patches": 1,
@@ -4311,7 +4338,7 @@ window.BANPICK_DATA.top = {
       },
       "말파이트": {
         "wr": 69.0,
-        "delta2": 20.38,
+        "delta2": 20.75,
         "gd15": null,
         "games": 29,
         "patches": 1,
@@ -4323,21 +4350,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "럼블": {
-        "wr": 66.7,
-        "delta2": 15.23,
+        "wr": 65.4,
+        "delta2": 13.99,
         "gd15": null,
-        "games": 24,
+        "games": 26,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 6.08,
-        "soloKill": 1.71,
+        "plates": 5.5,
+        "soloKill": 1.5,
         "csAdv": null,
         "archetype": null
       },
       "카밀": {
         "wr": 50.0,
-        "delta2": 2.27,
+        "delta2": 2.37,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -4349,21 +4376,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "올라프": {
-        "wr": 44.4,
-        "delta2": -2.76,
+        "wr": 42.1,
+        "delta2": -5.23,
         "gd15": null,
-        "games": 18,
+        "games": 19,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -3.56,
-        "soloKill": -1.11,
+        "plates": -3.84,
+        "soloKill": -1.32,
         "csAdv": null,
         "archetype": null
       },
       "야스오": {
         "wr": 49.3,
-        "delta2": -0.01,
+        "delta2": 0.57,
         "gd15": null,
         "games": 21,
         "patches": 2,
@@ -4376,7 +4403,7 @@ window.BANPICK_DATA.top = {
       },
       "갱플랭크": {
         "wr": 57.1,
-        "delta2": 9.45,
+        "delta2": 9.72,
         "gd15": null,
         "games": 21,
         "patches": 1,
@@ -4388,21 +4415,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "자헨": {
-        "wr": 50.0,
-        "delta2": 1.13,
+        "wr": 52.6,
+        "delta2": 3.66,
         "gd15": null,
-        "games": 18,
+        "games": 19,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 1.94,
-        "soloKill": -0.44,
+        "plates": 1.89,
+        "soloKill": -0.47,
         "csAdv": null,
         "archetype": null
       },
       "문도 박사": {
         "wr": 50.0,
-        "delta2": 0.24,
+        "delta2": 0.14,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -4415,7 +4442,7 @@ window.BANPICK_DATA.top = {
       },
       "판테온": {
         "wr": 50.0,
-        "delta2": 1.63,
+        "delta2": 1.52,
         "gd15": null,
         "games": 22,
         "patches": 1,
@@ -4428,7 +4455,7 @@ window.BANPICK_DATA.top = {
       },
       "다리우스": {
         "wr": 50.0,
-        "delta2": 1.73,
+        "delta2": 1.6,
         "gd15": null,
         "games": 18,
         "patches": 1,
@@ -4440,34 +4467,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "볼리베어": {
-        "wr": 47.1,
-        "delta2": 0.33,
+        "wr": 44.4,
+        "delta2": -2.65,
         "gd15": null,
-        "games": 17,
+        "games": 18,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -2.59,
-        "soloKill": -1.65,
+        "plates": -2.56,
+        "soloKill": -1.5,
         "csAdv": null,
         "archetype": null
       },
       "케넨": {
-        "wr": 66.7,
-        "delta2": 17.46,
+        "wr": 62.5,
+        "delta2": 13.11,
         "gd15": null,
-        "games": 15,
+        "games": 16,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 5.4,
-        "soloKill": -0.33,
+        "plates": 5.0,
+        "soloKill": -0.38,
         "csAdv": null,
         "archetype": null
       },
       "가렌": {
         "wr": 37.5,
-        "delta2": -10.85,
+        "delta2": -11.23,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -4480,7 +4507,7 @@ window.BANPICK_DATA.top = {
       },
       "티모": {
         "wr": 20.0,
-        "delta2": -28.4,
+        "delta2": -28.39,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -4493,7 +4520,7 @@ window.BANPICK_DATA.top = {
       },
       "세트": {
         "wr": 17.6,
-        "delta2": -30.59,
+        "delta2": -30.79,
         "gd15": null,
         "games": 17,
         "patches": 1,
@@ -4527,10 +4554,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 45.14,
-      "pr": 2.36,
-      "br": 3.45,
-      "games": 288
+      "wr": 44.67,
+      "pr": 2.33,
+      "br": 3.41,
+      "games": 291
     },
     "patchFlag": {
       "status": null,
@@ -4574,34 +4601,34 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       },
       "제이스": {
-        "wr": 38.7,
-        "delta2": -9.72,
+        "wr": 37.5,
+        "delta2": -10.82,
         "gd15": null,
-        "games": 31,
+        "games": 32,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 5.29,
+        "plates": 4.69,
         "soloKill": 0.06,
         "csAdv": null,
         "archetype": null
       },
       "크산테": {
-        "wr": 60.0,
-        "delta2": 11.59,
+        "wr": 56.2,
+        "delta2": 8.2,
         "gd15": null,
-        "games": 15,
+        "games": 16,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 5.2,
-        "soloKill": -0.47,
+        "plates": 4.69,
+        "soloKill": -0.75,
         "csAdv": null,
         "archetype": null
       },
       "잭스": {
         "wr": 46.7,
-        "delta2": -1.48,
+        "delta2": -1.19,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -4638,8 +4665,8 @@ window.BANPICK_DATA.top = {
     "tier": "4티어",
     "stats": {
       "wr": 43.08,
-      "pr": 0.53,
-      "br": 0.15,
+      "pr": 0.52,
+      "br": 0.16,
       "games": 65
     },
     "patchFlag": {
@@ -4681,10 +4708,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 53.85,
-      "pr": 1.28,
+      "wr": 54.43,
+      "pr": 1.26,
       "br": 0.14,
-      "games": 156
+      "games": 158
     },
     "patchFlag": {
       "status": "meta_up",
@@ -4722,10 +4749,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 49.43,
-      "pr": 1.44,
+      "wr": 49.16,
+      "pr": 1.43,
       "br": 0.42,
-      "games": 176
+      "games": 179
     },
     "patchFlag": {
       "status": null,
@@ -4766,10 +4793,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.23,
-      "pr": 6.26,
-      "br": 24.98,
-      "games": 764
+      "wr": 51.72,
+      "pr": 6.29,
+      "br": 24.96,
+      "games": 787
     },
     "patchFlag": {
       "status": "meta_up",
@@ -4785,51 +4812,52 @@ window.BANPICK_DATA.top = {
     ],
     "counter": [
       "암베사",
-      "레넥톤"
+      "자헨",
+      "말파이트"
     ],
     "matchupStats": {
       "자헨": {
-        "wr": 50.0,
-        "delta2": -1.16,
+        "wr": 47.8,
+        "delta2": -3.2,
         "gd15": null,
-        "games": 22,
+        "games": 23,
         "patches": 1,
         "tip": "초반 정면 맞다이가 밀리므로 4스택과 몰왕 타이밍을 맞춰 교전하세요.",
         "firstTower": null,
-        "plates": 1.95,
-        "soloKill": 0.73,
+        "plates": 1.74,
+        "soloKill": 0.7,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "볼리베어": {
-        "wr": 62.5,
-        "delta2": 13.43,
+        "wr": 64.7,
+        "delta2": 15.6,
         "gd15": null,
-        "games": 16,
+        "games": 17,
         "patches": 1,
         "tip": "볼베 W 표식이 찍히면 절대 장기전을 하지 말고 미니언 Q로 빠져나오세요.",
         "firstTower": null,
-        "plates": 3.5,
-        "soloKill": 0.56,
+        "plates": 3.24,
+        "soloKill": 0.41,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "레넥톤": {
-        "wr": 50.0,
-        "delta2": -2.81,
+        "wr": 51.6,
+        "delta2": -1.09,
         "gd15": null,
-        "games": 30,
+        "games": 31,
         "patches": 1,
         "tip": "레넥톤 강화 W 스턴을 이렐리아 W(피해 감소)로 받아내는 타이밍이 핵심입니다.",
         "firstTower": null,
-        "plates": 1.93,
-        "soloKill": 0.63,
+        "plates": 1.94,
+        "soloKill": 0.58,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "제이스": {
         "wr": 54.2,
-        "delta2": 2.23,
+        "delta2": 2.36,
         "gd15": null,
         "games": 48,
         "patches": 1,
@@ -4841,21 +4869,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "요네": {
-        "wr": 42.5,
-        "delta2": -9.79,
+        "wr": 44.1,
+        "delta2": -7.95,
         "gd15": null,
-        "games": 37,
+        "games": 38,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": 3.47,
-        "soloKill": 1.61,
+        "plates": 3.89,
+        "soloKill": 1.59,
         "csAdv": null,
         "archetype": null
       },
       "잭스": {
         "wr": 39.4,
-        "delta2": -12.32,
+        "delta2": -12.02,
         "gd15": null,
         "games": 33,
         "patches": 1,
@@ -4867,47 +4895,47 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "크산테": {
-        "wr": 59.5,
-        "delta2": 7.54,
+        "wr": 57.9,
+        "delta2": 6.38,
         "gd15": null,
-        "games": 37,
+        "games": 38,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 1.49,
-        "soloKill": -0.38,
+        "plates": 1.42,
+        "soloKill": -0.39,
         "csAdv": null,
         "archetype": null
       },
       "말파이트": {
-        "wr": 50.0,
-        "delta2": -0.91,
-        "gd15": null,
-        "games": 30,
-        "patches": 1,
-        "tip": null,
-        "firstTower": null,
-        "plates": 4.57,
-        "soloKill": 1.1,
-        "csAdv": null,
-        "archetype": null
-      },
-      "갱플랭크": {
-        "wr": 44.1,
-        "delta2": -5.85,
+        "wr": 47.1,
+        "delta2": -3.2,
         "gd15": null,
         "games": 34,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 3.65,
-        "soloKill": 1.03,
+        "plates": 4.59,
+        "soloKill": 0.91,
+        "csAdv": null,
+        "archetype": null
+      },
+      "갱플랭크": {
+        "wr": 42.9,
+        "delta2": -6.54,
+        "gd15": null,
+        "games": 35,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": 3.34,
+        "soloKill": 0.89,
         "csAdv": null,
         "archetype": null
       },
       "암베사": {
         "wr": 48.0,
-        "delta2": -3.6,
+        "delta2": -3.36,
         "gd15": null,
         "games": 25,
         "patches": 1,
@@ -4919,34 +4947,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "피오라": {
-        "wr": 53.3,
-        "delta2": 3.38,
+        "wr": 50.0,
+        "delta2": 0.48,
         "gd15": null,
-        "games": 30,
+        "games": 32,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.67,
-        "soloKill": 0.0,
+        "plates": -0.19,
+        "soloKill": 0.34,
         "csAdv": null,
         "archetype": null
       },
       "나르": {
-        "wr": 73.7,
-        "delta2": 22.87,
+        "wr": 71.4,
+        "delta2": 21.01,
         "gd15": null,
-        "games": 19,
+        "games": 21,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 4.84,
-        "soloKill": 2.0,
+        "plates": 4.52,
+        "soloKill": 1.76,
         "csAdv": null,
         "archetype": null
       },
       "아트록스": {
         "wr": 64.0,
-        "delta2": 13.1,
+        "delta2": 13.32,
         "gd15": null,
         "games": 25,
         "patches": 1,
@@ -4958,34 +4986,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "세트": {
-        "wr": 63.6,
-        "delta2": 13.11,
+        "wr": 60.9,
+        "delta2": 10.45,
         "gd15": null,
-        "games": 22,
+        "games": 23,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 2.73,
-        "soloKill": 0.59,
+        "plates": 2.26,
+        "soloKill": 0.52,
         "csAdv": null,
         "archetype": null
       },
       "카밀": {
-        "wr": 31.6,
-        "delta2": -18.42,
+        "wr": 30.0,
+        "delta2": -19.68,
         "gd15": null,
-        "games": 19,
+        "games": 20,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 5.68,
-        "soloKill": -0.63,
+        "plates": 5.4,
+        "soloKill": -0.7,
         "csAdv": null,
         "archetype": null
       },
       "아칼리": {
         "wr": 35.0,
-        "delta2": -15.0,
+        "delta2": -15.09,
         "gd15": null,
         "games": 15,
         "patches": 2,
@@ -5021,10 +5049,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 56.48,
+      "wr": 55.2,
       "pr": 1.77,
-      "br": 1.25,
-      "games": 216
+      "br": 1.24,
+      "games": 221
     },
     "patchFlag": {
       "status": null,
@@ -5058,7 +5086,7 @@ window.BANPICK_DATA.top = {
       },
       "잭스": {
         "wr": 68.8,
-        "delta2": 14.95,
+        "delta2": 15.64,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -5093,7 +5121,7 @@ window.BANPICK_DATA.top = {
     "tier": "3티어",
     "stats": {
       "wr": 55.41,
-      "pr": 0.61,
+      "pr": 0.59,
       "br": 0.68,
       "games": 74
     },
@@ -5136,10 +5164,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 49.9,
-      "pr": 4.19,
-      "br": 0.56,
-      "games": 511
+      "wr": 49.72,
+      "pr": 4.25,
+      "br": 0.54,
+      "games": 531
     },
     "patchFlag": {
       "status": "meta_up",
@@ -5147,12 +5175,15 @@ window.BANPICK_DATA.top = {
       "resetHistory": false
     },
     "hard": [
-      "잭스",
       "올라프",
-      "암베사",
-      "피오라"
+      "잭스",
+      "다리우스",
+      "피오라",
+      "암베사"
     ],
-    "counter": [],
+    "counter": [
+      "요네"
+    ],
     "matchupStats": {
       "티모": {
         "wr": 34.1,
@@ -5169,7 +5200,7 @@ window.BANPICK_DATA.top = {
       },
       "크산테": {
         "wr": 53.8,
-        "delta2": 3.0,
+        "delta2": 3.27,
         "gd15": null,
         "games": 26,
         "patches": 1,
@@ -5181,21 +5212,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "이렐리아": {
-        "wr": 50.0,
-        "delta2": 1.16,
+        "wr": 52.2,
+        "delta2": 3.2,
         "gd15": null,
-        "games": 22,
+        "games": 23,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -1.95,
-        "soloKill": -0.73,
+        "plates": -1.74,
+        "soloKill": -0.7,
         "csAdv": null,
         "archetype": null
       },
       "잭스": {
         "wr": 37.5,
-        "delta2": -13.06,
+        "delta2": -12.91,
         "gd15": null,
         "games": 24,
         "patches": 1,
@@ -5208,7 +5239,7 @@ window.BANPICK_DATA.top = {
       },
       "아트록스": {
         "wr": 47.4,
-        "delta2": -2.34,
+        "delta2": -2.29,
         "gd15": null,
         "games": 19,
         "patches": 1,
@@ -5221,7 +5252,7 @@ window.BANPICK_DATA.top = {
       },
       "피오라": {
         "wr": 40.0,
-        "delta2": -8.75,
+        "delta2": -8.52,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -5233,34 +5264,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "암베사": {
-        "wr": 41.6,
-        "delta2": -8.83,
+        "wr": 44.3,
+        "delta2": -6.07,
         "gd15": null,
-        "games": 21,
+        "games": 22,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": -1.65,
-        "soloKill": -0.25,
+        "plates": -0.76,
+        "soloKill": -0.33,
         "csAdv": null,
         "archetype": null
       },
       "요네": {
-        "wr": 50.0,
-        "delta2": -1.13,
+        "wr": 47.4,
+        "delta2": -3.66,
         "gd15": null,
-        "games": 18,
+        "games": 19,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -1.94,
-        "soloKill": 0.44,
+        "plates": -1.89,
+        "soloKill": 0.47,
         "csAdv": null,
         "archetype": null
       },
       "레넥톤": {
         "wr": 52.2,
-        "delta2": 0.56,
+        "delta2": 0.51,
         "gd15": null,
         "games": 23,
         "patches": 1,
@@ -5272,21 +5303,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "올라프": {
-        "wr": 37.5,
-        "delta2": -10.79,
+        "wr": 35.3,
+        "delta2": -13.09,
         "gd15": null,
-        "games": 16,
+        "games": 17,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -2.75,
-        "soloKill": -0.75,
+        "plates": -2.88,
+        "soloKill": -0.71,
         "csAdv": null,
         "archetype": null
       },
       "카밀": {
         "wr": 53.3,
-        "delta2": 4.44,
+        "delta2": 4.61,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -5294,6 +5325,32 @@ window.BANPICK_DATA.top = {
         "firstTower": null,
         "plates": -0.33,
         "soloKill": -0.47,
+        "csAdv": null,
+        "archetype": null
+      },
+      "다리우스": {
+        "wr": 40.0,
+        "delta2": -9.45,
+        "gd15": null,
+        "games": 15,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": 0.2,
+        "soloKill": -0.13,
+        "csAdv": null,
+        "archetype": null
+      },
+      "제이스": {
+        "wr": 60.0,
+        "delta2": 9.16,
+        "gd15": null,
+        "games": 15,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": 1.87,
+        "soloKill": 0.33,
         "csAdv": null,
         "archetype": null
       }
@@ -5321,10 +5378,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 48.78,
-      "pr": 9.04,
+      "wr": 48.89,
+      "pr": 9.03,
       "br": 16.6,
-      "games": 1103
+      "games": 1129
     },
     "patchFlag": {
       "status": null,
@@ -5332,20 +5389,19 @@ window.BANPICK_DATA.top = {
       "resetHistory": false
     },
     "hard": [
-      "다리우스",
       "일라오이",
+      "다리우스",
       "크산테",
-      "올라프",
       "트린다미어",
+      "올라프",
       "피오라"
     ],
     "counter": [
-      "볼리베어",
+      "리븐",
       "암베사",
       "요네",
-      "리븐",
-      "말파이트",
-      "그라가스"
+      "그라가스",
+      "말파이트"
     ],
     "matchupStats": {
       "신지드": {
@@ -5376,7 +5432,7 @@ window.BANPICK_DATA.top = {
       },
       "갱플랭크": {
         "wr": 50.9,
-        "delta2": 2.67,
+        "delta2": 2.88,
         "gd15": null,
         "games": 16,
         "patches": 3,
@@ -5388,21 +5444,21 @@ window.BANPICK_DATA.top = {
         "archetype": "late_turnaround"
       },
       "가렌": {
-        "wr": 42.0,
-        "delta2": -6.92,
+        "wr": 43.1,
+        "delta2": -6.27,
         "gd15": null,
-        "games": 50,
+        "games": 51,
         "patches": 1,
         "tip": "반격(E)으로 가렌 Q는 막지만 심판(E)은 못 막습니다. 가렌 E가 돌 때는 Q로 빠져나오세요.",
         "firstTower": null,
-        "plates": -2.88,
-        "soloKill": -1.78,
+        "plates": -2.9,
+        "soloKill": -1.75,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "말파이트": {
         "wr": 45.5,
-        "delta2": -3.69,
+        "delta2": -3.39,
         "gd15": null,
         "games": 22,
         "patches": 1,
@@ -5427,86 +5483,86 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_trap"
       },
       "요네": {
-        "wr": 45.5,
-        "delta2": -5.07,
+        "wr": 45.6,
+        "delta2": -5.04,
         "gd15": null,
-        "games": 66,
+        "games": 68,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 1.77,
-        "soloKill": 1.53,
+        "plates": 1.65,
+        "soloKill": 1.56,
         "csAdv": null,
         "archetype": null
       },
       "그라가스": {
-        "wr": 44.7,
-        "delta2": -3.52,
+        "wr": 43.6,
+        "delta2": -4.49,
         "gd15": null,
-        "games": 38,
+        "games": 39,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 1.45,
-        "soloKill": 0.21,
+        "plates": 1.26,
+        "soloKill": 0.05,
         "csAdv": null,
         "archetype": null
       },
       "크산테": {
-        "wr": 39.2,
-        "delta2": -11.03,
+        "wr": 40.4,
+        "delta2": -9.71,
         "gd15": null,
-        "games": 51,
+        "games": 52,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 1.14,
-        "soloKill": -0.98,
+        "plates": 1.0,
+        "soloKill": -1.02,
         "csAdv": null,
         "archetype": null
       },
       "카밀": {
-        "wr": 59.0,
-        "delta2": 10.7,
+        "wr": 59.8,
+        "delta2": 11.53,
         "gd15": null,
-        "games": 52,
+        "games": 53,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": 6.23,
-        "soloKill": 1.16,
+        "plates": 6.36,
+        "soloKill": 1.13,
         "csAdv": null,
         "archetype": null
       },
       "제이스": {
-        "wr": 53.7,
-        "delta2": 3.46,
+        "wr": 53.6,
+        "delta2": 3.17,
         "gd15": null,
-        "games": 54,
+        "games": 56,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.41,
-        "soloKill": 0.39,
+        "plates": 0.79,
+        "soloKill": 0.43,
         "csAdv": null,
         "archetype": null
       },
       "올라프": {
-        "wr": 38.6,
-        "delta2": -9.12,
+        "wr": 40.0,
+        "delta2": -7.97,
         "gd15": null,
-        "games": 44,
+        "games": 45,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.39,
-        "soloKill": -0.3,
+        "plates": -0.22,
+        "soloKill": -0.2,
         "csAdv": null,
         "archetype": null
       },
       "피오라": {
         "wr": 41.0,
-        "delta2": -7.2,
+        "delta2": -7.11,
         "gd15": null,
         "games": 39,
         "patches": 1,
@@ -5519,7 +5575,7 @@ window.BANPICK_DATA.top = {
       },
       "이렐리아": {
         "wr": 60.6,
-        "delta2": 12.32,
+        "delta2": 12.02,
         "gd15": null,
         "games": 33,
         "patches": 1,
@@ -5532,7 +5588,7 @@ window.BANPICK_DATA.top = {
       },
       "판테온": {
         "wr": 51.9,
-        "delta2": 2.96,
+        "delta2": 2.78,
         "gd15": null,
         "games": 27,
         "patches": 1,
@@ -5544,21 +5600,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "케넨": {
-        "wr": 61.1,
-        "delta2": 11.29,
+        "wr": 62.2,
+        "delta2": 12.17,
         "gd15": null,
-        "games": 36,
+        "games": 37,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 3.83,
-        "soloKill": -0.67,
+        "plates": 4.24,
+        "soloKill": -0.81,
         "csAdv": null,
         "archetype": null
       },
       "암베사": {
         "wr": 44.8,
-        "delta2": -5.08,
+        "delta2": -5.15,
         "gd15": null,
         "games": 29,
         "patches": 1,
@@ -5571,7 +5627,7 @@ window.BANPICK_DATA.top = {
       },
       "레넥톤": {
         "wr": 54.2,
-        "delta2": 3.12,
+        "delta2": 2.92,
         "gd15": null,
         "games": 24,
         "patches": 1,
@@ -5583,21 +5639,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "다리우스": {
-        "wr": 33.3,
-        "delta2": -15.54,
+        "wr": 34.8,
+        "delta2": -14.24,
         "gd15": null,
-        "games": 21,
+        "games": 23,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 2.67,
-        "soloKill": 0.29,
+        "plates": 2.87,
+        "soloKill": 0.04,
         "csAdv": null,
         "archetype": null
       },
       "자헨": {
         "wr": 62.5,
-        "delta2": 13.06,
+        "delta2": 12.91,
         "gd15": null,
         "games": 24,
         "patches": 1,
@@ -5610,7 +5666,7 @@ window.BANPICK_DATA.top = {
       },
       "아트록스": {
         "wr": 55.0,
-        "delta2": 5.82,
+        "delta2": 5.73,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -5622,34 +5678,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "아칼리": {
-        "wr": 56.4,
-        "delta2": 8.12,
+        "wr": 55.9,
+        "delta2": 7.22,
         "gd15": null,
-        "games": 25,
+        "games": 27,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": 2.27,
-        "soloKill": -2.03,
+        "plates": 2.7,
+        "soloKill": -1.74,
         "csAdv": null,
         "archetype": null
       },
       "나르": {
-        "wr": 57.9,
-        "delta2": 8.79,
+        "wr": 54.7,
+        "delta2": 5.73,
         "gd15": null,
-        "games": 18,
+        "games": 19,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": 4.94,
-        "soloKill": -0.47,
+        "plates": 4.28,
+        "soloKill": -0.44,
         "csAdv": null,
         "archetype": null
       },
       "트린다미어": {
         "wr": 38.1,
-        "delta2": -8.77,
+        "delta2": -8.55,
         "gd15": null,
         "games": 21,
         "patches": 1,
@@ -5661,21 +5717,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "문도 박사": {
-        "wr": 72.7,
-        "delta2": 22.37,
+        "wr": 75.0,
+        "delta2": 24.5,
         "gd15": null,
-        "games": 22,
+        "games": 24,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 3.82,
-        "soloKill": 0.41,
+        "plates": 4.29,
+        "soloKill": 0.29,
         "csAdv": null,
         "archetype": null
       },
       "볼리베어": {
         "wr": 42.1,
-        "delta2": -5.24,
+        "delta2": -5.59,
         "gd15": null,
         "games": 19,
         "patches": 1,
@@ -5688,7 +5744,7 @@ window.BANPICK_DATA.top = {
       },
       "모데카이저": {
         "wr": 60.0,
-        "delta2": 11.01,
+        "delta2": 11.02,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -5700,21 +5756,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "야스오": {
-        "wr": 52.6,
-        "delta2": 2.73,
+        "wr": 50.0,
+        "delta2": 0.63,
         "gd15": null,
-        "games": 19,
+        "games": 20,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 2.21,
-        "soloKill": 1.47,
+        "plates": 1.8,
+        "soloKill": 1.25,
         "csAdv": null,
         "archetype": null
       },
       "일라오이": {
         "wr": 31.2,
-        "delta2": -14.95,
+        "delta2": -15.64,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -5727,7 +5783,7 @@ window.BANPICK_DATA.top = {
       },
       "리븐": {
         "wr": 43.8,
-        "delta2": -4.76,
+        "delta2": -5.25,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -5740,7 +5796,7 @@ window.BANPICK_DATA.top = {
       },
       "요릭": {
         "wr": 53.3,
-        "delta2": 1.48,
+        "delta2": 1.19,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -5775,10 +5831,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 44.32,
-      "pr": 0.72,
-      "br": 22.33,
-      "games": 88
+      "wr": 43.96,
+      "pr": 0.73,
+      "br": 22.25,
+      "games": 91
     },
     "patchFlag": {
       "status": "nerf",
@@ -5820,10 +5876,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 48.29,
-      "pr": 10.28,
-      "br": 23.96,
-      "games": 1255
+      "wr": 48.03,
+      "pr": 10.34,
+      "br": 24.01,
+      "games": 1293
     },
     "patchFlag": {
       "status": null,
@@ -5836,46 +5892,46 @@ window.BANPICK_DATA.top = {
       "모데카이저",
       "오른",
       "트린다미어",
-      "레넥톤"
+      "자헨"
     ],
     "counter": [
-      "야스오",
-      "판테온",
+      "레넥톤",
+      "올라프",
+      "크산테",
       "피오라",
-      "말파이트",
-      "잭스",
+      "야스오",
       "나르"
     ],
     "matchupStats": {
       "카밀": {
         "wr": 51.2,
-        "delta2": 3.15,
+        "delta2": 3.36,
         "gd15": null,
-        "games": 41,
+        "games": 43,
         "patches": 1,
         "tip": "카밀 E(갈고리) 돌진을 해머 E(천둥 강타)로 밀쳐내는 반응 속도가 생명입니다.",
         "firstTower": null,
-        "plates": 2.37,
-        "soloKill": 0.24,
+        "plates": 1.77,
+        "soloKill": 0.26,
         "csAdv": null,
         "archetype": "late_turnaround"
       },
       "갱플랭크": {
-        "wr": 65.9,
-        "delta2": 17.92,
+        "wr": 64.3,
+        "delta2": 16.71,
         "gd15": null,
-        "games": 41,
+        "games": 42,
         "patches": 1,
         "tip": "초반 평타 사거리로 화약통을 먼저 깨면서 주도권을 잡아야 합니다.",
         "firstTower": null,
-        "plates": 4.02,
-        "soloKill": 0.73,
+        "plates": 3.71,
+        "soloKill": 0.76,
         "csAdv": null,
         "archetype": "late_turnaround"
       },
       "사이온": {
         "wr": 46.1,
-        "delta2": -1.73,
+        "delta2": -1.59,
         "gd15": null,
         "games": 32,
         "patches": 2,
@@ -5887,21 +5943,21 @@ window.BANPICK_DATA.top = {
         "archetype": "late_turnaround"
       },
       "말파이트": {
-        "wr": 45.0,
-        "delta2": -3.95,
+        "wr": 45.2,
+        "delta2": -3.26,
         "gd15": null,
-        "games": 96,
+        "games": 100,
         "patches": 2,
         "tip": "6렙 전까지 말파이트 패시브 보호막을 계속 깨두고 6렙 궁 킬각을 조심하세요.",
         "firstTower": null,
-        "plates": 1.18,
+        "plates": 1.43,
         "soloKill": -0.59,
         "csAdv": null,
         "archetype": "late_turnaround"
       },
       "이렐리아": {
         "wr": 45.8,
-        "delta2": -2.23,
+        "delta2": -2.36,
         "gd15": -830,
         "games": 48,
         "patches": 1,
@@ -5913,60 +5969,60 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       },
       "요네": {
-        "wr": 59.2,
-        "delta2": 8.88,
+        "wr": 59.9,
+        "delta2": 9.69,
         "gd15": null,
-        "games": 62,
+        "games": 63,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": 2.38,
-        "soloKill": 0.59,
+        "plates": 2.57,
+        "soloKill": 0.6,
         "csAdv": null,
         "archetype": null
       },
       "크산테": {
-        "wr": 44.3,
-        "delta2": -5.69,
+        "wr": 44.4,
+        "delta2": -5.28,
         "gd15": null,
-        "games": 70,
+        "games": 72,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 2.59,
-        "soloKill": -0.79,
+        "plates": 2.44,
+        "soloKill": -0.76,
         "csAdv": null,
         "archetype": null
       },
       "올라프": {
-        "wr": 41.9,
-        "delta2": -5.58,
+        "wr": 42.2,
+        "delta2": -5.34,
         "gd15": null,
-        "games": 53,
+        "games": 55,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": -2.33,
-        "soloKill": -0.58,
+        "plates": -2.43,
+        "soloKill": -0.57,
         "csAdv": null,
         "archetype": null
       },
       "잭스": {
-        "wr": 46.3,
-        "delta2": -3.46,
+        "wr": 46.4,
+        "delta2": -3.17,
         "gd15": null,
-        "games": 54,
+        "games": 56,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.41,
-        "soloKill": -0.39,
+        "plates": -0.79,
+        "soloKill": -0.43,
         "csAdv": null,
         "archetype": null
       },
       "암베사": {
         "wr": 59.0,
-        "delta2": 9.37,
+        "delta2": 9.48,
         "gd15": null,
         "games": 39,
         "patches": 1,
@@ -5978,60 +6034,60 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "피오라": {
-        "wr": 43.6,
-        "delta2": -4.35,
+        "wr": 42.9,
+        "delta2": -4.78,
         "gd15": null,
-        "games": 39,
+        "games": 42,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -3.28,
-        "soloKill": 0.08,
+        "plates": -2.95,
+        "soloKill": 0.19,
         "csAdv": null,
         "archetype": null
       },
       "아트록스": {
-        "wr": 51.2,
-        "delta2": 2.27,
+        "wr": 48.8,
+        "delta2": -0.04,
         "gd15": null,
-        "games": 41,
+        "games": 43,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 2.07,
-        "soloKill": -0.29,
+        "plates": 2.3,
+        "soloKill": -0.42,
         "csAdv": null,
         "archetype": null
       },
       "나르": {
-        "wr": 45.9,
-        "delta2": -2.96,
+        "wr": 44.7,
+        "delta2": -3.84,
         "gd15": null,
-        "games": 37,
+        "games": 38,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 3.89,
-        "soloKill": 1.54,
+        "plates": 3.45,
+        "soloKill": 1.47,
         "csAdv": null,
         "archetype": null
       },
       "요릭": {
-        "wr": 61.3,
-        "delta2": 9.72,
+        "wr": 62.5,
+        "delta2": 10.82,
         "gd15": null,
-        "games": 31,
+        "games": 32,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -5.29,
+        "plates": -4.69,
         "soloKill": -0.06,
         "csAdv": null,
         "archetype": null
       },
       "그라가스": {
         "wr": 48.5,
-        "delta2": 0.53,
+        "delta2": 0.84,
         "gd15": null,
         "games": 33,
         "patches": 1,
@@ -6043,21 +6099,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "판테온": {
-        "wr": 43.5,
-        "delta2": -5.2,
+        "wr": 45.5,
+        "delta2": -3.19,
         "gd15": null,
-        "games": 27,
+        "games": 28,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": 1.43,
-        "soloKill": -0.82,
+        "plates": 1.64,
+        "soloKill": -0.71,
         "csAdv": null,
         "archetype": null
       },
       "야스오": {
         "wr": 44.4,
-        "delta2": -5.23,
+        "delta2": -4.54,
         "gd15": null,
         "games": 18,
         "patches": 1,
@@ -6069,34 +6125,34 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "레넥톤": {
-        "wr": 42.9,
-        "delta2": -7.94,
+        "wr": 45.5,
+        "delta2": -5.35,
         "gd15": null,
-        "games": 21,
+        "games": 22,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 1.1,
-        "soloKill": 1.24,
+        "plates": 1.32,
+        "soloKill": 1.18,
         "csAdv": null,
         "archetype": null
       },
       "트린다미어": {
-        "wr": 36.8,
-        "delta2": -9.82,
+        "wr": 35.0,
+        "delta2": -11.22,
         "gd15": null,
-        "games": 19,
+        "games": 20,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -6.16,
-        "soloKill": -1.32,
+        "plates": -6.15,
+        "soloKill": -1.45,
         "csAdv": null,
         "archetype": null
       },
       "아칼리": {
         "wr": 52.6,
-        "delta2": 4.57,
+        "delta2": 4.35,
         "gd15": null,
         "games": 19,
         "patches": 1,
@@ -6108,21 +6164,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "문도 박사": {
-        "wr": 11.8,
-        "delta2": -38.28,
+        "wr": 16.7,
+        "delta2": -33.37,
         "gd15": null,
-        "games": 17,
+        "games": 18,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -9.82,
-        "soloKill": -1.35,
+        "plates": -9.56,
+        "soloKill": -1.22,
         "csAdv": null,
         "archetype": null
       },
       "럼블": {
         "wr": 33.3,
-        "delta2": -18.5,
+        "delta2": -18.32,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -6135,7 +6191,7 @@ window.BANPICK_DATA.top = {
       },
       "모데카이저": {
         "wr": 31.2,
-        "delta2": -17.55,
+        "delta2": -17.36,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -6148,7 +6204,7 @@ window.BANPICK_DATA.top = {
       },
       "오른": {
         "wr": 33.3,
-        "delta2": -14.8,
+        "delta2": -14.94,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -6156,6 +6212,19 @@ window.BANPICK_DATA.top = {
         "firstTower": null,
         "plates": -0.67,
         "soloKill": -0.6,
+        "csAdv": null,
+        "archetype": null
+      },
+      "자헨": {
+        "wr": 40.0,
+        "delta2": -9.16,
+        "gd15": null,
+        "games": 15,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": -1.87,
+        "soloKill": -0.33,
         "csAdv": null,
         "archetype": null
       }
@@ -6183,8 +6252,8 @@ window.BANPICK_DATA.top = {
     "tier": "3티어",
     "stats": {
       "wr": 51.45,
-      "pr": 1.13,
-      "br": 0.85,
+      "pr": 1.1,
+      "br": 0.84,
       "games": 138
     },
     "patchFlag": {
@@ -6226,10 +6295,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.19,
-      "pr": 5.43,
-      "br": 1.22,
-      "games": 663
+      "wr": 52.35,
+      "pr": 5.44,
+      "br": 1.24,
+      "games": 680
     },
     "patchFlag": {
       "status": null,
@@ -6242,91 +6311,91 @@ window.BANPICK_DATA.top = {
     ],
     "counter": [
       "자헨",
-      "갱플랭크",
+      "암베사",
       "제이스"
     ],
     "matchupStats": {
       "잭스": {
-        "wr": 41.0,
-        "delta2": -10.7,
+        "wr": 40.2,
+        "delta2": -11.53,
         "gd15": null,
-        "games": 52,
+        "games": 53,
         "patches": 2,
         "tip": "카밀 Q2타 고정 피해가 잭스 반격(E)에 막힙니다. 잭스 E가 돌 때 E(갈고리)로 빠지세요.",
         "firstTower": null,
-        "plates": -6.23,
-        "soloKill": -1.16,
+        "plates": -6.36,
+        "soloKill": -1.13,
         "csAdv": null,
         "archetype": "late_turnaround"
       },
       "올라프": {
-        "wr": 50.0,
-        "delta2": 0.57,
+        "wr": 51.3,
+        "delta2": 1.6,
         "gd15": null,
-        "games": 38,
+        "games": 39,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.24,
-        "soloKill": -0.47,
+        "plates": 0.05,
+        "soloKill": -0.31,
         "csAdv": null,
         "archetype": null
       },
       "레넥톤": {
-        "wr": 45.7,
-        "delta2": -7.09,
+        "wr": 47.2,
+        "delta2": -5.81,
         "gd15": null,
-        "games": 35,
+        "games": 36,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -2.0,
-        "soloKill": -0.57,
+        "plates": -1.75,
+        "soloKill": -0.67,
         "csAdv": null,
         "archetype": null
       },
       "제이스": {
         "wr": 48.8,
-        "delta2": -3.15,
+        "delta2": -3.36,
         "gd15": null,
-        "games": 41,
+        "games": 43,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -2.37,
-        "soloKill": -0.24,
+        "plates": -1.77,
+        "soloKill": -0.26,
         "csAdv": null,
         "archetype": null
       },
       "암베사": {
-        "wr": 50.0,
-        "delta2": -1.58,
+        "wr": 47.6,
+        "delta2": -4.08,
         "gd15": null,
-        "games": 40,
+        "games": 42,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.83,
-        "soloKill": 0.12,
+        "plates": 0.6,
+        "soloKill": 0.24,
         "csAdv": null,
         "archetype": null
       },
       "크산테": {
-        "wr": 58.4,
-        "delta2": 6.46,
+        "wr": 53.6,
+        "delta2": 1.76,
         "gd15": null,
-        "games": 23,
+        "games": 25,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": 3.73,
-        "soloKill": -0.18,
+        "plates": 4.38,
+        "soloKill": -0.08,
         "csAdv": null,
         "archetype": null
       },
       "피오라": {
         "wr": 60.1,
-        "delta2": 10.2,
+        "delta2": 10.26,
         "gd15": null,
         "games": 18,
         "patches": 2,
@@ -6339,7 +6408,7 @@ window.BANPICK_DATA.top = {
       },
       "요네": {
         "wr": 50.0,
-        "delta2": -2.27,
+        "delta2": -2.37,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -6352,7 +6421,7 @@ window.BANPICK_DATA.top = {
       },
       "아트록스": {
         "wr": 65.0,
-        "delta2": 14.12,
+        "delta2": 14.0,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -6364,21 +6433,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "이렐리아": {
-        "wr": 68.4,
-        "delta2": 18.42,
+        "wr": 70.0,
+        "delta2": 19.68,
         "gd15": null,
-        "games": 19,
+        "games": 20,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -5.68,
-        "soloKill": 0.63,
+        "plates": -5.4,
+        "soloKill": 0.7,
         "csAdv": null,
         "archetype": null
       },
       "나르": {
         "wr": 71.4,
-        "delta2": 20.59,
+        "delta2": 20.7,
         "gd15": null,
         "games": 21,
         "patches": 1,
@@ -6391,7 +6460,7 @@ window.BANPICK_DATA.top = {
       },
       "자헨": {
         "wr": 46.7,
-        "delta2": -4.44,
+        "delta2": -4.61,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -6403,15 +6472,28 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "갱플랭크": {
-        "wr": 46.7,
-        "delta2": -3.23,
+        "wr": 50.0,
+        "delta2": 0.25,
         "gd15": null,
-        "games": 15,
+        "games": 16,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 2.0,
-        "soloKill": 0.93,
+        "plates": 2.81,
+        "soloKill": 0.81,
+        "csAdv": null,
+        "archetype": null
+      },
+      "다리우스": {
+        "wr": 56.1,
+        "delta2": 5.33,
+        "gd15": null,
+        "games": 15,
+        "patches": 2,
+        "tip": null,
+        "firstTower": null,
+        "plates": null,
+        "soloKill": null,
         "csAdv": null,
         "archetype": null
       }
@@ -6439,10 +6521,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 51.35,
-      "pr": 0.61,
-      "br": 2.14,
-      "games": 74
+      "wr": 51.95,
+      "pr": 0.62,
+      "br": 2.13,
+      "games": 77
     },
     "patchFlag": {
       "status": null,
@@ -6481,10 +6563,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 49.16,
-      "pr": 3.4,
-      "br": 3.04,
-      "games": 415
+      "wr": 48.82,
+      "pr": 3.37,
+      "br": 3.07,
+      "games": 422
     },
     "patchFlag": {
       "status": null,
@@ -6493,15 +6575,15 @@ window.BANPICK_DATA.top = {
     },
     "hard": [
       "말파이트",
-      "요네",
       "크산테",
+      "요네",
       "잭스"
     ],
     "counter": [],
     "matchupStats": {
       "피오라": {
         "wr": 55.0,
-        "delta2": 6.62,
+        "delta2": 6.93,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -6513,47 +6595,47 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "잭스": {
-        "wr": 38.9,
-        "delta2": -11.29,
+        "wr": 37.8,
+        "delta2": -12.17,
         "gd15": null,
-        "games": 36,
+        "games": 37,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -3.83,
-        "soloKill": 0.67,
+        "plates": -4.24,
+        "soloKill": 0.81,
         "csAdv": null,
         "archetype": null
       },
       "말파이트": {
-        "wr": 31.6,
-        "delta2": -17.78,
+        "wr": 30.0,
+        "delta2": -18.86,
         "gd15": null,
-        "games": 19,
+        "games": 20,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -3.37,
-        "soloKill": -0.53,
+        "plates": -3.8,
+        "soloKill": -0.55,
         "csAdv": null,
         "archetype": null
       },
       "요네": {
-        "wr": 33.3,
-        "delta2": -17.46,
+        "wr": 37.5,
+        "delta2": -13.11,
         "gd15": null,
-        "games": 15,
+        "games": 16,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -5.4,
-        "soloKill": 0.33,
+        "plates": -5.0,
+        "soloKill": 0.38,
         "csAdv": null,
         "archetype": null
       },
       "크산테": {
         "wr": 33.3,
-        "delta2": -17.12,
+        "delta2": -16.78,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -6589,10 +6671,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 51.24,
-      "pr": 0.99,
+      "wr": 50.41,
+      "pr": 0.98,
       "br": 0.22,
-      "games": 121
+      "games": 123
     },
     "patchFlag": {
       "status": "buff",
@@ -6613,7 +6695,7 @@ window.BANPICK_DATA.top = {
     "matchupStats": {
       "크산테": {
         "wr": 60.0,
-        "delta2": 8.54,
+        "delta2": 9.13,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -6649,10 +6731,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 52.48,
-      "pr": 0.83,
-      "br": 0.38,
-      "games": 101
+      "wr": 52.43,
+      "pr": 0.82,
+      "br": 0.39,
+      "games": 103
     },
     "patchFlag": {
       "status": null,
@@ -6735,10 +6817,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 48.31,
-      "pr": 8.73,
-      "br": 5.58,
-      "games": 1066
+      "wr": 48.67,
+      "pr": 8.74,
+      "br": 5.56,
+      "games": 1093
     },
     "patchFlag": {
       "status": "buff",
@@ -6747,37 +6829,37 @@ window.BANPICK_DATA.top = {
     },
     "hard": [
       "말파이트",
-      "요릭",
-      "피오라",
-      "럼블",
+      "그웬",
+      "갱플랭크",
       "케일",
-      "갱플랭크"
+      "피오라",
+      "럼블"
     ],
     "counter": [
-      "요네",
       "가렌",
-      "판테온",
-      "나르",
+      "요네",
       "볼리베어",
-      "자헨"
+      "나르",
+      "자헨",
+      "다리우스"
     ],
     "matchupStats": {
       "암베사": {
-        "wr": 48.7,
-        "delta2": -0.94,
+        "wr": 51.2,
+        "delta2": 1.36,
         "gd15": null,
-        "games": 39,
+        "games": 43,
         "patches": 1,
         "tip": "암베사의 기동성 때문에 Q3·W 적중이 어렵습니다. 포탑 쪽 벽각을 노려 반격하세요.",
         "firstTower": null,
-        "plates": -0.74,
-        "soloKill": 0.46,
+        "plates": -0.95,
+        "soloKill": 0.47,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "가렌": {
         "wr": 44.0,
-        "delta2": -4.69,
+        "delta2": -5.26,
         "gd15": null,
         "games": 25,
         "patches": 1,
@@ -6789,21 +6871,21 @@ window.BANPICK_DATA.top = {
         "archetype": "late_turnaround"
       },
       "갱플랭크": {
-        "wr": 40.0,
-        "delta2": -7.99,
+        "wr": 38.1,
+        "delta2": -9.81,
         "gd15": null,
-        "games": 20,
+        "games": 21,
         "patches": 1,
         "tip": "갱플 귤(W)이 크산테 R을 풀 수 있으므로 귤이 빠진 타이밍을 노리세요.",
         "firstTower": null,
-        "plates": 1.25,
-        "soloKill": 0.85,
+        "plates": 0.76,
+        "soloKill": 0.9,
         "csAdv": null,
         "archetype": "late_turnaround"
       },
       "럼블": {
         "wr": 42.9,
-        "delta2": -8.91,
+        "delta2": -9.04,
         "gd15": null,
         "games": 28,
         "patches": 1,
@@ -6815,60 +6897,60 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       },
       "나르": {
-        "wr": 45.0,
-        "delta2": -3.87,
+        "wr": 45.2,
+        "delta2": -3.66,
         "gd15": -563,
-        "games": 60,
+        "games": 62,
         "patches": 1,
         "tip": "도란 방패+재바로 버티며 6렙 이후 벽각을 노리세요.",
         "firstTower": null,
-        "plates": 0.2,
-        "soloKill": 0.55,
+        "plates": -0.16,
+        "soloKill": 0.56,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
       "제이스": {
-        "wr": 55.7,
-        "delta2": 5.69,
+        "wr": 55.6,
+        "delta2": 5.28,
         "gd15": null,
-        "games": 70,
+        "games": 72,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -2.59,
-        "soloKill": 0.79,
+        "plates": -2.44,
+        "soloKill": 0.76,
         "csAdv": null,
         "archetype": null
       },
       "잭스": {
-        "wr": 60.8,
-        "delta2": 11.03,
+        "wr": 59.6,
+        "delta2": 9.71,
         "gd15": null,
-        "games": 51,
+        "games": 52,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -1.14,
-        "soloKill": 0.98,
+        "plates": -1.0,
+        "soloKill": 1.02,
         "csAdv": null,
         "archetype": null
       },
       "레넥톤": {
-        "wr": 51.6,
-        "delta2": 0.75,
+        "wr": 53.1,
+        "delta2": 1.93,
         "gd15": null,
-        "games": 31,
+        "games": 32,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -0.39,
-        "soloKill": 0.19,
+        "plates": -0.28,
+        "soloKill": 0.03,
         "csAdv": null,
         "archetype": null
       },
       "다리우스": {
         "wr": 46.3,
-        "delta2": -2.31,
+        "delta2": -2.63,
         "gd15": null,
         "games": 41,
         "patches": 1,
@@ -6880,21 +6962,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "요네": {
-        "wr": 45.1,
-        "delta2": -5.23,
+        "wr": 46.4,
+        "delta2": -4.13,
         "gd15": null,
-        "games": 46,
+        "games": 49,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": -1.8,
-        "soloKill": 0.22,
+        "plates": -1.15,
+        "soloKill": 0.37,
         "csAdv": null,
         "archetype": null
       },
       "베인": {
         "wr": 52.2,
-        "delta2": 2.72,
+        "delta2": 2.34,
         "gd15": null,
         "games": 36,
         "patches": 2,
@@ -6907,7 +6989,7 @@ window.BANPICK_DATA.top = {
       },
       "자헨": {
         "wr": 46.2,
-        "delta2": -3.0,
+        "delta2": -3.27,
         "gd15": null,
         "games": 26,
         "patches": 1,
@@ -6919,60 +7001,60 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "이렐리아": {
-        "wr": 40.5,
-        "delta2": -7.54,
+        "wr": 42.1,
+        "delta2": -6.38,
         "gd15": null,
-        "games": 37,
+        "games": 38,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -1.49,
-        "soloKill": 0.38,
+        "plates": -1.42,
+        "soloKill": 0.39,
         "csAdv": null,
         "archetype": null
       },
       "피오라": {
-        "wr": 38.2,
-        "delta2": -9.76,
+        "wr": 38.9,
+        "delta2": -9.1,
         "gd15": null,
-        "games": 34,
+        "games": 36,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -8.59,
-        "soloKill": -2.32,
+        "plates": -8.42,
+        "soloKill": -2.06,
         "csAdv": null,
         "archetype": null
       },
       "카밀": {
-        "wr": 41.6,
-        "delta2": -6.46,
+        "wr": 46.4,
+        "delta2": -1.76,
         "gd15": null,
-        "games": 23,
+        "games": 25,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": -3.73,
-        "soloKill": 0.18,
+        "plates": -4.38,
+        "soloKill": 0.08,
         "csAdv": null,
         "archetype": null
       },
       "아트록스": {
-        "wr": 53.8,
-        "delta2": 4.86,
+        "wr": 55.6,
+        "delta2": 6.44,
         "gd15": null,
-        "games": 26,
+        "games": 27,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 3.35,
-        "soloKill": 0.27,
+        "plates": 3.26,
+        "soloKill": 0.15,
         "csAdv": null,
         "archetype": null
       },
       "말파이트": {
         "wr": 36.8,
-        "delta2": -12.16,
+        "delta2": -11.98,
         "gd15": null,
         "games": 19,
         "patches": 1,
@@ -6984,47 +7066,47 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "그웬": {
-        "wr": 43.8,
-        "delta2": -5.76,
-        "gd15": null,
-        "games": 16,
-        "patches": 1,
-        "tip": null,
-        "firstTower": null,
-        "plates": -0.69,
-        "soloKill": 0.75,
-        "csAdv": null,
-        "archetype": null
-      },
-      "올라프": {
-        "wr": 57.1,
-        "delta2": 9.61,
-        "gd15": null,
-        "games": 21,
-        "patches": 1,
-        "tip": null,
-        "firstTower": null,
-        "plates": -1.1,
-        "soloKill": -0.43,
-        "csAdv": null,
-        "archetype": null
-      },
-      "판테온": {
-        "wr": 44.4,
-        "delta2": -4.31,
+        "wr": 38.9,
+        "delta2": -10.91,
         "gd15": null,
         "games": 18,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 3.28,
-        "soloKill": 0.39,
+        "plates": -2.06,
+        "soloKill": 0.83,
+        "csAdv": null,
+        "archetype": null
+      },
+      "올라프": {
+        "wr": 59.1,
+        "delta2": 11.24,
+        "gd15": null,
+        "games": 22,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": -1.14,
+        "soloKill": -0.32,
+        "csAdv": null,
+        "archetype": null
+      },
+      "판테온": {
+        "wr": 47.4,
+        "delta2": -1.61,
+        "gd15": null,
+        "games": 19,
+        "patches": 1,
+        "tip": null,
+        "firstTower": null,
+        "plates": 3.32,
+        "soloKill": 0.47,
         "csAdv": null,
         "archetype": null
       },
       "케일": {
         "wr": 40.0,
-        "delta2": -8.54,
+        "delta2": -9.13,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -7037,7 +7119,7 @@ window.BANPICK_DATA.top = {
       },
       "사이온": {
         "wr": 47.4,
-        "delta2": -0.45,
+        "delta2": -0.61,
         "gd15": null,
         "games": 19,
         "patches": 1,
@@ -7050,7 +7132,7 @@ window.BANPICK_DATA.top = {
       },
       "볼리베어": {
         "wr": 43.8,
-        "delta2": -3.31,
+        "delta2": -3.78,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -7063,7 +7145,7 @@ window.BANPICK_DATA.top = {
       },
       "모데카이저": {
         "wr": 52.9,
-        "delta2": 4.14,
+        "delta2": 4.02,
         "gd15": null,
         "games": 17,
         "patches": 1,
@@ -7076,7 +7158,7 @@ window.BANPICK_DATA.top = {
       },
       "케넨": {
         "wr": 66.7,
-        "delta2": 17.12,
+        "delta2": 16.78,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -7089,7 +7171,7 @@ window.BANPICK_DATA.top = {
       },
       "아칼리": {
         "wr": 60.0,
-        "delta2": 11.95,
+        "delta2": 11.43,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -7101,21 +7183,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "요릭": {
-        "wr": 40.0,
-        "delta2": -11.59,
+        "wr": 43.8,
+        "delta2": -8.2,
         "gd15": null,
-        "games": 15,
+        "games": 16,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -5.2,
-        "soloKill": 0.47,
+        "plates": -4.69,
+        "soloKill": 0.75,
         "csAdv": null,
         "archetype": null
       },
       "오른": {
         "wr": 53.3,
-        "delta2": 5.19,
+        "delta2": 4.74,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -7150,10 +7232,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 51.87,
-      "pr": 1.75,
-      "br": 0.75,
-      "games": 214
+      "wr": 51.82,
+      "pr": 1.76,
+      "br": 0.76,
+      "games": 220
     },
     "patchFlag": {
       "status": null,
@@ -7188,7 +7270,7 @@ window.BANPICK_DATA.top = {
       },
       "올라프": {
         "wr": 50.0,
-        "delta2": 0.73,
+        "delta2": 0.57,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -7224,10 +7306,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 44.44,
+      "wr": 45.12,
       "pr": 0.66,
-      "br": 0.32,
-      "games": 81
+      "br": 0.31,
+      "games": 82
     },
     "patchFlag": {
       "status": null,
@@ -7265,10 +7347,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 51.14,
-      "pr": 0.72,
+      "wr": 50.56,
+      "pr": 0.71,
       "br": 0.12,
-      "games": 88
+      "games": 89
     },
     "patchFlag": {
       "status": null,
@@ -7285,15 +7367,15 @@ window.BANPICK_DATA.top = {
     ],
     "matchupStats": {
       "올라프": {
-        "wr": 60.0,
-        "delta2": 11.09,
+        "wr": 56.2,
+        "delta2": 7.4,
         "gd15": null,
-        "games": 15,
+        "games": 16,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 5.4,
-        "soloKill": -0.53,
+        "plates": 5.12,
+        "soloKill": -0.81,
         "csAdv": null,
         "archetype": null
       }
@@ -7320,10 +7402,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 55.05,
-      "pr": 2.51,
-      "br": 1.11,
-      "games": 307
+      "wr": 55.59,
+      "pr": 2.5,
+      "br": 1.13,
+      "games": 313
     },
     "patchFlag": {
       "status": null,
@@ -7350,7 +7432,7 @@ window.BANPICK_DATA.top = {
       },
       "잭스": {
         "wr": 61.9,
-        "delta2": 8.77,
+        "delta2": 8.55,
         "gd15": null,
         "games": 21,
         "patches": 1,
@@ -7362,21 +7444,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "제이스": {
-        "wr": 63.2,
-        "delta2": 9.82,
+        "wr": 65.0,
+        "delta2": 11.22,
         "gd15": null,
-        "games": 19,
+        "games": 20,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 6.16,
-        "soloKill": 1.32,
+        "plates": 6.15,
+        "soloKill": 1.45,
         "csAdv": null,
         "archetype": null
       },
       "말파이트": {
         "wr": 52.9,
-        "delta2": 0.57,
+        "delta2": 0.66,
         "gd15": null,
         "games": 17,
         "patches": 1,
@@ -7389,7 +7471,7 @@ window.BANPICK_DATA.top = {
       },
       "암베사": {
         "wr": 43.8,
-        "delta2": -9.21,
+        "delta2": -9.5,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -7401,15 +7483,15 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "갱플랭크": {
-        "wr": 53.3,
-        "delta2": 1.94,
+        "wr": 56.2,
+        "delta2": 4.83,
         "gd15": null,
-        "games": 15,
+        "games": 16,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 6.4,
-        "soloKill": 1.53,
+        "plates": 6.56,
+        "soloKill": 1.62,
         "csAdv": null,
         "archetype": null
       }
@@ -7438,10 +7520,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 50.84,
-      "pr": 2.93,
-      "br": 4.86,
-      "games": 358
+      "wr": 50.82,
+      "pr": 2.91,
+      "br": 4.84,
+      "games": 364
     },
     "patchFlag": {
       "status": null,
@@ -7514,7 +7596,7 @@ window.BANPICK_DATA.top = {
       },
       "올라프": {
         "wr": 42.9,
-        "delta2": -5.86,
+        "delta2": -6.04,
         "gd15": null,
         "games": 21,
         "patches": 1,
@@ -7527,7 +7609,7 @@ window.BANPICK_DATA.top = {
       },
       "요네": {
         "wr": 80.0,
-        "delta2": 28.4,
+        "delta2": 28.39,
         "gd15": null,
         "games": 15,
         "patches": 1,
@@ -7563,10 +7645,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 50.9,
+      "wr": 50.66,
       "pr": 3.65,
-      "br": 4.91,
-      "games": 446
+      "br": 4.9,
+      "games": 456
     },
     "patchFlag": {
       "status": null,
@@ -7595,7 +7677,7 @@ window.BANPICK_DATA.top = {
       },
       "잭스": {
         "wr": 48.1,
-        "delta2": -2.96,
+        "delta2": -2.78,
         "gd15": null,
         "games": 27,
         "patches": 1,
@@ -7607,21 +7689,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "제이스": {
-        "wr": 56.5,
-        "delta2": 5.2,
+        "wr": 54.5,
+        "delta2": 3.19,
         "gd15": null,
-        "games": 27,
+        "games": 28,
         "patches": 2,
         "tip": null,
         "firstTower": null,
-        "plates": -1.43,
-        "soloKill": 0.82,
+        "plates": -1.64,
+        "soloKill": 0.71,
         "csAdv": null,
         "archetype": null
       },
       "요네": {
         "wr": 50.0,
-        "delta2": -1.63,
+        "delta2": -1.52,
         "gd15": null,
         "games": 22,
         "patches": 1,
@@ -7633,21 +7715,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "크산테": {
-        "wr": 55.6,
-        "delta2": 4.31,
+        "wr": 52.6,
+        "delta2": 1.61,
         "gd15": null,
-        "games": 18,
+        "games": 19,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": -3.28,
-        "soloKill": -0.39,
+        "plates": -3.32,
+        "soloKill": -0.47,
         "csAdv": null,
         "archetype": null
       },
       "말파이트": {
         "wr": 43.8,
-        "delta2": -6.45,
+        "delta2": -5.98,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -7660,7 +7742,7 @@ window.BANPICK_DATA.top = {
       },
       "레넥톤": {
         "wr": 68.7,
-        "delta2": 16.56,
+        "delta2": 16.54,
         "gd15": null,
         "games": 15,
         "patches": 2,
@@ -7673,7 +7755,7 @@ window.BANPICK_DATA.top = {
       },
       "아트록스": {
         "wr": 62.5,
-        "delta2": 12.27,
+        "delta2": 12.35,
         "gd15": null,
         "games": 16,
         "patches": 1,
@@ -7706,10 +7788,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.39,
-      "pr": 5.66,
-      "br": 5.87,
-      "games": 691
+      "wr": 52.67,
+      "pr": 5.69,
+      "br": 5.89,
+      "games": 712
     },
     "patchFlag": {
       "status": null,
@@ -7720,21 +7802,18 @@ window.BANPICK_DATA.top = {
       "카밀",
       "케넨"
     ],
-    "counter": [
-      "아트록스",
-      "이렐리아"
-    ],
+    "counter": [],
     "matchupStats": {
       "아트록스": {
-        "wr": 46.9,
-        "delta2": -4.08,
+        "wr": 50.0,
+        "delta2": -1.16,
         "gd15": null,
-        "games": 32,
+        "games": 34,
         "patches": 1,
         "tip": "아트록스 Q3타나 W 사슬 끊김 타이밍에 응수(W)를 맞추는 심리전이 핵심입니다.",
         "firstTower": null,
-        "plates": 4.91,
-        "soloKill": -0.06,
+        "plates": 5.35,
+        "soloKill": 0.03,
         "csAdv": null,
         "archetype": "lane_dominate"
       },
@@ -7753,7 +7832,7 @@ window.BANPICK_DATA.top = {
       },
       "레넥톤": {
         "wr": 51.9,
-        "delta2": -0.99,
+        "delta2": -1.27,
         "gd15": null,
         "games": 20,
         "patches": 2,
@@ -7778,21 +7857,21 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_trap"
       },
       "제이스": {
-        "wr": 56.4,
-        "delta2": 4.35,
+        "wr": 57.1,
+        "delta2": 4.78,
         "gd15": null,
-        "games": 39,
+        "games": 42,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 3.28,
-        "soloKill": -0.08,
+        "plates": 2.95,
+        "soloKill": -0.19,
         "csAdv": null,
         "archetype": null
       },
       "잭스": {
         "wr": 59.0,
-        "delta2": 7.2,
+        "delta2": 7.11,
         "gd15": null,
         "games": 39,
         "patches": 1,
@@ -7804,21 +7883,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "크산테": {
-        "wr": 61.8,
-        "delta2": 9.76,
+        "wr": 61.1,
+        "delta2": 9.1,
         "gd15": null,
-        "games": 34,
+        "games": 36,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 8.59,
-        "soloKill": 2.32,
+        "plates": 8.42,
+        "soloKill": 2.06,
         "csAdv": null,
         "archetype": null
       },
       "요네": {
         "wr": 61.1,
-        "delta2": 8.73,
+        "delta2": 8.57,
         "gd15": null,
         "games": 36,
         "patches": 1,
@@ -7831,7 +7910,7 @@ window.BANPICK_DATA.top = {
       },
       "케넨": {
         "wr": 45.0,
-        "delta2": -6.62,
+        "delta2": -6.93,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -7843,21 +7922,21 @@ window.BANPICK_DATA.top = {
         "archetype": null
       },
       "이렐리아": {
-        "wr": 46.7,
-        "delta2": -3.38,
+        "wr": 50.0,
+        "delta2": -0.48,
         "gd15": null,
-        "games": 30,
+        "games": 32,
         "patches": 1,
         "tip": null,
         "firstTower": null,
-        "plates": 0.67,
-        "soloKill": 0.0,
+        "plates": 0.19,
+        "soloKill": -0.34,
         "csAdv": null,
         "archetype": null
       },
       "말파이트": {
         "wr": 51.7,
-        "delta2": 0.71,
+        "delta2": 0.92,
         "gd15": null,
         "games": 29,
         "patches": 1,
@@ -7870,7 +7949,7 @@ window.BANPICK_DATA.top = {
       },
       "카밀": {
         "wr": 39.9,
-        "delta2": -10.2,
+        "delta2": -10.26,
         "gd15": null,
         "games": 18,
         "patches": 2,
@@ -7883,7 +7962,7 @@ window.BANPICK_DATA.top = {
       },
       "자헨": {
         "wr": 60.0,
-        "delta2": 8.75,
+        "delta2": 8.52,
         "gd15": null,
         "games": 20,
         "patches": 1,
@@ -7896,7 +7975,7 @@ window.BANPICK_DATA.top = {
       },
       "암베사": {
         "wr": 50.0,
-        "delta2": -1.68,
+        "delta2": -1.84,
         "gd15": null,
         "games": 24,
         "patches": 1,
@@ -7909,7 +7988,7 @@ window.BANPICK_DATA.top = {
       },
       "다리우스": {
         "wr": 52.9,
-        "delta2": 2.25,
+        "delta2": 1.97,
         "gd15": null,
         "games": 17,
         "patches": 1,
@@ -7945,10 +8024,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 47.1,
-      "pr": 1.13,
-      "br": 1.99,
-      "games": 138
+      "wr": 46.85,
+      "pr": 1.14,
+      "br": 1.96,
+      "games": 143
     },
     "patchFlag": {
       "status": null,
