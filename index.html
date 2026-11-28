@@ -1144,9 +1144,9 @@
 
   <div id="toast" class="toast"></div>
 
-  <!-- External Data, Tips & Calculation Engine (UI v2.7.0 / Engine v2.4.5 / Tips v1.1.0) -->
-  <script src="data_top.js?v=2.4.1-20261128"></script>
-  <script src="tips_top.js?v=1.1.0"></script>
+  <!-- External Data, Tips & Calculation Engine (UI v2.7.1 / Engine v2.4.5 / Tips v1.1.1) -->
+  <script src="data_top.js?v=2.4.1"></script>
+  <script src="tips_top.js?v=1.1.1"></script>
   <script src="engine.js?v=2.4.5"></script>
 
   <script>
@@ -1165,7 +1165,7 @@
     const DDRAGON_FALLBACK = "15.22.1";
     const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 
-    const UI_VERSION = "2.7.0";
+    const UI_VERSION = "2.7.1";
     const DEFAULT_SORT_BY_MODE = {
       meta: { key: "metaScore", dir: "desc" },
       blind: { key: "blindScore", dir: "desc" },
@@ -2176,12 +2176,33 @@
         }).join("")}</div>`;
       }
 
-      // Remaining GD15-only laning pressure warnings (no win-rate verification, kept distinct so zero contradiction!)
+      // v2.7.1 버그 수정: 카운터 목록 외 전체 matchupStats를 쏟아내지 않고,
+      // 2축 판정상 실제 'lane_trap'(라인전 압박 우세 · 게임 승률 열세/미검증) & 표본 충분(수동 또는 30판+) 픽만 최대 4종 노출
       const listedSet = new Set([...it.hard, ...it.counter]);
-      const lanePressureKeys = Object.keys(it.matchupStats || {}).filter((k) => !listedSet.has(k));
+      const lanePressureKeys = Object.keys(it.matchupStats || {})
+        .filter((k) => {
+          if (listedSet.has(k)) return false;
+          const ms = it.matchupStats[k];
+          if (!ms) return false;
+          const ev2 = (it.matchupMeta && it.matchupMeta[k]) || window.BANPICK_ENGINE.evaluateMatchupTwoAxis(ms, ANALYTICS.counterModel);
+          if (!ev2 || ev2.archetype !== "lane_trap") return false;
+          if (ms.games != null && Number(ms.games) < 30) return false;
+          return true;
+        })
+        .sort((a, b) => {
+          const ma = it.matchupStats[a] || {};
+          const mb = it.matchupStats[b] || {};
+          const sa = (ma.gd15 != null ? -ma.gd15 / 1000 : 0) + (ma.plates != null ? -ma.plates / 1.5 : 0) + (ma.soloKill != null ? -ma.soloKill / 0.7 : 0);
+          const sb = (mb.gd15 != null ? -mb.gd15 / 1000 : 0) + (mb.plates != null ? -mb.plates / 1.5 : 0) + (mb.soloKill != null ? -mb.soloKill / 0.7 : 0);
+          return sb - sa;
+        })
+        .slice(0, 4);
       const lanePressureHtml = lanePressureKeys.length ? `
         <div class="insp-section">
-          <div class="sec-title"><span>⚠ 초반 압박 주의 (라인전 우세 · 게임 승률 미검증/열세)</span></div>
+          <div class="sec-title">
+            <span>⚠ 초반 압박 주의 (라인전 우세 · 게임 승률 미검증/열세)</span>
+            <span style="font-size:11px;color:var(--text-muted);">${lanePressureKeys.length}종</span>
+          </div>
           ${renderCounterCards(lanePressureKeys, "lane")}
         </div>
       ` : "";
