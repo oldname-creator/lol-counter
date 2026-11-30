@@ -1180,7 +1180,7 @@
       }
     },
     "16.23": {
-      "totalMatches": 15612,
+      "totalMatches": 15751,
       "seenMatchIds": [
         "KR_8473765497",
         "KR_8469245230",
@@ -16793,7 +16793,146 @@
         "KR_8476383787",
         "KR_8474188007",
         "KR_8472813884",
-        "KR_8472808022"
+        "KR_8472808022",
+        "KR_8478222812",
+        "KR_8478176615",
+        "KR_8478139088",
+        "KR_8475187361",
+        "KR_8478489806",
+        "KR_8478206827",
+        "KR_8478161887",
+        "KR_8478130070",
+        "KR_8478081556",
+        "KR_8477986099",
+        "KR_8477951439",
+        "KR_8477074411",
+        "KR_8477028193",
+        "KR_8476972719",
+        "KR_8480261586",
+        "KR_8480144132",
+        "KR_8480008130",
+        "KR_8479925724",
+        "KR_8479883255",
+        "KR_8479819103",
+        "KR_8479747423",
+        "KR_8479704130",
+        "KR_8478325613",
+        "KR_8477534378",
+        "KR_8477436587",
+        "KR_8477345295",
+        "KR_8477274072",
+        "KR_8477055945",
+        "KR_8476960408",
+        "KR_8476911176",
+        "KR_8474213126",
+        "KR_8480208375",
+        "KR_8480008823",
+        "KR_8479924872",
+        "KR_8479734464",
+        "KR_8479680000",
+        "KR_8479618565",
+        "KR_8479584857",
+        "KR_8479564711",
+        "KR_8478120869",
+        "KR_8480225077",
+        "KR_8480115557",
+        "KR_8480044836",
+        "KR_8479988995",
+        "KR_8479228971",
+        "KR_8479199271",
+        "KR_8479143319",
+        "KR_8479054775",
+        "KR_8478968997",
+        "KR_8480236414",
+        "KR_8480140425",
+        "KR_8480062917",
+        "KR_8479950370",
+        "KR_8474524309",
+        "KR_8474441263",
+        "KR_8474371839",
+        "KR_8474346264",
+        "KR_8474256409",
+        "KR_8474470802",
+        "KR_8474188443",
+        "KR_8474093204",
+        "KR_8474041675",
+        "KR_8480006722",
+        "KR_8479966317",
+        "KR_8479936012",
+        "KR_8479889817",
+        "KR_8479847911",
+        "KR_8479824235",
+        "KR_8479785342",
+        "KR_8479733864",
+        "KR_8479702842",
+        "KR_8479670164",
+        "KR_8480049189",
+        "KR_8478511110",
+        "KR_8478436788",
+        "KR_8478394335",
+        "KR_8478320794",
+        "KR_8478259966",
+        "KR_8478203987",
+        "KR_8478030120",
+        "KR_8477998395",
+        "KR_8477985033",
+        "KR_8473700967",
+        "KR_8479368302",
+        "KR_8479329546",
+        "KR_8479213817",
+        "KR_8479186686",
+        "KR_8478521138",
+        "KR_8476791759",
+        "KR_8479575086",
+        "KR_8479538729",
+        "KR_8479483795",
+        "KR_8479476701",
+        "KR_8479482064",
+        "KR_8479470254",
+        "KR_8479457472",
+        "KR_8479464094",
+        "KR_8479455222",
+        "KR_8479444542",
+        "KR_8479427616",
+        "KR_8479422353",
+        "KR_8479394941",
+        "KR_8479389616",
+        "KR_8479372572",
+        "KR_8479332400",
+        "KR_8479301760",
+        "KR_8475961145",
+        "KR_8477315839",
+        "KR_8477263245",
+        "KR_8480244153",
+        "KR_8478473747",
+        "KR_8478431093",
+        "KR_8477972033",
+        "KR_8477945587",
+        "KR_8472820132",
+        "KR_8472769654",
+        "KR_8472617303",
+        "KR_8480140057",
+        "KR_8479970024",
+        "KR_8479833149",
+        "KR_8479739533",
+        "KR_8479584757",
+        "KR_8480207134",
+        "KR_8480091954",
+        "KR_8480022427",
+        "KR_8475308174",
+        "KR_8475244476",
+        "KR_8475204730",
+        "KR_8474493077",
+        "KR_8474197724",
+        "KR_8473362517",
+        "KR_8480251733",
+        "KR_8476939564",
+        "KR_8479777017",
+        "KR_8479529625",
+        "KR_8479129517",
+        "KR_8476071258",
+        "KR_8476037604",
+        "KR_8473327319"
       ],
       "champs": {
         "나피리": {
@@ -17989,9 +18128,9 @@
           }
         },
         "갱플랭크": {
-          "games": 822,
-          "wins": 438,
-          "bans": 3939,
+          "games": 837,
+          "wins": 450,
+          "bans": 3969,
           "vs": {
             "이렐리아": {
               "games": 45,
@@ -18016,15 +18155,15 @@
               "plGames": 3
             },
             "올라프": {
-              "games": 23,
-              "wins": 12,
-              "skDiffSum": -38.0,
+              "games": 24,
+              "wins": 13,
+              "skDiffSum": -35.0,
               "skCount": 15,
               "plateDiffSum": -9.0,
               "plateCount": 15,
-              "skGames": 8,
-              "plDiffSum": -57.0,
-              "plGames": 8
+              "skGames": 9,
+              "plDiffSum": -33.0,
+              "plGames": 9
             },
             "럼블": {
               "games": 19,
@@ -18057,15 +18196,15 @@
               "plGames": 14
             },
             "카밀": {
-              "games": 20,
-              "wins": 11,
-              "skDiffSum": -14.0,
+              "games": 22,
+              "wins": 13,
+              "skDiffSum": -8.0,
               "skCount": 16,
               "plateDiffSum": -45.0,
               "plateCount": 16,
-              "skGames": 4,
-              "plDiffSum": 12.0,
-              "plGames": 4
+              "skGames": 6,
+              "plDiffSum": 8.0,
+              "plGames": 6
             },
             "나르": {
               "games": 13,
@@ -18079,15 +18218,15 @@
               "plGames": 3
             },
             "초가스": {
-              "games": 10,
-              "wins": 7,
-              "skDiffSum": 9.0,
+              "games": 12,
+              "wins": 8,
+              "skDiffSum": 8.0,
               "skCount": 8,
               "plateDiffSum": 48.0,
               "plateCount": 8,
-              "skGames": 2,
-              "plDiffSum": 24.0,
-              "plGames": 2
+              "skGames": 4,
+              "plDiffSum": 28.0,
+              "plGames": 4
             },
             "루시안": {
               "games": 6,
@@ -18117,15 +18256,15 @@
               "plGames": 5
             },
             "사이온": {
-              "games": 15,
+              "games": 16,
               "wins": 6,
-              "skDiffSum": -1.0,
+              "skDiffSum": 0.0,
               "skCount": 13,
               "plateDiffSum": -56.0,
               "plateCount": 13,
-              "skGames": 2,
+              "skGames": 3,
               "plDiffSum": -10.0,
-              "plGames": 2
+              "plGames": 3
             },
             "신지드": {
               "games": 16,
@@ -18139,12 +18278,15 @@
               "plGames": 4
             },
             "라이즈": {
-              "games": 7,
-              "wins": 3,
-              "skDiffSum": 11.0,
+              "games": 8,
+              "wins": 4,
+              "skDiffSum": 16.0,
               "skCount": 7,
               "plateDiffSum": 16.0,
-              "plateCount": 7
+              "plateCount": 7,
+              "skGames": 1,
+              "plDiffSum": 1.0,
+              "plGames": 1
             },
             "피오라": {
               "games": 21,
@@ -18202,15 +18344,15 @@
               "plGames": 2
             },
             "세트": {
-              "games": 11,
-              "wins": 4,
-              "skDiffSum": 12.0,
+              "games": 12,
+              "wins": 5,
+              "skDiffSum": 18.0,
               "skCount": 9,
               "plateDiffSum": -2.0,
               "plateCount": 9,
-              "skGames": 2,
-              "plDiffSum": -9.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": 0.0,
+              "plGames": 3
             },
             "렉사이": {
               "games": 1,
@@ -18308,15 +18450,15 @@
               "plGames": 6
             },
             "암베사": {
-              "games": 18,
-              "wins": 9,
-              "skDiffSum": -22.0,
+              "games": 19,
+              "wins": 10,
+              "skDiffSum": -23.0,
               "skCount": 14,
               "plateDiffSum": -31.0,
               "plateCount": 14,
-              "skGames": 4,
-              "plDiffSum": -3.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": -4.0,
+              "plGames": 5
             },
             "요네": {
               "games": 27,
@@ -18330,15 +18472,15 @@
               "plGames": 6
             },
             "제이스": {
-              "games": 54,
-              "wins": 19,
-              "skDiffSum": -40.0,
+              "games": 55,
+              "wins": 20,
+              "skDiffSum": -41.0,
               "skCount": 42,
               "plateDiffSum": -156.0,
               "plateCount": 42,
-              "skGames": 12,
+              "skGames": 13,
               "plDiffSum": -50.0,
-              "plGames": 12
+              "plGames": 13
             },
             "쉔": {
               "games": 9,
@@ -18455,15 +18597,15 @@
               "plGames": 1
             },
             "클레드": {
-              "games": 7,
+              "games": 8,
               "wins": 3,
               "skDiffSum": -8.0,
               "skCount": 4,
               "plateDiffSum": -46.0,
               "plateCount": 4,
-              "skGames": 3,
-              "plDiffSum": 21.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 13.0,
+              "plGames": 4
             },
             "스웨인": {
               "games": 1,
@@ -18526,15 +18668,15 @@
               "plGames": 1
             },
             "야스오": {
-              "games": 16,
-              "wins": 14,
-              "skDiffSum": 34.0,
+              "games": 17,
+              "wins": 15,
+              "skDiffSum": 36.0,
               "skCount": 13,
               "plateDiffSum": 54.0,
               "plateCount": 13,
-              "skGames": 3,
-              "plDiffSum": -10.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -9.0,
+              "plGames": 4
             },
             "요릭": {
               "games": 9,
@@ -18672,23 +18814,26 @@
               "plateCount": 2
             },
             "판테온": {
-              "games": 9,
-              "wins": 7,
-              "skDiffSum": 1.0,
+              "games": 10,
+              "wins": 8,
+              "skDiffSum": 5.0,
               "skCount": 5,
               "plateDiffSum": 20.0,
               "plateCount": 5,
-              "skGames": 4,
-              "plDiffSum": 17.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": 31.0,
+              "plGames": 5
             },
             "자크": {
-              "games": 1,
-              "wins": 0,
+              "games": 2,
+              "wins": 1,
               "skDiffSum": -4.0,
               "skCount": 1,
               "plateDiffSum": -8.0,
-              "plateCount": 1
+              "plateCount": 1,
+              "skGames": 1,
+              "plDiffSum": 8.0,
+              "plGames": 1
             },
             "아칼리": {
               "games": 11,
@@ -18710,15 +18855,15 @@
               "plateCount": 2
             },
             "케일": {
-              "games": 6,
-              "wins": 5,
-              "skDiffSum": 17.0,
+              "games": 7,
+              "wins": 6,
+              "skDiffSum": 20.0,
               "skCount": 5,
               "plateDiffSum": 31.0,
               "plateCount": 5,
-              "skGames": 1,
-              "plDiffSum": 1.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 8.0,
+              "plGames": 2
             },
             "아우렐리온 솔": {
               "games": 1,
@@ -18909,9 +19054,9 @@
           }
         },
         "아칼리": {
-          "games": 552,
-          "wins": 270,
-          "bans": 3066,
+          "games": 556,
+          "wins": 271,
+          "bans": 3092,
           "vs": {
             "잭스": {
               "games": 30,
@@ -18969,15 +19114,15 @@
               "plGames": 2
             },
             "요네": {
-              "games": 49,
+              "games": 51,
               "wins": 28,
-              "skDiffSum": 75.0,
+              "skDiffSum": 73.0,
               "skCount": 38,
               "plateDiffSum": -34.0,
               "plateCount": 38,
-              "skGames": 11,
-              "plDiffSum": -29.0,
-              "plGames": 11
+              "skGames": 13,
+              "plDiffSum": -59.0,
+              "plGames": 13
             },
             "트리스타나": {
               "games": 1,
@@ -19253,15 +19398,15 @@
               "plGames": 1
             },
             "말파이트": {
-              "games": 18,
+              "games": 19,
               "wins": 11,
-              "skDiffSum": 9.0,
+              "skDiffSum": 11.0,
               "skCount": 15,
               "plateDiffSum": 11.0,
               "plateCount": 15,
-              "skGames": 3,
-              "plDiffSum": 6.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 3.0,
+              "plGames": 4
             },
             "제드": {
               "games": 2,
@@ -19553,15 +19698,15 @@
               "plateCount": 1
             },
             "퀸": {
-              "games": 4,
-              "wins": 1,
-              "skDiffSum": 9.0,
+              "games": 5,
+              "wins": 2,
+              "skDiffSum": 15.0,
               "skCount": 3,
               "plateDiffSum": 2.0,
               "plateCount": 3,
-              "skGames": 1,
-              "plDiffSum": -7.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 2.0,
+              "plGames": 2
             },
             "신 짜오": {
               "games": 1,
@@ -19778,9 +19923,9 @@
           }
         },
         "잭스": {
-          "games": 1425,
-          "wins": 688,
-          "bans": 2553,
+          "games": 1436,
+          "wins": 693,
+          "bans": 2571,
           "vs": {
             "아칼리": {
               "games": 30,
@@ -19794,15 +19939,15 @@
               "plGames": 5
             },
             "요네": {
-              "games": 94,
+              "games": 95,
               "wins": 46,
               "skDiffSum": 134.0,
               "skCount": 68,
               "plateDiffSum": 112.0,
               "plateCount": 68,
-              "skGames": 26,
-              "plDiffSum": 71.0,
-              "plGames": 26
+              "skGames": 27,
+              "plDiffSum": 61.0,
+              "plGames": 27
             },
             "다리우스": {
               "games": 30,
@@ -19926,15 +20071,15 @@
               "plGames": 1
             },
             "리산드라": {
-              "games": 9,
-              "wins": 4,
-              "skDiffSum": -7.0,
+              "games": 10,
+              "wins": 5,
+              "skDiffSum": -8.0,
               "skCount": 8,
               "plateDiffSum": 11.0,
               "plateCount": 8,
-              "skGames": 1,
-              "plDiffSum": -1.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 14.0,
+              "plGames": 2
             },
             "요릭": {
               "games": 16,
@@ -19948,15 +20093,15 @@
               "plGames": 1
             },
             "카밀": {
-              "games": 64,
-              "wins": 37,
-              "skDiffSum": 54.0,
+              "games": 65,
+              "wins": 38,
+              "skDiffSum": 62.0,
               "skCount": 52,
               "plateDiffSum": 332.0,
               "plateCount": 52,
-              "skGames": 12,
-              "plDiffSum": 60.0,
-              "plGames": 12
+              "skGames": 13,
+              "plDiffSum": 82.0,
+              "plGames": 13
             },
             "갈리오": {
               "games": 7,
@@ -20033,15 +20178,15 @@
               "plGames": 3
             },
             "케넨": {
-              "games": 42,
+              "games": 43,
               "wins": 26,
-              "skDiffSum": -38.0,
+              "skDiffSum": -40.0,
               "skCount": 37,
               "plateDiffSum": 157.0,
               "plateCount": 37,
-              "skGames": 5,
-              "plDiffSum": 11.0,
-              "plGames": 5
+              "skGames": 6,
+              "plDiffSum": 12.0,
+              "plGames": 6
             },
             "클레드": {
               "games": 13,
@@ -20055,15 +20200,15 @@
               "plGames": 2
             },
             "올라프": {
-              "games": 66,
-              "wins": 28,
-              "skDiffSum": -33.0,
+              "games": 68,
+              "wins": 29,
+              "skDiffSum": -39.0,
               "skCount": 45,
               "plateDiffSum": -10.0,
               "plateCount": 45,
-              "skGames": 21,
-              "plDiffSum": -53.0,
-              "plGames": 21
+              "skGames": 23,
+              "plDiffSum": -65.0,
+              "plGames": 23
             },
             "마오카이": {
               "games": 5,
@@ -20170,26 +20315,26 @@
               "plateCount": 1
             },
             "블라디미르": {
-              "games": 16,
-              "wins": 6,
+              "games": 17,
+              "wins": 7,
               "skDiffSum": -5.0,
               "skCount": 11,
               "plateDiffSum": -8.0,
               "plateCount": 11,
-              "skGames": 5,
-              "plDiffSum": 10.0,
-              "plGames": 5
+              "skGames": 6,
+              "plDiffSum": 23.0,
+              "plGames": 6
             },
             "그웬": {
-              "games": 9,
-              "wins": 4,
+              "games": 10,
+              "wins": 5,
               "skDiffSum": -6.0,
               "skCount": 6,
               "plateDiffSum": -7.0,
               "plateCount": 6,
-              "skGames": 3,
+              "skGames": 4,
               "plDiffSum": -2.0,
-              "plGames": 3
+              "plGames": 4
             },
             "아리": {
               "games": 3,
@@ -20314,15 +20459,15 @@
               "plGames": 7
             },
             "나서스": {
-              "games": 4,
+              "games": 5,
               "wins": 1,
-              "skDiffSum": -8.0,
+              "skDiffSum": -5.0,
               "skCount": 3,
               "plateDiffSum": -29.0,
               "plateCount": 3,
-              "skGames": 1,
-              "plDiffSum": -6.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -11.0,
+              "plGames": 2
             },
             "리 신": {
               "games": 1,
@@ -20344,15 +20489,15 @@
               "plGames": 1
             },
             "티모": {
-              "games": 12,
+              "games": 13,
               "wins": 9,
-              "skDiffSum": 12.0,
+              "skDiffSum": 11.0,
               "skCount": 10,
               "plateDiffSum": 59.0,
               "plateCount": 10,
-              "skGames": 2,
-              "plDiffSum": 23.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": 22.0,
+              "plGames": 3
             },
             "모데카이저": {
               "games": 17,
@@ -20575,15 +20720,15 @@
               "plateCount": 2
             },
             "초가스": {
-              "games": 5,
+              "games": 6,
               "wins": 4,
-              "skDiffSum": 11.0,
+              "skDiffSum": 9.0,
               "skCount": 4,
               "plateDiffSum": 27.0,
               "plateCount": 4,
-              "skGames": 1,
-              "plDiffSum": 5.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 4.0,
+              "plGames": 2
             },
             "카이사": {
               "games": 1,
@@ -20886,9 +21031,9 @@
           }
         },
         "케넨": {
-          "games": 531,
-          "wins": 255,
-          "bans": 451,
+          "games": 537,
+          "wins": 258,
+          "bans": 456,
           "vs": {
             "암베사": {
               "games": 16,
@@ -20910,15 +21055,15 @@
               "plateCount": 1
             },
             "요네": {
-              "games": 20,
+              "games": 21,
               "wins": 9,
-              "skDiffSum": 0.0,
+              "skDiffSum": 1.0,
               "skCount": 16,
               "plateDiffSum": -80.0,
               "plateCount": 16,
-              "skGames": 4,
-              "plDiffSum": -6.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": -17.0,
+              "plGames": 5
             },
             "럼블": {
               "games": 8,
@@ -20954,15 +21099,15 @@
               "plGames": 5
             },
             "피오라": {
-              "games": 21,
+              "games": 22,
               "wins": 12,
               "skDiffSum": 33.0,
               "skCount": 20,
               "plateDiffSum": -3.0,
               "plateCount": 20,
-              "skGames": 1,
-              "plDiffSum": 6.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 1.0,
+              "plGames": 2
             },
             "다리우스": {
               "games": 18,
@@ -20995,15 +21140,15 @@
               "plGames": 4
             },
             "이렐리아": {
-              "games": 21,
-              "wins": 11,
-              "skDiffSum": -16.0,
+              "games": 22,
+              "wins": 12,
+              "skDiffSum": -18.0,
               "skCount": 14,
               "plateDiffSum": -19.0,
               "plateCount": 14,
-              "skGames": 7,
-              "plDiffSum": -42.0,
-              "plGames": 7
+              "skGames": 8,
+              "plDiffSum": -43.0,
+              "plGames": 8
             },
             "트린다미어": {
               "games": 4,
@@ -21017,15 +21162,15 @@
               "plGames": 2
             },
             "잭스": {
-              "games": 42,
-              "wins": 16,
-              "skDiffSum": 38.0,
+              "games": 43,
+              "wins": 17,
+              "skDiffSum": 40.0,
               "skCount": 37,
               "plateDiffSum": -157.0,
               "plateCount": 37,
-              "skGames": 5,
-              "plDiffSum": -11.0,
-              "plGames": 5
+              "skGames": 6,
+              "plDiffSum": -12.0,
+              "plGames": 6
             },
             "클레드": {
               "games": 7,
@@ -21504,15 +21649,15 @@
               "plateCount": 2
             },
             "그라가스": {
-              "games": 4,
-              "wins": 1,
-              "skDiffSum": -6.0,
+              "games": 5,
+              "wins": 2,
+              "skDiffSum": -7.0,
               "skCount": 3,
               "plateDiffSum": -28.0,
               "plateCount": 3,
-              "skGames": 1,
-              "plDiffSum": -26.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -29.0,
+              "plGames": 2
             },
             "초가스": {
               "games": 4,
@@ -21628,15 +21773,15 @@
               "plateCount": 1
             },
             "가렌": {
-              "games": 2,
+              "games": 3,
               "wins": 1,
-              "skDiffSum": -7.0,
+              "skDiffSum": -5.0,
               "skCount": 1,
               "plateDiffSum": -23.0,
               "plateCount": 1,
-              "skGames": 1,
-              "plDiffSum": 7.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 1.0,
+              "plGames": 2
             },
             "스몰더": {
               "games": 1,
@@ -21712,9 +21857,9 @@
           }
         },
         "이렐리아": {
-          "games": 1006,
-          "wins": 528,
-          "bans": 3886,
+          "games": 1013,
+          "wins": 531,
+          "bans": 3918,
           "vs": {
             "갱플랭크": {
               "games": 45,
@@ -21815,15 +21960,15 @@
               "plateCount": 6
             },
             "제이스": {
-              "games": 66,
-              "wins": 34,
-              "skDiffSum": 84.0,
+              "games": 70,
+              "wins": 36,
+              "skDiffSum": 91.0,
               "skCount": 48,
               "plateDiffSum": 246.0,
               "plateCount": 48,
-              "skGames": 18,
-              "plDiffSum": -11.0,
-              "plGames": 18
+              "skGames": 22,
+              "plDiffSum": -6.0,
+              "plGames": 22
             },
             "요네": {
               "games": 50,
@@ -21905,15 +22050,15 @@
               "plateCount": 11
             },
             "케넨": {
-              "games": 21,
+              "games": 22,
               "wins": 10,
-              "skDiffSum": 16.0,
+              "skDiffSum": 18.0,
               "skCount": 14,
               "plateDiffSum": 19.0,
               "plateCount": 14,
-              "skGames": 7,
-              "plDiffSum": 42.0,
-              "plGames": 7
+              "skGames": 8,
+              "plDiffSum": 43.0,
+              "plGames": 8
             },
             "제드": {
               "games": 2,
@@ -22006,15 +22151,15 @@
               "plateCount": 3
             },
             "자헨": {
-              "games": 32,
-              "wins": 15,
+              "games": 33,
+              "wins": 16,
               "skDiffSum": 23.0,
               "skCount": 23,
               "plateDiffSum": 40.0,
               "plateCount": 23,
-              "skGames": 9,
-              "plDiffSum": 8.0,
-              "plGames": 9
+              "skGames": 10,
+              "plDiffSum": 15.0,
+              "plGames": 10
             },
             "신지드": {
               "games": 10,
@@ -22535,15 +22680,15 @@
               "plateCount": 1
             },
             "케일": {
-              "games": 7,
+              "games": 8,
               "wins": 3,
-              "skDiffSum": 12.0,
+              "skDiffSum": 11.0,
               "skCount": 6,
               "plateDiffSum": 20.0,
               "plateCount": 6,
-              "skGames": 1,
-              "plDiffSum": -5.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -20.0,
+              "plGames": 2
             },
             "칼리스타": {
               "games": 1,
@@ -22670,9 +22815,9 @@
           }
         },
         "제이스": {
-          "games": 1604,
-          "wins": 780,
-          "bans": 3665,
+          "games": 1622,
+          "wins": 788,
+          "bans": 3686,
           "vs": {
             "아칼리": {
               "games": 21,
@@ -22694,15 +22839,15 @@
               "plateCount": 1
             },
             "말파이트": {
-              "games": 127,
+              "games": 128,
               "wins": 60,
-              "skDiffSum": -60.0,
+              "skDiffSum": -61.0,
               "skCount": 99,
               "plateDiffSum": 142.0,
               "plateCount": 99,
-              "skGames": 28,
-              "plDiffSum": 70.0,
-              "plGames": 28
+              "skGames": 29,
+              "plDiffSum": 59.0,
+              "plGames": 29
             },
             "나서스": {
               "games": 10,
@@ -22716,26 +22861,26 @@
               "plGames": 1
             },
             "요릭": {
-              "games": 38,
-              "wins": 22,
-              "skDiffSum": -7.0,
+              "games": 39,
+              "wins": 23,
+              "skDiffSum": -4.0,
               "skCount": 32,
               "plateDiffSum": -150.0,
               "plateCount": 32,
-              "skGames": 6,
-              "plDiffSum": -39.0,
-              "plGames": 6
+              "skGames": 7,
+              "plDiffSum": -24.0,
+              "plGames": 7
             },
             "아트록스": {
-              "games": 51,
-              "wins": 25,
-              "skDiffSum": -11.0,
+              "games": 52,
+              "wins": 26,
+              "skDiffSum": -6.0,
               "skCount": 43,
               "plateDiffSum": 99.0,
               "plateCount": 43,
-              "skGames": 8,
-              "plDiffSum": 36.0,
-              "plGames": 8
+              "skGames": 9,
+              "plDiffSum": 34.0,
+              "plGames": 9
             },
             "잭스": {
               "games": 71,
@@ -22782,26 +22927,26 @@
               "plGames": 17
             },
             "이렐리아": {
-              "games": 66,
-              "wins": 32,
-              "skDiffSum": -84.0,
+              "games": 70,
+              "wins": 34,
+              "skDiffSum": -91.0,
               "skCount": 48,
               "plateDiffSum": -246.0,
               "plateCount": 48,
-              "skGames": 18,
-              "plDiffSum": 11.0,
-              "plGames": 18
+              "skGames": 22,
+              "plDiffSum": 6.0,
+              "plGames": 22
             },
             "피오라": {
-              "games": 52,
-              "wins": 23,
-              "skDiffSum": -9.0,
+              "games": 53,
+              "wins": 24,
+              "skDiffSum": -10.0,
               "skCount": 42,
               "plateDiffSum": -124.0,
               "plateCount": 42,
-              "skGames": 10,
-              "plDiffSum": -29.0,
-              "plGames": 10
+              "skGames": 11,
+              "plDiffSum": -23.0,
+              "plGames": 11
             },
             "오로라": {
               "games": 6,
@@ -22823,15 +22968,15 @@
               "plGames": 3
             },
             "야스오": {
-              "games": 26,
-              "wins": 12,
-              "skDiffSum": -18.0,
+              "games": 27,
+              "wins": 13,
+              "skDiffSum": -19.0,
               "skCount": 18,
               "plateDiffSum": -11.0,
               "plateCount": 18,
-              "skGames": 8,
-              "plDiffSum": -37.0,
-              "plGames": 8
+              "skGames": 9,
+              "plDiffSum": -33.0,
+              "plGames": 9
             },
             "하이머딩거": {
               "games": 8,
@@ -22867,26 +23012,26 @@
               "plGames": 7
             },
             "사이온": {
-              "games": 39,
-              "wins": 17,
+              "games": 40,
+              "wins": 18,
               "skDiffSum": 25.0,
               "skCount": 31,
               "plateDiffSum": 89.0,
               "plateCount": 31,
-              "skGames": 8,
-              "plDiffSum": -32.0,
-              "plGames": 8
+              "skGames": 9,
+              "plDiffSum": -27.0,
+              "plGames": 9
             },
             "올라프": {
-              "games": 69,
+              "games": 71,
               "wins": 30,
-              "skDiffSum": -29.0,
+              "skDiffSum": -37.0,
               "skCount": 54,
               "plateDiffSum": -131.0,
               "plateCount": 54,
-              "skGames": 15,
-              "plDiffSum": -49.0,
-              "plGames": 15
+              "skGames": 17,
+              "plDiffSum": -66.0,
+              "plGames": 17
             },
             "세트": {
               "games": 13,
@@ -22946,15 +23091,15 @@
               "plateCount": 2
             },
             "오른": {
-              "games": 20,
+              "games": 21,
               "wins": 8,
-              "skDiffSum": -10.0,
+              "skDiffSum": -12.0,
               "skCount": 15,
               "plateDiffSum": -10.0,
               "plateCount": 15,
-              "skGames": 5,
+              "skGames": 6,
               "plDiffSum": 17.0,
-              "plGames": 5
+              "plGames": 6
             },
             "모데카이저": {
               "games": 19,
@@ -23001,15 +23146,15 @@
               "plGames": 5
             },
             "그웬": {
-              "games": 13,
+              "games": 14,
               "wins": 6,
-              "skDiffSum": 24.0,
+              "skDiffSum": 31.0,
               "skCount": 12,
               "plateDiffSum": -18.0,
               "plateCount": 12,
-              "skGames": 1,
-              "plDiffSum": 11.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 17.0,
+              "plGames": 2
             },
             "아크샨": {
               "games": 3,
@@ -23020,15 +23165,15 @@
               "plateCount": 3
             },
             "자헨": {
-              "games": 19,
-              "wins": 8,
-              "skDiffSum": -6.0,
+              "games": 20,
+              "wins": 9,
+              "skDiffSum": -8.0,
               "skCount": 15,
               "plateDiffSum": -28.0,
               "plateCount": 15,
-              "skGames": 4,
-              "plDiffSum": 2.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": 10.0,
+              "plGames": 5
             },
             "베인": {
               "games": 12,
@@ -23187,15 +23332,15 @@
               "plGames": 6
             },
             "갱플랭크": {
-              "games": 54,
+              "games": 55,
               "wins": 35,
-              "skDiffSum": 40.0,
+              "skDiffSum": 41.0,
               "skCount": 42,
               "plateDiffSum": 156.0,
               "plateCount": 42,
-              "skGames": 12,
+              "skGames": 13,
               "plDiffSum": 50.0,
-              "plGames": 12
+              "plGames": 13
             },
             "피즈": {
               "games": 3,
@@ -23247,15 +23392,15 @@
               "plateCount": 6
             },
             "트런들": {
-              "games": 5,
+              "games": 6,
               "wins": 4,
-              "skDiffSum": 3.0,
+              "skDiffSum": -2.0,
               "skCount": 4,
               "plateDiffSum": 3.0,
               "plateCount": 4,
-              "skGames": 1,
-              "plDiffSum": -4.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -18.0,
+              "plGames": 2
             },
             "우르곳": {
               "games": 3,
@@ -23479,15 +23624,15 @@
               "plateCount": 1
             },
             "가렌": {
-              "games": 12,
+              "games": 13,
               "wins": 6,
-              "skDiffSum": -1.0,
+              "skDiffSum": -5.0,
               "skCount": 9,
               "plateDiffSum": 16.0,
               "plateCount": 9,
-              "skGames": 3,
-              "plDiffSum": -6.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -23.0,
+              "plGames": 4
             },
             "자르반 4세": {
               "games": 2,
@@ -24033,9 +24178,9 @@
           }
         },
         "문도 박사": {
-          "games": 431,
-          "wins": 212,
-          "bans": 69,
+          "games": 434,
+          "wins": 215,
+          "bans": 70,
           "vs": {
             "탈론": {
               "games": 1,
@@ -24252,15 +24397,15 @@
               "plGames": 4
             },
             "가렌": {
-              "games": 4,
-              "wins": 4,
-              "skDiffSum": -2.0,
+              "games": 5,
+              "wins": 5,
+              "skDiffSum": 0.0,
               "skCount": 3,
               "plateDiffSum": 41.0,
               "plateCount": 3,
-              "skGames": 1,
-              "plDiffSum": -1.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 6.0,
+              "plGames": 2
             },
             "오로라": {
               "games": 3,
@@ -24293,15 +24438,15 @@
               "plGames": 4
             },
             "사이온": {
-              "games": 10,
-              "wins": 6,
-              "skDiffSum": 6.0,
+              "games": 11,
+              "wins": 7,
+              "skDiffSum": 8.0,
               "skCount": 9,
               "plateDiffSum": 21.0,
               "plateCount": 9,
-              "skGames": 1,
-              "plDiffSum": 9.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 22.0,
+              "plGames": 2
             },
             "신지드": {
               "games": 3,
@@ -24399,15 +24544,15 @@
               "plGames": 3
             },
             "티모": {
-              "games": 5,
-              "wins": 2,
-              "skDiffSum": -3.0,
+              "games": 6,
+              "wins": 3,
+              "skDiffSum": -4.0,
               "skCount": 4,
               "plateDiffSum": 9.0,
               "plateCount": 4,
-              "skGames": 1,
-              "plDiffSum": -16.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -7.0,
+              "plGames": 2
             },
             "케넨": {
               "games": 7,
@@ -24766,9 +24911,9 @@
           }
         },
         "나르": {
-          "games": 807,
-          "wins": 403,
-          "bans": 465,
+          "games": 813,
+          "wins": 407,
+          "bans": 469,
           "vs": {
             "말파이트": {
               "games": 29,
@@ -24793,15 +24938,15 @@
               "plGames": 3
             },
             "피오라": {
-              "games": 13,
-              "wins": 7,
-              "skDiffSum": -5.0,
+              "games": 14,
+              "wins": 8,
+              "skDiffSum": -6.0,
               "skCount": 12,
               "plateDiffSum": -57.0,
               "plateCount": 12,
-              "skGames": 1,
-              "plDiffSum": -14.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -17.0,
+              "plGames": 2
             },
             "제이스": {
               "games": 55,
@@ -25088,26 +25233,26 @@
               "plGames": 2
             },
             "가렌": {
-              "games": 7,
-              "wins": 4,
-              "skDiffSum": 6.0,
+              "games": 8,
+              "wins": 5,
+              "skDiffSum": 5.0,
               "skCount": 4,
               "plateDiffSum": -10.0,
               "plateCount": 4,
-              "skGames": 3,
-              "plDiffSum": -30.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -16.0,
+              "plGames": 4
             },
             "아트록스": {
-              "games": 22,
+              "games": 23,
               "wins": 12,
-              "skDiffSum": -14.0,
+              "skDiffSum": -18.0,
               "skCount": 21,
               "plateDiffSum": 46.0,
               "plateCount": 21,
-              "skGames": 1,
-              "plDiffSum": 2.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -2.0,
+              "plGames": 2
             },
             "오른": {
               "games": 10,
@@ -25352,15 +25497,15 @@
               "plateCount": 1
             },
             "렝가": {
-              "games": 3,
-              "wins": 3,
-              "skDiffSum": -1.0,
+              "games": 4,
+              "wins": 4,
+              "skDiffSum": -5.0,
               "skCount": 2,
               "plateDiffSum": 23.0,
               "plateCount": 2,
-              "skGames": 1,
-              "plDiffSum": -10.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -12.0,
+              "plGames": 2
             },
             "코르키": {
               "games": 2,
@@ -25417,12 +25562,15 @@
               "plateCount": 2
             },
             "하이머딩거": {
-              "games": 7,
+              "games": 8,
               "wins": 5,
-              "skDiffSum": 7.0,
+              "skDiffSum": 5.0,
               "skCount": 7,
               "plateDiffSum": 8.0,
-              "plateCount": 7
+              "plateCount": 7,
+              "skGames": 1,
+              "plDiffSum": -5.0,
+              "plGames": 1
             },
             "스웨인": {
               "games": 2,
@@ -25611,6 +25759,14 @@
               "skGames": 4,
               "plDiffSum": 0.0,
               "plGames": 4
+            },
+            "카르마": {
+              "games": 1,
+              "wins": 1,
+              "skDiffSum": 0.0,
+              "skGames": 1,
+              "plDiffSum": 1.0,
+              "plGames": 1
             }
           }
         },
@@ -26230,9 +26386,9 @@
           }
         },
         "오공": {
-          "games": 167,
-          "wins": 86,
-          "bans": 709,
+          "games": 168,
+          "wins": 87,
+          "bans": 715,
           "vs": {
             "나서스": {
               "games": 1,
@@ -26275,15 +26431,15 @@
               "plateCount": 7
             },
             "다리우스": {
-              "games": 6,
-              "wins": 4,
-              "skDiffSum": 19.0,
+              "games": 7,
+              "wins": 5,
+              "skDiffSum": 18.0,
               "skCount": 2,
               "plateDiffSum": 21.0,
               "plateCount": 2,
-              "skGames": 4,
+              "skGames": 5,
               "plDiffSum": -13.0,
-              "plGames": 4
+              "plGames": 5
             },
             "칼리스타": {
               "games": 2,
@@ -26716,9 +26872,9 @@
           }
         },
         "티모": {
-          "games": 453,
-          "wins": 234,
-          "bans": 773,
+          "games": 457,
+          "wins": 236,
+          "bans": 779,
           "vs": {
             "요네": {
               "games": 17,
@@ -26882,15 +27038,15 @@
               "plGames": 3
             },
             "암베사": {
-              "games": 14,
-              "wins": 8,
+              "games": 15,
+              "wins": 9,
               "skDiffSum": 3.0,
               "skCount": 11,
               "plateDiffSum": 34.0,
               "plateCount": 11,
-              "skGames": 3,
-              "plDiffSum": 9.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 25.0,
+              "plGames": 4
             },
             "럼블": {
               "games": 12,
@@ -27068,26 +27224,26 @@
               "plGames": 4
             },
             "라이즈": {
-              "games": 11,
+              "games": 12,
               "wins": 8,
               "skDiffSum": 8.0,
               "skCount": 9,
               "plateDiffSum": 28.0,
               "plateCount": 9,
-              "skGames": 2,
-              "plDiffSum": 21.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": 31.0,
+              "plGames": 3
             },
             "잭스": {
-              "games": 12,
-              "wins": 3,
-              "skDiffSum": -12.0,
+              "games": 13,
+              "wins": 4,
+              "skDiffSum": -11.0,
               "skCount": 10,
               "plateDiffSum": -59.0,
               "plateCount": 10,
-              "skGames": 2,
-              "plDiffSum": -23.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": -22.0,
+              "plGames": 3
             },
             "나르": {
               "games": 6,
@@ -27133,15 +27289,15 @@
               "plateCount": 3
             },
             "문도 박사": {
-              "games": 5,
+              "games": 6,
               "wins": 3,
-              "skDiffSum": 3.0,
+              "skDiffSum": 4.0,
               "skCount": 4,
               "plateDiffSum": -9.0,
               "plateCount": 4,
-              "skGames": 1,
-              "plDiffSum": 16.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 7.0,
+              "plGames": 2
             },
             "갈리오": {
               "games": 3,
@@ -27427,9 +27583,9 @@
           }
         },
         "요네": {
-          "games": 1352,
-          "wins": 642,
-          "bans": 2107,
+          "games": 1368,
+          "wins": 654,
+          "bans": 2117,
           "vs": {
             "티모": {
               "games": 17,
@@ -27443,37 +27599,37 @@
               "plGames": 2
             },
             "잭스": {
-              "games": 94,
-              "wins": 48,
+              "games": 95,
+              "wins": 49,
               "skDiffSum": -134.0,
               "skCount": 68,
               "plateDiffSum": -112.0,
               "plateCount": 68,
-              "skGames": 26,
-              "plDiffSum": -71.0,
-              "plGames": 26
+              "skGames": 27,
+              "plDiffSum": -61.0,
+              "plGames": 27
             },
             "암베사": {
-              "games": 49,
-              "wins": 26,
-              "skDiffSum": -21.0,
+              "games": 51,
+              "wins": 27,
+              "skDiffSum": -26.0,
               "skCount": 41,
               "plateDiffSum": -9.0,
               "plateCount": 41,
-              "skGames": 8,
-              "plDiffSum": 19.0,
-              "plGames": 8
+              "skGames": 10,
+              "plDiffSum": 34.0,
+              "plGames": 10
             },
             "레넥톤": {
-              "games": 75,
-              "wins": 35,
-              "skDiffSum": -38.0,
+              "games": 77,
+              "wins": 37,
+              "skDiffSum": -40.0,
               "skCount": 60,
               "plateDiffSum": -104.0,
               "plateCount": 60,
-              "skGames": 15,
-              "plDiffSum": -10.0,
-              "plGames": 15
+              "skGames": 17,
+              "plDiffSum": 11.0,
+              "plGames": 17
             },
             "야스오": {
               "games": 24,
@@ -27498,26 +27654,26 @@
               "plGames": 4
             },
             "케넨": {
-              "games": 20,
-              "wins": 11,
-              "skDiffSum": 0.0,
+              "games": 21,
+              "wins": 12,
+              "skDiffSum": -1.0,
               "skCount": 16,
               "plateDiffSum": 80.0,
               "plateCount": 16,
-              "skGames": 4,
-              "plDiffSum": 6.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": 17.0,
+              "plGames": 5
             },
             "크산테": {
-              "games": 56,
-              "wins": 28,
-              "skDiffSum": -27.0,
+              "games": 57,
+              "wins": 29,
+              "skDiffSum": -30.0,
               "skCount": 48,
               "plateDiffSum": 56.0,
               "plateCount": 48,
-              "skGames": 8,
-              "plDiffSum": -12.0,
-              "plGames": 8
+              "skGames": 9,
+              "plDiffSum": -9.0,
+              "plGames": 9
             },
             "문도 박사": {
               "games": 22,
@@ -27531,15 +27687,15 @@
               "plGames": 2
             },
             "아칼리": {
-              "games": 49,
-              "wins": 21,
-              "skDiffSum": -75.0,
+              "games": 51,
+              "wins": 23,
+              "skDiffSum": -73.0,
               "skCount": 38,
               "plateDiffSum": 34.0,
               "plateCount": 38,
-              "skGames": 11,
-              "plDiffSum": 29.0,
-              "plGames": 11
+              "skGames": 13,
+              "plDiffSum": 59.0,
+              "plGames": 13
             },
             "이렐리아": {
               "games": 50,
@@ -27564,26 +27720,26 @@
               "plGames": 6
             },
             "피오라": {
-              "games": 44,
-              "wins": 19,
-              "skDiffSum": -19.0,
+              "games": 46,
+              "wins": 20,
+              "skDiffSum": -25.0,
               "skCount": 36,
               "plateDiffSum": -194.0,
               "plateCount": 36,
-              "skGames": 8,
-              "plDiffSum": -35.0,
-              "plGames": 8
+              "skGames": 10,
+              "plDiffSum": -62.0,
+              "plGames": 10
             },
             "신지드": {
-              "games": 19,
-              "wins": 9,
-              "skDiffSum": 33.0,
+              "games": 20,
+              "wins": 10,
+              "skDiffSum": 41.0,
               "skCount": 13,
               "plateDiffSum": 25.0,
               "plateCount": 13,
-              "skGames": 6,
-              "plDiffSum": 30.0,
-              "plGames": 6
+              "skGames": 7,
+              "plDiffSum": 46.0,
+              "plGames": 7
             },
             "아트록스": {
               "games": 49,
@@ -27597,15 +27753,15 @@
               "plGames": 17
             },
             "자헨": {
-              "games": 23,
-              "wins": 11,
-              "skDiffSum": -4.0,
+              "games": 24,
+              "wins": 12,
+              "skDiffSum": -7.0,
               "skCount": 19,
               "plateDiffSum": 36.0,
               "plateCount": 19,
-              "skGames": 4,
-              "plDiffSum": -15.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": -21.0,
+              "plGames": 5
             },
             "트린다미어": {
               "games": 16,
@@ -27764,15 +27920,15 @@
               "plGames": 1
             },
             "애니비아": {
-              "games": 8,
+              "games": 9,
               "wins": 5,
-              "skDiffSum": 11.0,
+              "skDiffSum": 12.0,
               "skCount": 7,
               "plateDiffSum": 36.0,
               "plateCount": 7,
-              "skGames": 1,
-              "plDiffSum": 0.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -4.0,
+              "plGames": 2
             },
             "피들스틱": {
               "games": 2,
@@ -27818,15 +27974,15 @@
               "plateCount": 4
             },
             "라이즈": {
-              "games": 6,
+              "games": 7,
               "wins": 3,
               "skDiffSum": 10.0,
               "skCount": 4,
               "plateDiffSum": 0.0,
               "plateCount": 4,
-              "skGames": 2,
-              "plDiffSum": 7.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": 4.0,
+              "plGames": 3
             },
             "뽀삐": {
               "games": 10,
@@ -27964,15 +28120,15 @@
               "plGames": 3
             },
             "일라오이": {
-              "games": 12,
-              "wins": 4,
-              "skDiffSum": -27.0,
+              "games": 13,
+              "wins": 5,
+              "skDiffSum": -26.0,
               "skCount": 8,
               "plateDiffSum": -69.0,
               "plateCount": 8,
-              "skGames": 4,
-              "plDiffSum": -56.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": -50.0,
+              "plGames": 5
             },
             "피즈": {
               "games": 2,
@@ -28446,7 +28602,7 @@
         "사일러스": {
           "games": 257,
           "wins": 113,
-          "bans": 3818,
+          "bans": 3857,
           "vs": {
             "쉔": {
               "games": 3,
@@ -29158,9 +29314,9 @@
           }
         },
         "말파이트": {
-          "games": 979,
-          "wins": 509,
-          "bans": 1887,
+          "games": 986,
+          "wins": 512,
+          "bans": 1906,
           "vs": {
             "스웨인": {
               "games": 2,
@@ -29182,26 +29338,26 @@
               "plGames": 3
             },
             "제이스": {
-              "games": 127,
-              "wins": 67,
-              "skDiffSum": 60.0,
+              "games": 128,
+              "wins": 68,
+              "skDiffSum": 61.0,
               "skCount": 99,
               "plateDiffSum": -142.0,
               "plateCount": 99,
-              "skGames": 28,
-              "plDiffSum": -70.0,
-              "plGames": 28
+              "skGames": 29,
+              "plDiffSum": -59.0,
+              "plGames": 29
             },
             "크산테": {
-              "games": 24,
+              "games": 25,
               "wins": 15,
-              "skDiffSum": -30.0,
+              "skDiffSum": -28.0,
               "skCount": 19,
               "plateDiffSum": -55.0,
               "plateCount": 19,
-              "skGames": 5,
-              "plDiffSum": -17.0,
-              "plGames": 5
+              "skGames": 6,
+              "plDiffSum": -29.0,
+              "plGames": 6
             },
             "나르": {
               "games": 29,
@@ -29390,15 +29546,15 @@
               "plateCount": 5
             },
             "레넥톤": {
-              "games": 21,
-              "wins": 9,
-              "skDiffSum": -14.0,
+              "games": 22,
+              "wins": 10,
+              "skDiffSum": -16.0,
               "skCount": 16,
               "plateDiffSum": -71.0,
               "plateCount": 16,
-              "skGames": 5,
-              "plDiffSum": -37.0,
-              "plGames": 5
+              "skGames": 6,
+              "plDiffSum": -32.0,
+              "plGames": 6
             },
             "피오라": {
               "games": 39,
@@ -29554,15 +29710,15 @@
               "plateCount": 5
             },
             "아칼리": {
-              "games": 18,
-              "wins": 7,
-              "skDiffSum": -9.0,
+              "games": 19,
+              "wins": 8,
+              "skDiffSum": -11.0,
               "skCount": 15,
               "plateDiffSum": -11.0,
               "plateCount": 15,
-              "skGames": 3,
-              "plDiffSum": -6.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -3.0,
+              "plGames": 4
             },
             "쉔": {
               "games": 6,
@@ -29587,15 +29743,15 @@
               "plGames": 4
             },
             "나서스": {
-              "games": 19,
+              "games": 20,
               "wins": 10,
-              "skDiffSum": -10.0,
+              "skDiffSum": -7.0,
               "skCount": 16,
               "plateDiffSum": -53.0,
               "plateCount": 16,
-              "skGames": 3,
-              "plDiffSum": 7.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 3.0,
+              "plGames": 4
             },
             "진": {
               "games": 4,
@@ -29718,15 +29874,15 @@
               "plGames": 2
             },
             "세트": {
-              "games": 10,
+              "games": 11,
               "wins": 5,
               "skDiffSum": 10.0,
               "skCount": 9,
               "plateDiffSum": -1.0,
               "plateCount": 9,
-              "skGames": 1,
-              "plDiffSum": -8.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -6.0,
+              "plGames": 2
             },
             "오공": {
               "games": 5,
@@ -29769,12 +29925,15 @@
               "plateCount": 1
             },
             "신지드": {
-              "games": 5,
+              "games": 6,
               "wins": 2,
-              "skDiffSum": 0.0,
+              "skDiffSum": 2.0,
               "skCount": 5,
               "plateDiffSum": 7.0,
-              "plateCount": 5
+              "plateCount": 5,
+              "skGames": 1,
+              "plDiffSum": -6.0,
+              "plGames": 1
             },
             "워윅": {
               "games": 6,
@@ -30474,7 +30633,7 @@
         "제드": {
           "games": 115,
           "wins": 55,
-          "bans": 3554,
+          "bans": 3597,
           "vs": {
             "티모": {
               "games": 2,
@@ -30904,9 +31063,9 @@
           }
         },
         "크산테": {
-          "games": 1369,
-          "wins": 662,
-          "bans": 847,
+          "games": 1375,
+          "wins": 665,
+          "bans": 861,
           "vs": {
             "아칼리": {
               "games": 19,
@@ -30920,15 +31079,15 @@
               "plGames": 4
             },
             "말파이트": {
-              "games": 24,
-              "wins": 9,
-              "skDiffSum": 30.0,
+              "games": 25,
+              "wins": 10,
+              "skDiffSum": 28.0,
               "skCount": 19,
               "plateDiffSum": 55.0,
               "plateCount": 19,
-              "skGames": 5,
-              "plDiffSum": 17.0,
-              "plGames": 5
+              "skGames": 6,
+              "plDiffSum": 29.0,
+              "plGames": 6
             },
             "자헨": {
               "games": 32,
@@ -30983,15 +31142,15 @@
               "plGames": 11
             },
             "요네": {
-              "games": 56,
+              "games": 57,
               "wins": 28,
-              "skDiffSum": 27.0,
+              "skDiffSum": 30.0,
               "skCount": 48,
               "plateDiffSum": -56.0,
               "plateCount": 48,
-              "skGames": 8,
-              "plDiffSum": 12.0,
-              "plGames": 8
+              "skGames": 9,
+              "plDiffSum": 9.0,
+              "plGames": 9
             },
             "올라프": {
               "games": 28,
@@ -31238,15 +31397,15 @@
               "plGames": 3
             },
             "다리우스": {
-              "games": 54,
+              "games": 55,
               "wins": 25,
               "skDiffSum": 21.0,
               "skCount": 41,
               "plateDiffSum": -101.0,
               "plateCount": 41,
-              "skGames": 13,
-              "plDiffSum": 20.0,
-              "plGames": 13
+              "skGames": 14,
+              "plDiffSum": 18.0,
+              "plGames": 14
             },
             "갈리오": {
               "games": 4,
@@ -31257,15 +31416,15 @@
               "plateCount": 4
             },
             "사이온": {
-              "games": 24,
-              "wins": 13,
-              "skDiffSum": 21.0,
+              "games": 25,
+              "wins": 14,
+              "skDiffSum": 23.0,
               "skCount": 19,
               "plateDiffSum": -45.0,
               "plateCount": 19,
-              "skGames": 5,
-              "plDiffSum": 26.0,
-              "plGames": 5
+              "skGames": 6,
+              "plDiffSum": 34.0,
+              "plGames": 6
             },
             "바루스": {
               "games": 4,
@@ -31434,15 +31593,15 @@
               "plateCount": 4
             },
             "애니비아": {
-              "games": 7,
+              "games": 8,
               "wins": 2,
-              "skDiffSum": 6.0,
+              "skDiffSum": 3.0,
               "skCount": 4,
               "plateDiffSum": 0.0,
               "plateCount": 4,
-              "skGames": 3,
-              "plDiffSum": 21.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 5.0,
+              "plGames": 4
             },
             "비에고": {
               "games": 1,
@@ -31494,15 +31653,15 @@
               "plGames": 2
             },
             "그라가스": {
-              "games": 10,
-              "wins": 5,
-              "skDiffSum": 23.0,
+              "games": 11,
+              "wins": 6,
+              "skDiffSum": 28.0,
               "skCount": 7,
               "plateDiffSum": 27.0,
               "plateCount": 7,
-              "skGames": 3,
-              "plDiffSum": -4.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 13.0,
+              "plGames": 4
             },
             "워윅": {
               "games": 10,
@@ -31854,9 +32013,9 @@
           }
         },
         "암베사": {
-          "games": 996,
-          "wins": 481,
-          "bans": 486,
+          "games": 1009,
+          "wins": 490,
+          "bans": 488,
           "vs": {
             "케넨": {
               "games": 16,
@@ -31892,15 +32051,15 @@
               "plGames": 6
             },
             "요네": {
-              "games": 49,
-              "wins": 23,
-              "skDiffSum": 21.0,
+              "games": 51,
+              "wins": 24,
+              "skDiffSum": 26.0,
               "skCount": 41,
               "plateDiffSum": 9.0,
               "plateCount": 41,
-              "skGames": 8,
-              "plDiffSum": -19.0,
-              "plGames": 8
+              "skGames": 10,
+              "plDiffSum": -34.0,
+              "plGames": 10
             },
             "잭스": {
               "games": 33,
@@ -31977,15 +32136,15 @@
               "plGames": 5
             },
             "카밀": {
-              "games": 48,
-              "wins": 25,
-              "skDiffSum": -10.0,
+              "games": 49,
+              "wins": 26,
+              "skDiffSum": -8.0,
               "skCount": 42,
               "plateDiffSum": -25.0,
               "plateCount": 42,
-              "skGames": 6,
-              "plDiffSum": 9.0,
-              "plGames": 6
+              "skGames": 7,
+              "plDiffSum": 17.0,
+              "plGames": 7
             },
             "리산드라": {
               "games": 4,
@@ -32026,26 +32185,26 @@
               "plGames": 7
             },
             "볼리베어": {
-              "games": 16,
-              "wins": 4,
-              "skDiffSum": -11.0,
+              "games": 17,
+              "wins": 5,
+              "skDiffSum": -14.0,
               "skCount": 12,
               "plateDiffSum": -50.0,
               "plateCount": 12,
-              "skGames": 4,
-              "plDiffSum": -47.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": -34.0,
+              "plGames": 5
             },
             "레넥톤": {
-              "games": 90,
-              "wins": 42,
-              "skDiffSum": -90.0,
+              "games": 93,
+              "wins": 45,
+              "skDiffSum": -91.0,
               "skCount": 69,
               "plateDiffSum": -120.0,
               "plateCount": 69,
-              "skGames": 21,
-              "plDiffSum": -104.0,
-              "plGames": 21
+              "skGames": 24,
+              "plDiffSum": -75.0,
+              "plGames": 24
             },
             "피오라": {
               "games": 32,
@@ -32119,15 +32278,15 @@
               "plateCount": 3
             },
             "티모": {
-              "games": 14,
+              "games": 15,
               "wins": 6,
               "skDiffSum": -3.0,
               "skCount": 11,
               "plateDiffSum": -34.0,
               "plateCount": 11,
-              "skGames": 3,
-              "plDiffSum": -9.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -25.0,
+              "plGames": 4
             },
             "자헨": {
               "games": 24,
@@ -32182,15 +32341,15 @@
               "plateCount": 6
             },
             "뽀삐": {
-              "games": 8,
-              "wins": 2,
-              "skDiffSum": -9.0,
+              "games": 9,
+              "wins": 3,
+              "skDiffSum": -8.0,
               "skCount": 7,
               "plateDiffSum": -28.0,
               "plateCount": 7,
-              "skGames": 1,
-              "plDiffSum": 13.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 17.0,
+              "plGames": 2
             },
             "요릭": {
               "games": 7,
@@ -32212,15 +32371,15 @@
               "plateCount": 1
             },
             "갱플랭크": {
-              "games": 18,
+              "games": 19,
               "wins": 9,
-              "skDiffSum": 22.0,
+              "skDiffSum": 23.0,
               "skCount": 14,
               "plateDiffSum": 31.0,
               "plateCount": 14,
-              "skGames": 4,
-              "plDiffSum": 3.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": 4.0,
+              "plGames": 5
             },
             "마오카이": {
               "games": 5,
@@ -32362,15 +32521,15 @@
               "plGames": 2
             },
             "럼블": {
-              "games": 14,
-              "wins": 6,
-              "skDiffSum": 0.0,
+              "games": 15,
+              "wins": 7,
+              "skDiffSum": 5.0,
               "skCount": 12,
               "plateDiffSum": 6.0,
               "plateCount": 12,
-              "skGames": 2,
-              "plDiffSum": -14.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": 0.0,
+              "plGames": 3
             },
             "워윅": {
               "games": 11,
@@ -32400,15 +32559,15 @@
               "plateCount": 1
             },
             "일라오이": {
-              "games": 9,
-              "wins": 5,
-              "skDiffSum": -5.0,
+              "games": 10,
+              "wins": 6,
+              "skDiffSum": -3.0,
               "skCount": 8,
               "plateDiffSum": -35.0,
               "plateCount": 8,
-              "skGames": 1,
-              "plDiffSum": 1.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -2.0,
+              "plGames": 2
             },
             "그웬": {
               "games": 8,
@@ -32600,12 +32759,15 @@
               "plGames": 2
             },
             "우디르": {
-              "games": 4,
+              "games": 5,
               "wins": 3,
-              "skDiffSum": -1.0,
+              "skDiffSum": 0.0,
               "skCount": 4,
               "plateDiffSum": 15.0,
-              "plateCount": 4
+              "plateCount": 4,
+              "skGames": 1,
+              "plDiffSum": -4.0,
+              "plGames": 1
             },
             "카서스": {
               "games": 1,
@@ -32774,9 +32936,9 @@
           "vs": {}
         },
         "가렌": {
-          "games": 423,
-          "wins": 213,
-          "bans": 144,
+          "games": 429,
+          "wins": 216,
+          "bans": 147,
           "vs": {
             "트린다미어": {
               "games": 7,
@@ -32938,15 +33100,15 @@
               "plGames": 2
             },
             "레넥톤": {
-              "games": 15,
-              "wins": 8,
-              "skDiffSum": 10.0,
+              "games": 16,
+              "wins": 9,
+              "skDiffSum": 13.0,
               "skCount": 12,
               "plateDiffSum": 3.0,
               "plateCount": 12,
-              "skGames": 3,
-              "plDiffSum": 42.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 53.0,
+              "plGames": 4
             },
             "클레드": {
               "games": 5,
@@ -32965,15 +33127,15 @@
               "plateCount": 16
             },
             "문도 박사": {
-              "games": 4,
+              "games": 5,
               "wins": 0,
-              "skDiffSum": 2.0,
+              "skDiffSum": 0.0,
               "skCount": 3,
               "plateDiffSum": -41.0,
               "plateCount": 3,
-              "skGames": 1,
-              "plDiffSum": 1.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -6.0,
+              "plGames": 2
             },
             "신지드": {
               "games": 5,
@@ -33031,15 +33193,15 @@
               "plGames": 2
             },
             "나르": {
-              "games": 7,
+              "games": 8,
               "wins": 3,
-              "skDiffSum": -6.0,
+              "skDiffSum": -5.0,
               "skCount": 4,
               "plateDiffSum": 10.0,
               "plateCount": 4,
-              "skGames": 3,
-              "plDiffSum": 30.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 16.0,
+              "plGames": 4
             },
             "리븐": {
               "games": 8,
@@ -33178,12 +33340,15 @@
               "plateCount": 1
             },
             "럼블": {
-              "games": 2,
+              "games": 3,
               "wins": 1,
-              "skDiffSum": 5.0,
+              "skDiffSum": 8.0,
               "skCount": 2,
               "plateDiffSum": 28.0,
-              "plateCount": 2
+              "plateCount": 2,
+              "skGames": 1,
+              "plDiffSum": -5.0,
+              "plGames": 1
             },
             "블라디미르": {
               "games": 1,
@@ -33270,15 +33435,15 @@
               "plGames": 3
             },
             "제이스": {
-              "games": 12,
-              "wins": 6,
-              "skDiffSum": 1.0,
+              "games": 13,
+              "wins": 7,
+              "skDiffSum": 5.0,
               "skCount": 9,
               "plateDiffSum": -16.0,
               "plateCount": 9,
-              "skGames": 3,
-              "plDiffSum": 6.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 23.0,
+              "plGames": 4
             },
             "베이가": {
               "games": 1,
@@ -33364,15 +33529,15 @@
               "plateCount": 1
             },
             "케넨": {
-              "games": 2,
-              "wins": 1,
-              "skDiffSum": 7.0,
+              "games": 3,
+              "wins": 2,
+              "skDiffSum": 5.0,
               "skCount": 1,
               "plateDiffSum": 23.0,
               "plateCount": 1,
-              "skGames": 1,
-              "plDiffSum": -7.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -1.0,
+              "plGames": 2
             },
             "제드": {
               "games": 1,
@@ -33460,9 +33625,9 @@
           }
         },
         "트린다미어": {
-          "games": 386,
+          "games": 388,
           "wins": 209,
-          "bans": 177,
+          "bans": 182,
           "vs": {
             "가렌": {
               "games": 7,
@@ -33607,12 +33772,15 @@
               "plGames": 1
             },
             "모데카이저": {
-              "games": 4,
+              "games": 5,
               "wins": 1,
-              "skDiffSum": 4.0,
+              "skDiffSum": -6.0,
               "skCount": 4,
               "plateDiffSum": 22.0,
-              "plateCount": 4
+              "plateCount": 4,
+              "skGames": 1,
+              "plDiffSum": -13.0,
+              "plGames": 1
             },
             "이렐리아": {
               "games": 6,
@@ -33737,12 +33905,15 @@
               "plGames": 1
             },
             "자헨": {
-              "games": 8,
+              "games": 9,
               "wins": 3,
-              "skDiffSum": 7.0,
+              "skDiffSum": 6.0,
               "skCount": 8,
               "plateDiffSum": 37.0,
-              "plateCount": 8
+              "plateCount": 8,
+              "skGames": 1,
+              "plDiffSum": 1.0,
+              "plGames": 1
             },
             "카밀": {
               "games": 10,
@@ -34342,9 +34513,9 @@
           }
         },
         "나서스": {
-          "games": 382,
-          "wins": 182,
-          "bans": 409,
+          "games": 388,
+          "wins": 185,
+          "bans": 410,
           "vs": {
             "오공": {
               "games": 1,
@@ -34631,26 +34802,26 @@
               "plateCount": 3
             },
             "말파이트": {
-              "games": 19,
-              "wins": 9,
-              "skDiffSum": 10.0,
+              "games": 20,
+              "wins": 10,
+              "skDiffSum": 7.0,
               "skCount": 16,
               "plateDiffSum": 53.0,
               "plateCount": 16,
-              "skGames": 3,
-              "plDiffSum": -7.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -3.0,
+              "plGames": 4
             },
             "잭스": {
-              "games": 4,
-              "wins": 3,
-              "skDiffSum": 8.0,
+              "games": 5,
+              "wins": 4,
+              "skDiffSum": 5.0,
               "skCount": 3,
               "plateDiffSum": 29.0,
               "plateCount": 3,
-              "skGames": 1,
-              "plDiffSum": 6.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 11.0,
+              "plGames": 2
             },
             "야스오": {
               "games": 7,
@@ -34661,15 +34832,15 @@
               "plateCount": 7
             },
             "아트록스": {
-              "games": 15,
+              "games": 17,
               "wins": 9,
-              "skDiffSum": -16.0,
+              "skDiffSum": -21.0,
               "skCount": 13,
               "plateDiffSum": -35.0,
               "plateCount": 13,
-              "skGames": 2,
-              "plDiffSum": 18.0,
-              "plGames": 2
+              "skGames": 4,
+              "plDiffSum": -2.0,
+              "plGames": 4
             },
             "갱플랭크": {
               "games": 11,
@@ -34784,23 +34955,26 @@
               "plateCount": 6
             },
             "뽀삐": {
-              "games": 3,
+              "games": 4,
               "wins": 2,
               "skDiffSum": 1.0,
               "skCount": 3,
               "plateDiffSum": 12.0,
-              "plateCount": 3
+              "plateCount": 3,
+              "skGames": 1,
+              "plDiffSum": 1.0,
+              "plGames": 1
             },
             "리븐": {
-              "games": 5,
-              "wins": 2,
-              "skDiffSum": -4.0,
+              "games": 6,
+              "wins": 3,
+              "skDiffSum": -5.0,
               "skCount": 2,
               "plateDiffSum": -2.0,
               "plateCount": 2,
-              "skGames": 3,
-              "plDiffSum": -25.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -26.0,
+              "plGames": 4
             },
             "나피리": {
               "games": 2,
@@ -35047,8 +35221,8 @@
           }
         },
         "라이즈": {
-          "games": 134,
-          "wins": 65,
+          "games": 137,
+          "wins": 67,
           "bans": 75,
           "vs": {
             "하이머딩거": {
@@ -35068,12 +35242,15 @@
               "plateCount": 2
             },
             "갱플랭크": {
-              "games": 7,
+              "games": 8,
               "wins": 4,
-              "skDiffSum": -11.0,
+              "skDiffSum": -16.0,
               "skCount": 7,
               "plateDiffSum": -16.0,
-              "plateCount": 7
+              "plateCount": 7,
+              "skGames": 1,
+              "plDiffSum": -1.0,
+              "plGames": 1
             },
             "아칼리": {
               "games": 2,
@@ -35149,15 +35326,15 @@
               "plGames": 1
             },
             "요네": {
-              "games": 6,
-              "wins": 3,
+              "games": 7,
+              "wins": 4,
               "skDiffSum": -10.0,
               "skCount": 4,
               "plateDiffSum": 0.0,
               "plateCount": 4,
-              "skGames": 2,
-              "plDiffSum": -7.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": -4.0,
+              "plGames": 3
             },
             "크산테": {
               "games": 2,
@@ -35203,15 +35380,15 @@
               "plateCount": 7
             },
             "티모": {
-              "games": 11,
-              "wins": 3,
+              "games": 12,
+              "wins": 4,
               "skDiffSum": -8.0,
               "skCount": 9,
               "plateDiffSum": -28.0,
               "plateCount": 9,
-              "skGames": 2,
-              "plDiffSum": -21.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": -31.0,
+              "plGames": 3
             },
             "케넨": {
               "games": 6,
@@ -35492,20 +35669,20 @@
           }
         },
         "올라프": {
-          "games": 862,
-          "wins": 451,
-          "bans": 1225,
+          "games": 874,
+          "wins": 460,
+          "bans": 1233,
           "vs": {
             "갱플랭크": {
-              "games": 23,
+              "games": 24,
               "wins": 11,
-              "skDiffSum": 38.0,
+              "skDiffSum": 35.0,
               "skCount": 15,
               "plateDiffSum": 9.0,
               "plateCount": 15,
-              "skGames": 8,
-              "plDiffSum": 57.0,
-              "plGames": 8
+              "skGames": 9,
+              "plDiffSum": 33.0,
+              "plGames": 9
             },
             "나서스": {
               "games": 10,
@@ -35604,15 +35781,15 @@
               "plGames": 1
             },
             "제이스": {
-              "games": 69,
-              "wins": 39,
-              "skDiffSum": 29.0,
+              "games": 71,
+              "wins": 41,
+              "skDiffSum": 37.0,
               "skCount": 54,
               "plateDiffSum": 131.0,
               "plateCount": 54,
-              "skGames": 15,
-              "plDiffSum": 49.0,
-              "plGames": 15
+              "skGames": 17,
+              "plDiffSum": 66.0,
+              "plGames": 17
             },
             "초가스": {
               "games": 5,
@@ -35623,15 +35800,15 @@
               "plateCount": 5
             },
             "그라가스": {
-              "games": 10,
-              "wins": 5,
-              "skDiffSum": -5.0,
+              "games": 11,
+              "wins": 6,
+              "skDiffSum": -6.0,
               "skCount": 7,
               "plateDiffSum": -7.0,
               "plateCount": 7,
-              "skGames": 3,
+              "skGames": 4,
               "plDiffSum": 30.0,
-              "plGames": 3
+              "plGames": 4
             },
             "자헨": {
               "games": 21,
@@ -35716,26 +35893,26 @@
               "plGames": 1
             },
             "잭스": {
-              "games": 66,
-              "wins": 38,
-              "skDiffSum": 33.0,
+              "games": 68,
+              "wins": 39,
+              "skDiffSum": 39.0,
               "skCount": 45,
               "plateDiffSum": 10.0,
               "plateCount": 45,
-              "skGames": 21,
-              "plDiffSum": 53.0,
-              "plGames": 21
+              "skGames": 23,
+              "plDiffSum": 65.0,
+              "plGames": 23
             },
             "카밀": {
-              "games": 53,
-              "wins": 23,
-              "skDiffSum": 8.0,
+              "games": 54,
+              "wins": 24,
+              "skDiffSum": 7.0,
               "skCount": 39,
               "plateDiffSum": -2.0,
               "plateCount": 39,
-              "skGames": 14,
-              "plDiffSum": -42.0,
-              "plGames": 14
+              "skGames": 15,
+              "plDiffSum": -31.0,
+              "plGames": 15
             },
             "자크": {
               "games": 6,
@@ -35897,15 +36074,15 @@
               "plGames": 1
             },
             "야스오": {
-              "games": 7,
-              "wins": 5,
-              "skDiffSum": 9.0,
+              "games": 8,
+              "wins": 6,
+              "skDiffSum": 14.0,
               "skCount": 4,
               "plateDiffSum": 2.0,
               "plateCount": 4,
-              "skGames": 3,
-              "plDiffSum": -2.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 3.0,
+              "plGames": 4
             },
             "워윅": {
               "games": 4,
@@ -36003,15 +36180,15 @@
               "plGames": 1
             },
             "베인": {
-              "games": 12,
-              "wins": 8,
-              "skDiffSum": 7.0,
+              "games": 14,
+              "wins": 10,
+              "skDiffSum": 17.0,
               "skCount": 11,
               "plateDiffSum": 10.0,
               "plateCount": 11,
-              "skGames": 1,
-              "plDiffSum": -12.0,
-              "plGames": 1
+              "skGames": 3,
+              "plDiffSum": 7.0,
+              "plGames": 3
             },
             "가렌": {
               "games": 15,
@@ -36052,15 +36229,15 @@
               "plateCount": 1
             },
             "하이머딩거": {
-              "games": 11,
+              "games": 12,
               "wins": 4,
-              "skDiffSum": -13.0,
+              "skDiffSum": -16.0,
               "skCount": 8,
               "plateDiffSum": -27.0,
               "plateCount": 8,
-              "skGames": 3,
-              "plDiffSum": -12.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -19.0,
+              "plGames": 4
             },
             "로크": {
               "games": 1,
@@ -36152,15 +36329,15 @@
               "plateCount": 1
             },
             "우르곳": {
-              "games": 8,
-              "wins": 3,
-              "skDiffSum": -8.0,
+              "games": 9,
+              "wins": 4,
+              "skDiffSum": -9.0,
               "skCount": 5,
               "plateDiffSum": -28.0,
               "plateCount": 5,
-              "skGames": 3,
-              "plDiffSum": -14.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -4.0,
+              "plGames": 4
             },
             "갈리오": {
               "games": 2,
@@ -36421,9 +36598,9 @@
           }
         },
         "모데카이저": {
-          "games": 491,
-          "wins": 244,
-          "bans": 225,
+          "games": 492,
+          "wins": 245,
+          "bans": 228,
           "vs": {
             "아트록스": {
               "games": 19,
@@ -36577,12 +36754,15 @@
               "plGames": 4
             },
             "트린다미어": {
-              "games": 4,
-              "wins": 3,
-              "skDiffSum": -4.0,
+              "games": 5,
+              "wins": 4,
+              "skDiffSum": 6.0,
               "skCount": 4,
               "plateDiffSum": -22.0,
-              "plateCount": 4
+              "plateCount": 4,
+              "skGames": 1,
+              "plDiffSum": 13.0,
+              "plGames": 1
             },
             "나서스": {
               "games": 7,
@@ -37174,9 +37354,9 @@
           }
         },
         "아트록스": {
-          "games": 918,
-          "wins": 456,
-          "bans": 433,
+          "games": 925,
+          "wins": 460,
+          "bans": 436,
           "vs": {
             "모데카이저": {
               "games": 19,
@@ -37223,15 +37403,15 @@
               "plGames": 14
             },
             "제이스": {
-              "games": 51,
+              "games": 52,
               "wins": 26,
-              "skDiffSum": 11.0,
+              "skDiffSum": 6.0,
               "skCount": 43,
               "plateDiffSum": -99.0,
               "plateCount": 43,
-              "skGames": 8,
-              "plDiffSum": -36.0,
-              "plGames": 8
+              "skGames": 9,
+              "plDiffSum": -34.0,
+              "plGames": 9
             },
             "레넥톤": {
               "games": 40,
@@ -37256,15 +37436,15 @@
               "plGames": 3
             },
             "다리우스": {
-              "games": 26,
+              "games": 27,
               "wins": 15,
-              "skDiffSum": -11.0,
+              "skDiffSum": -14.0,
               "skCount": 21,
               "plateDiffSum": 10.0,
               "plateCount": 21,
-              "skGames": 5,
+              "skGames": 6,
               "plDiffSum": 15.0,
-              "plGames": 5
+              "plGames": 6
             },
             "오른": {
               "games": 16,
@@ -37278,15 +37458,15 @@
               "plGames": 3
             },
             "피오라": {
-              "games": 43,
+              "games": 44,
               "wins": 18,
-              "skDiffSum": -7.0,
+              "skDiffSum": -14.0,
               "skCount": 34,
               "plateDiffSum": -182.0,
               "plateCount": 34,
-              "skGames": 9,
-              "plDiffSum": -98.0,
-              "plGames": 9
+              "skGames": 10,
+              "plDiffSum": -113.0,
+              "plGames": 10
             },
             "요네": {
               "games": 49,
@@ -37499,15 +37679,15 @@
               "plGames": 1
             },
             "나르": {
-              "games": 22,
-              "wins": 10,
-              "skDiffSum": 14.0,
+              "games": 23,
+              "wins": 11,
+              "skDiffSum": 18.0,
               "skCount": 21,
               "plateDiffSum": -46.0,
               "plateCount": 21,
-              "skGames": 1,
-              "plDiffSum": -2.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 2.0,
+              "plGames": 2
             },
             "암베사": {
               "games": 26,
@@ -37632,15 +37812,15 @@
               "plateCount": 2
             },
             "나서스": {
-              "games": 15,
-              "wins": 6,
-              "skDiffSum": 16.0,
+              "games": 17,
+              "wins": 8,
+              "skDiffSum": 21.0,
               "skCount": 13,
               "plateDiffSum": 35.0,
               "plateCount": 13,
-              "skGames": 2,
-              "plDiffSum": -18.0,
-              "plGames": 2
+              "skGames": 4,
+              "plDiffSum": 2.0,
+              "plGames": 4
             },
             "럼블": {
               "games": 16,
@@ -37700,15 +37880,15 @@
               "plateCount": 2
             },
             "세트": {
-              "games": 20,
-              "wins": 10,
-              "skDiffSum": 17.0,
+              "games": 21,
+              "wins": 11,
+              "skDiffSum": 16.0,
               "skCount": 16,
               "plateDiffSum": -45.0,
               "plateCount": 16,
-              "skGames": 4,
-              "plDiffSum": -22.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": -29.0,
+              "plGames": 5
             },
             "블라디미르": {
               "games": 3,
@@ -38300,9 +38480,9 @@
           }
         },
         "그웬": {
-          "games": 409,
-          "wins": 200,
-          "bans": 114,
+          "games": 415,
+          "wins": 203,
+          "bans": 115,
           "vs": {
             "벨베스": {
               "games": 1,
@@ -38324,15 +38504,15 @@
               "plGames": 1
             },
             "사이온": {
-              "games": 30,
-              "wins": 11,
-              "skDiffSum": 6.0,
+              "games": 31,
+              "wins": 12,
+              "skDiffSum": 9.0,
               "skCount": 20,
               "plateDiffSum": 10.0,
               "plateCount": 20,
-              "skGames": 10,
-              "plDiffSum": 15.0,
-              "plGames": 10
+              "skGames": 11,
+              "plDiffSum": 17.0,
+              "plGames": 11
             },
             "요릭": {
               "games": 9,
@@ -38365,15 +38545,15 @@
               "plGames": 1
             },
             "제이스": {
-              "games": 13,
-              "wins": 7,
-              "skDiffSum": -24.0,
+              "games": 14,
+              "wins": 8,
+              "skDiffSum": -31.0,
               "skCount": 12,
               "plateDiffSum": 18.0,
               "plateCount": 12,
-              "skGames": 1,
-              "plDiffSum": -11.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -17.0,
+              "plGames": 2
             },
             "자헨": {
               "games": 5,
@@ -38417,15 +38597,15 @@
               "plGames": 2
             },
             "잭스": {
-              "games": 9,
+              "games": 10,
               "wins": 5,
               "skDiffSum": 6.0,
               "skCount": 6,
               "plateDiffSum": 7.0,
               "plateCount": 6,
-              "skGames": 3,
+              "skGames": 4,
               "plDiffSum": 2.0,
-              "plGames": 3
+              "plGames": 4
             },
             "오공": {
               "games": 5,
@@ -38469,15 +38649,15 @@
               "plGames": 1
             },
             "레넥톤": {
-              "games": 14,
+              "games": 15,
               "wins": 10,
-              "skDiffSum": -14.0,
+              "skDiffSum": -19.0,
               "skCount": 13,
               "plateDiffSum": 48.0,
               "plateCount": 13,
-              "skGames": 1,
-              "plDiffSum": -17.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -32.0,
+              "plGames": 2
             },
             "말파이트": {
               "games": 11,
@@ -38772,15 +38952,15 @@
               "plGames": 2
             },
             "탐 켄치": {
-              "games": 5,
+              "games": 6,
               "wins": 2,
-              "skDiffSum": 1.0,
+              "skDiffSum": 0.0,
               "skCount": 4,
               "plateDiffSum": 10.0,
               "plateCount": 4,
-              "skGames": 1,
-              "plDiffSum": -13.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -16.0,
+              "plGames": 2
             },
             "클레드": {
               "games": 4,
@@ -38858,15 +39038,15 @@
               "plateCount": 1
             },
             "일라오이": {
-              "games": 5,
-              "wins": 3,
-              "skDiffSum": 3.0,
+              "games": 6,
+              "wins": 4,
+              "skDiffSum": -1.0,
               "skCount": 3,
               "plateDiffSum": 15.0,
               "plateCount": 3,
-              "skGames": 2,
-              "plDiffSum": 4.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": 0.0,
+              "plGames": 3
             },
             "모데카이저": {
               "games": 8,
@@ -39679,9 +39859,9 @@
           }
         },
         "베인": {
-          "games": 314,
+          "games": 316,
           "wins": 149,
-          "bans": 343,
+          "bans": 345,
           "vs": {
             "신지드": {
               "games": 5,
@@ -39865,15 +40045,15 @@
               "plGames": 1
             },
             "올라프": {
-              "games": 12,
+              "games": 14,
               "wins": 4,
-              "skDiffSum": -7.0,
+              "skDiffSum": -17.0,
               "skCount": 11,
               "plateDiffSum": -10.0,
               "plateCount": 11,
-              "skGames": 1,
-              "plDiffSum": 12.0,
-              "plGames": 1
+              "skGames": 3,
+              "plDiffSum": -7.0,
+              "plGames": 3
             },
             "잭스": {
               "games": 2,
@@ -40765,8 +40945,8 @@
           "vs": {}
         },
         "자헨": {
-          "games": 669,
-          "wins": 328,
+          "games": 673,
+          "wins": 329,
           "bans": 104,
           "vs": {
             "모데카이저": {
@@ -40836,15 +41016,15 @@
               "plGames": 4
             },
             "요네": {
-              "games": 23,
+              "games": 24,
               "wins": 12,
-              "skDiffSum": 4.0,
+              "skDiffSum": 7.0,
               "skCount": 19,
               "plateDiffSum": -36.0,
               "plateCount": 19,
-              "skGames": 4,
-              "plDiffSum": 15.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": 21.0,
+              "plGames": 5
             },
             "아트록스": {
               "games": 22,
@@ -40902,15 +41082,15 @@
               "plGames": 5
             },
             "제이스": {
-              "games": 19,
+              "games": 20,
               "wins": 11,
-              "skDiffSum": 6.0,
+              "skDiffSum": 8.0,
               "skCount": 15,
               "plateDiffSum": 28.0,
               "plateCount": 15,
-              "skGames": 4,
-              "plDiffSum": -2.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": -10.0,
+              "plGames": 5
             },
             "요릭": {
               "games": 11,
@@ -40946,15 +41126,15 @@
               "plGames": 4
             },
             "이렐리아": {
-              "games": 32,
+              "games": 33,
               "wins": 17,
               "skDiffSum": -23.0,
               "skCount": 23,
               "plateDiffSum": -40.0,
               "plateCount": 23,
-              "skGames": 9,
-              "plDiffSum": -8.0,
-              "plGames": 9
+              "skGames": 10,
+              "plDiffSum": -15.0,
+              "plGames": 10
             },
             "빅토르": {
               "games": 2,
@@ -41121,12 +41301,15 @@
               "plGames": 1
             },
             "트린다미어": {
-              "games": 8,
-              "wins": 5,
-              "skDiffSum": -7.0,
+              "games": 9,
+              "wins": 6,
+              "skDiffSum": -6.0,
               "skCount": 8,
               "plateDiffSum": -37.0,
-              "plateCount": 8
+              "plateCount": 8,
+              "skGames": 1,
+              "plDiffSum": -1.0,
+              "plGames": 1
             },
             "베인": {
               "games": 9,
@@ -41604,9 +41787,9 @@
           }
         },
         "카르마": {
-          "games": 16,
+          "games": 17,
           "wins": 12,
-          "bans": 768,
+          "bans": 773,
           "vs": {
             "트린다미어": {
               "games": 1,
@@ -41730,6 +41913,14 @@
               "skGames": 1,
               "plDiffSum": -10.0,
               "plGames": 1
+            },
+            "나르": {
+              "games": 1,
+              "wins": 0,
+              "skDiffSum": 0.0,
+              "skGames": 1,
+              "plDiffSum": -1.0,
+              "plGames": 1
             }
           }
         },
@@ -41819,9 +42010,9 @@
           }
         },
         "다리우스": {
-          "games": 707,
-          "wins": 359,
-          "bans": 1089,
+          "games": 716,
+          "wins": 364,
+          "bans": 1101,
           "vs": {
             "잭스": {
               "games": 30,
@@ -41879,15 +42070,15 @@
               "plGames": 9
             },
             "아트록스": {
-              "games": 26,
-              "wins": 11,
-              "skDiffSum": 11.0,
+              "games": 27,
+              "wins": 12,
+              "skDiffSum": 14.0,
               "skCount": 21,
               "plateDiffSum": -10.0,
               "plateCount": 21,
-              "skGames": 5,
+              "skGames": 6,
               "plDiffSum": -15.0,
-              "plGames": 5
+              "plGames": 6
             },
             "말파이트": {
               "games": 15,
@@ -41923,15 +42114,15 @@
               "plGames": 3
             },
             "카밀": {
-              "games": 16,
+              "games": 17,
               "wins": 7,
-              "skDiffSum": 24.0,
+              "skDiffSum": 21.0,
               "skCount": 14,
               "plateDiffSum": 8.0,
               "plateCount": 14,
-              "skGames": 2,
-              "plDiffSum": 16.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": 4.0,
+              "plGames": 3
             },
             "케넨": {
               "games": 18,
@@ -42038,15 +42229,15 @@
               "plGames": 1
             },
             "오공": {
-              "games": 6,
+              "games": 7,
               "wins": 2,
-              "skDiffSum": -19.0,
+              "skDiffSum": -18.0,
               "skCount": 2,
               "plateDiffSum": -21.0,
               "plateCount": 2,
-              "skGames": 4,
+              "skGames": 5,
               "plDiffSum": 13.0,
-              "plGames": 4
+              "plGames": 5
             },
             "아칼리": {
               "games": 7,
@@ -42071,15 +42262,15 @@
               "plGames": 5
             },
             "크산테": {
-              "games": 54,
-              "wins": 29,
+              "games": 55,
+              "wins": 30,
               "skDiffSum": -21.0,
               "skCount": 41,
               "plateDiffSum": 101.0,
               "plateCount": 41,
-              "skGames": 13,
-              "plDiffSum": -20.0,
-              "plGames": 13
+              "skGames": 14,
+              "plDiffSum": -18.0,
+              "plGames": 14
             },
             "가렌": {
               "games": 12,
@@ -42101,15 +42292,15 @@
               "plateCount": 3
             },
             "레넥톤": {
-              "games": 26,
-              "wins": 17,
-              "skDiffSum": 36.0,
+              "games": 27,
+              "wins": 18,
+              "skDiffSum": 37.0,
               "skCount": 20,
               "plateDiffSum": 69.0,
               "plateCount": 20,
-              "skGames": 6,
-              "plDiffSum": 13.0,
-              "plGames": 6
+              "skGames": 7,
+              "plDiffSum": 15.0,
+              "plGames": 7
             },
             "제이스": {
               "games": 14,
@@ -42145,15 +42336,15 @@
               "plGames": 2
             },
             "사이온": {
-              "games": 12,
-              "wins": 5,
+              "games": 13,
+              "wins": 6,
               "skDiffSum": 30.0,
               "skCount": 10,
               "plateDiffSum": 18.0,
               "plateCount": 10,
-              "skGames": 2,
-              "plDiffSum": 14.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": 24.0,
+              "plGames": 3
             },
             "스웨인": {
               "games": 2,
@@ -42319,15 +42510,15 @@
               "plateCount": 7
             },
             "볼리베어": {
-              "games": 11,
+              "games": 12,
               "wins": 3,
-              "skDiffSum": 3.0,
+              "skDiffSum": -3.0,
               "skCount": 7,
               "plateDiffSum": -7.0,
               "plateCount": 7,
-              "skGames": 4,
-              "plDiffSum": -23.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": -41.0,
+              "plGames": 5
             },
             "케일": {
               "games": 4,
@@ -42548,12 +42739,15 @@
               "plateCount": 1
             },
             "뽀삐": {
-              "games": 3,
-              "wins": 1,
-              "skDiffSum": -3.0,
+              "games": 4,
+              "wins": 2,
+              "skDiffSum": 1.0,
               "skCount": 3,
               "plateDiffSum": -28.0,
-              "plateCount": 3
+              "plateCount": 3,
+              "skGames": 1,
+              "plDiffSum": 11.0,
+              "plGames": 1
             },
             "애니": {
               "games": 1,
@@ -42583,12 +42777,12 @@
               "plateCount": 1
             },
             "신 짜오": {
-              "games": 2,
+              "games": 3,
               "wins": 1,
-              "skDiffSum": 11.0,
-              "skGames": 2,
-              "plDiffSum": 14.0,
-              "plGames": 2
+              "skDiffSum": -1.0,
+              "skGames": 3,
+              "plDiffSum": -10.0,
+              "plGames": 3
             }
           }
         },
@@ -42632,9 +42826,9 @@
           }
         },
         "애니비아": {
-          "games": 173,
-          "wins": 89,
-          "bans": 368,
+          "games": 177,
+          "wins": 93,
+          "bans": 370,
           "vs": {
             "자크": {
               "games": 1,
@@ -42741,15 +42935,15 @@
               "plGames": 2
             },
             "요네": {
-              "games": 8,
-              "wins": 3,
-              "skDiffSum": -11.0,
+              "games": 9,
+              "wins": 4,
+              "skDiffSum": -12.0,
               "skCount": 7,
               "plateDiffSum": -36.0,
               "plateCount": 7,
-              "skGames": 1,
-              "plDiffSum": 0.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 4.0,
+              "plGames": 2
             },
             "티모": {
               "games": 4,
@@ -42806,15 +43000,15 @@
               "plGames": 2
             },
             "크산테": {
-              "games": 7,
-              "wins": 5,
-              "skDiffSum": -6.0,
+              "games": 8,
+              "wins": 6,
+              "skDiffSum": -3.0,
               "skCount": 4,
               "plateDiffSum": 0.0,
               "plateCount": 4,
-              "skGames": 3,
-              "plDiffSum": -21.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -5.0,
+              "plGames": 4
             },
             "나르": {
               "games": 7,
@@ -42900,12 +43094,15 @@
               "plateCount": 1
             },
             "볼리베어": {
-              "games": 2,
-              "wins": 1,
-              "skDiffSum": -7.0,
+              "games": 3,
+              "wins": 2,
+              "skDiffSum": -4.0,
               "skCount": 2,
               "plateDiffSum": -8.0,
-              "plateCount": 2
+              "plateCount": 2,
+              "skGames": 1,
+              "plDiffSum": 21.0,
+              "plGames": 1
             },
             "신 짜오": {
               "games": 1,
@@ -42962,15 +43159,15 @@
               "plGames": 1
             },
             "쉔": {
-              "games": 3,
-              "wins": 2,
-              "skDiffSum": 1.0,
+              "games": 4,
+              "wins": 3,
+              "skDiffSum": 2.0,
               "skCount": 2,
               "plateDiffSum": 35.0,
               "plateCount": 2,
-              "skGames": 1,
-              "plDiffSum": -10.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 3.0,
+              "plGames": 2
             },
             "문도 박사": {
               "games": 3,
@@ -43181,9 +43378,9 @@
           }
         },
         "야스오": {
-          "games": 405,
+          "games": 408,
           "wins": 207,
-          "bans": 3069,
+          "bans": 3092,
           "vs": {
             "레넥톤": {
               "games": 22,
@@ -43230,15 +43427,15 @@
               "plGames": 5
             },
             "제이스": {
-              "games": 26,
+              "games": 27,
               "wins": 14,
-              "skDiffSum": 18.0,
+              "skDiffSum": 19.0,
               "skCount": 18,
               "plateDiffSum": 11.0,
               "plateCount": 18,
-              "skGames": 8,
-              "plDiffSum": 37.0,
-              "plGames": 8
+              "skGames": 9,
+              "plDiffSum": 33.0,
+              "plGames": 9
             },
             "쉔": {
               "games": 3,
@@ -43364,15 +43561,15 @@
               "plateCount": 1
             },
             "올라프": {
-              "games": 7,
+              "games": 8,
               "wins": 2,
-              "skDiffSum": -9.0,
+              "skDiffSum": -14.0,
               "skCount": 4,
               "plateDiffSum": -2.0,
               "plateCount": 4,
-              "skGames": 3,
-              "plDiffSum": 2.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -3.0,
+              "plGames": 4
             },
             "워윅": {
               "games": 2,
@@ -43538,15 +43735,15 @@
               "plateCount": 2
             },
             "갱플랭크": {
-              "games": 16,
+              "games": 17,
               "wins": 2,
-              "skDiffSum": -34.0,
+              "skDiffSum": -36.0,
               "skCount": 13,
               "plateDiffSum": -54.0,
               "plateCount": 13,
-              "skGames": 3,
-              "plDiffSum": 10.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 9.0,
+              "plGames": 4
             },
             "요릭": {
               "games": 4,
@@ -44394,9 +44591,9 @@
           }
         },
         "뽀삐": {
-          "games": 201,
-          "wins": 106,
-          "bans": 1512,
+          "games": 204,
+          "wins": 107,
+          "bans": 1523,
           "vs": {
             "이렐리아": {
               "games": 6,
@@ -44445,15 +44642,15 @@
               "plGames": 1
             },
             "암베사": {
-              "games": 8,
+              "games": 9,
               "wins": 6,
-              "skDiffSum": 9.0,
+              "skDiffSum": 8.0,
               "skCount": 7,
               "plateDiffSum": 28.0,
               "plateCount": 7,
-              "skGames": 1,
-              "plDiffSum": -13.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -17.0,
+              "plGames": 2
             },
             "모데카이저": {
               "games": 6,
@@ -44591,12 +44788,15 @@
               "plateCount": 3
             },
             "나서스": {
-              "games": 3,
-              "wins": 1,
+              "games": 4,
+              "wins": 2,
               "skDiffSum": -1.0,
               "skCount": 3,
               "plateDiffSum": -12.0,
-              "plateCount": 3
+              "plateCount": 3,
+              "skGames": 1,
+              "plDiffSum": -1.0,
+              "plGames": 1
             },
             "워윅": {
               "games": 2,
@@ -44779,12 +44979,15 @@
               "plateCount": 2
             },
             "다리우스": {
-              "games": 3,
+              "games": 4,
               "wins": 2,
-              "skDiffSum": 3.0,
+              "skDiffSum": -1.0,
               "skCount": 3,
               "plateDiffSum": 28.0,
-              "plateCount": 3
+              "plateCount": 3,
+              "skGames": 1,
+              "plDiffSum": -11.0,
+              "plGames": 1
             },
             "우르곳": {
               "games": 2,
@@ -45266,9 +45469,9 @@
           }
         },
         "볼리베어": {
-          "games": 490,
-          "wins": 263,
-          "bans": 183,
+          "games": 494,
+          "wins": 265,
+          "bans": 185,
           "vs": {
             "요릭": {
               "games": 10,
@@ -45356,15 +45559,15 @@
               "plGames": 3
             },
             "암베사": {
-              "games": 16,
+              "games": 17,
               "wins": 12,
-              "skDiffSum": 11.0,
+              "skDiffSum": 14.0,
               "skCount": 12,
               "plateDiffSum": 50.0,
               "plateCount": 12,
-              "skGames": 4,
-              "plDiffSum": 47.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": 34.0,
+              "plGames": 5
             },
             "우르곳": {
               "games": 8,
@@ -45605,15 +45808,15 @@
               "plGames": 2
             },
             "다리우스": {
-              "games": 11,
-              "wins": 8,
-              "skDiffSum": -3.0,
+              "games": 12,
+              "wins": 9,
+              "skDiffSum": 3.0,
               "skCount": 7,
               "plateDiffSum": 7.0,
               "plateCount": 7,
-              "skGames": 4,
-              "plDiffSum": 23.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": 41.0,
+              "plGames": 5
             },
             "브랜드": {
               "games": 1,
@@ -45730,12 +45933,15 @@
               "plateCount": 1
             },
             "애니비아": {
-              "games": 2,
+              "games": 3,
               "wins": 1,
-              "skDiffSum": 7.0,
+              "skDiffSum": 4.0,
               "skCount": 2,
               "plateDiffSum": 8.0,
-              "plateCount": 2
+              "plateCount": 2,
+              "skGames": 1,
+              "plDiffSum": -21.0,
+              "plGames": 1
             },
             "신지드": {
               "games": 5,
@@ -46000,13 +46206,21 @@
               "skGames": 1,
               "plDiffSum": 4.0,
               "plGames": 1
+            },
+            "마오카이": {
+              "games": 1,
+              "wins": 1,
+              "skDiffSum": 4.0,
+              "skGames": 1,
+              "plDiffSum": 14.0,
+              "plGames": 1
             }
           }
         },
         "요릭": {
-          "games": 357,
-          "wins": 163,
-          "bans": 583,
+          "games": 359,
+          "wins": 164,
+          "bans": 586,
           "vs": {
             "볼리베어": {
               "games": 10,
@@ -46020,15 +46234,15 @@
               "plGames": 2
             },
             "제이스": {
-              "games": 38,
+              "games": 39,
               "wins": 16,
-              "skDiffSum": 7.0,
+              "skDiffSum": 4.0,
               "skCount": 32,
               "plateDiffSum": 150.0,
               "plateCount": 32,
-              "skGames": 6,
-              "plDiffSum": 39.0,
-              "plGames": 6
+              "skGames": 7,
+              "plDiffSum": 24.0,
+              "plGames": 7
             },
             "잭스": {
               "games": 16,
@@ -46560,12 +46774,15 @@
               "plateCount": 1
             },
             "세트": {
-              "games": 3,
-              "wins": 2,
-              "skDiffSum": 0.0,
+              "games": 4,
+              "wins": 3,
+              "skDiffSum": 1.0,
               "skCount": 3,
               "plateDiffSum": 29.0,
-              "plateCount": 3
+              "plateCount": 3,
+              "skGames": 1,
+              "plDiffSum": 9.0,
+              "plGames": 1
             },
             "릴리아": {
               "games": 1,
@@ -46739,20 +46956,20 @@
           }
         },
         "초가스": {
-          "games": 168,
-          "wins": 87,
-          "bans": 131,
+          "games": 172,
+          "wins": 89,
+          "bans": 133,
           "vs": {
             "갱플랭크": {
-              "games": 10,
-              "wins": 3,
-              "skDiffSum": -9.0,
+              "games": 12,
+              "wins": 4,
+              "skDiffSum": -8.0,
               "skCount": 8,
               "plateDiffSum": -48.0,
               "plateCount": 8,
-              "skGames": 2,
-              "plDiffSum": -24.0,
-              "plGames": 2
+              "skGames": 4,
+              "plDiffSum": -28.0,
+              "plGames": 4
             },
             "제이스": {
               "games": 9,
@@ -47009,15 +47226,15 @@
               "plateCount": 1
             },
             "잭스": {
-              "games": 5,
-              "wins": 1,
-              "skDiffSum": -11.0,
+              "games": 6,
+              "wins": 2,
+              "skDiffSum": -9.0,
               "skCount": 4,
               "plateDiffSum": -27.0,
               "plateCount": 4,
-              "skGames": 1,
-              "plDiffSum": -5.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -4.0,
+              "plGames": 2
             },
             "라이즈": {
               "games": 2,
@@ -47146,12 +47363,15 @@
               "plateCount": 3
             },
             "레넥톤": {
-              "games": 1,
+              "games": 2,
               "wins": 0,
-              "skDiffSum": -7.0,
+              "skDiffSum": -10.0,
               "skCount": 1,
               "plateDiffSum": -14.0,
-              "plateCount": 1
+              "plateCount": 1,
+              "skGames": 1,
+              "plDiffSum": -8.0,
+              "plGames": 1
             },
             "코르키": {
               "games": 1,
@@ -47309,9 +47529,9 @@
           }
         },
         "하이머딩거": {
-          "games": 179,
-          "wins": 82,
-          "bans": 310,
+          "games": 181,
+          "wins": 84,
+          "bans": 314,
           "vs": {
             "라이즈": {
               "games": 2,
@@ -47452,15 +47672,15 @@
               "plGames": 2
             },
             "올라프": {
-              "games": 11,
-              "wins": 7,
-              "skDiffSum": 13.0,
+              "games": 12,
+              "wins": 8,
+              "skDiffSum": 16.0,
               "skCount": 8,
               "plateDiffSum": 27.0,
               "plateCount": 8,
-              "skGames": 3,
-              "plDiffSum": 12.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 19.0,
+              "plGames": 4
             },
             "갈리오": {
               "games": 1,
@@ -47628,12 +47848,15 @@
               "plateCount": 1
             },
             "나르": {
-              "games": 7,
-              "wins": 2,
-              "skDiffSum": -7.0,
+              "games": 8,
+              "wins": 3,
+              "skDiffSum": -5.0,
               "skCount": 7,
               "plateDiffSum": -8.0,
-              "plateCount": 7
+              "plateCount": 7,
+              "skGames": 1,
+              "plDiffSum": 5.0,
+              "plGames": 1
             },
             "클레드": {
               "games": 2,
@@ -47845,20 +48068,20 @@
           }
         },
         "피오라": {
-          "games": 882,
-          "wins": 459,
-          "bans": 901,
+          "games": 889,
+          "wins": 462,
+          "bans": 910,
           "vs": {
             "레넥톤": {
-              "games": 25,
+              "games": 26,
               "wins": 11,
-              "skDiffSum": -9.0,
+              "skDiffSum": -15.0,
               "skCount": 19,
               "plateDiffSum": 106.0,
               "plateCount": 19,
-              "skGames": 6,
-              "plDiffSum": -9.0,
-              "plGames": 6
+              "skGames": 7,
+              "plDiffSum": -6.0,
+              "plGames": 7
             },
             "카밀": {
               "games": 18,
@@ -47883,15 +48106,15 @@
               "plGames": 3
             },
             "나르": {
-              "games": 13,
+              "games": 14,
               "wins": 6,
-              "skDiffSum": 5.0,
+              "skDiffSum": 6.0,
               "skCount": 12,
               "plateDiffSum": 57.0,
               "plateCount": 12,
-              "skGames": 1,
-              "plDiffSum": 14.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 17.0,
+              "plGames": 2
             },
             "잭스": {
               "games": 49,
@@ -47916,26 +48139,26 @@
               "plGames": 2
             },
             "아트록스": {
-              "games": 43,
-              "wins": 25,
-              "skDiffSum": 7.0,
+              "games": 44,
+              "wins": 26,
+              "skDiffSum": 14.0,
               "skCount": 34,
               "plateDiffSum": 182.0,
               "plateCount": 34,
-              "skGames": 9,
-              "plDiffSum": 98.0,
-              "plGames": 9
+              "skGames": 10,
+              "plDiffSum": 113.0,
+              "plGames": 10
             },
             "제이스": {
-              "games": 52,
+              "games": 53,
               "wins": 29,
-              "skDiffSum": 9.0,
+              "skDiffSum": 10.0,
               "skCount": 42,
               "plateDiffSum": 124.0,
               "plateCount": 42,
-              "skGames": 10,
-              "plDiffSum": 29.0,
-              "plGames": 10
+              "skGames": 11,
+              "plDiffSum": 23.0,
+              "plGames": 11
             },
             "요릭": {
               "games": 11,
@@ -47960,15 +48183,15 @@
               "plGames": 9
             },
             "요네": {
-              "games": 44,
-              "wins": 25,
-              "skDiffSum": 19.0,
+              "games": 46,
+              "wins": 26,
+              "skDiffSum": 25.0,
               "skCount": 36,
               "plateDiffSum": 194.0,
               "plateCount": 36,
-              "skGames": 8,
-              "plDiffSum": 35.0,
-              "plGames": 8
+              "skGames": 10,
+              "plDiffSum": 62.0,
+              "plGames": 10
             },
             "쉬바나": {
               "games": 1,
@@ -47979,15 +48202,15 @@
               "plateCount": 1
             },
             "케넨": {
-              "games": 21,
-              "wins": 9,
+              "games": 22,
+              "wins": 10,
               "skDiffSum": -33.0,
               "skCount": 20,
               "plateDiffSum": 3.0,
               "plateCount": 20,
-              "skGames": 1,
-              "plDiffSum": -6.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -1.0,
+              "plGames": 2
             },
             "클레드": {
               "games": 6,
@@ -48722,20 +48945,20 @@
           }
         },
         "레넥톤": {
-          "games": 960,
-          "wins": 449,
-          "bans": 732,
+          "games": 972,
+          "wins": 453,
+          "bans": 734,
           "vs": {
             "피오라": {
-              "games": 25,
-              "wins": 14,
-              "skDiffSum": 9.0,
+              "games": 26,
+              "wins": 15,
+              "skDiffSum": 15.0,
               "skCount": 19,
               "plateDiffSum": -106.0,
               "plateCount": 19,
-              "skGames": 6,
-              "plDiffSum": 9.0,
-              "plGames": 6
+              "skGames": 7,
+              "plDiffSum": 6.0,
+              "plGames": 7
             },
             "야스오": {
               "games": 22,
@@ -48749,15 +48972,15 @@
               "plGames": 9
             },
             "요네": {
-              "games": 75,
+              "games": 77,
               "wins": 40,
-              "skDiffSum": 38.0,
+              "skDiffSum": 40.0,
               "skCount": 60,
               "plateDiffSum": 104.0,
               "plateCount": 60,
-              "skGames": 15,
-              "plDiffSum": 10.0,
-              "plGames": 15
+              "skGames": 17,
+              "plDiffSum": -11.0,
+              "plGames": 17
             },
             "아트록스": {
               "games": 40,
@@ -48856,15 +49079,15 @@
               "plGames": 2
             },
             "암베사": {
-              "games": 90,
+              "games": 93,
               "wins": 48,
-              "skDiffSum": 90.0,
+              "skDiffSum": 91.0,
               "skCount": 69,
               "plateDiffSum": 120.0,
               "plateCount": 69,
-              "skGames": 21,
-              "plDiffSum": 104.0,
-              "plGames": 21
+              "skGames": 24,
+              "plDiffSum": 75.0,
+              "plGames": 24
             },
             "키아나": {
               "games": 1,
@@ -48998,15 +49221,15 @@
               "plGames": 1
             },
             "말파이트": {
-              "games": 21,
+              "games": 22,
               "wins": 12,
-              "skDiffSum": 14.0,
+              "skDiffSum": 16.0,
               "skCount": 16,
               "plateDiffSum": 71.0,
               "plateCount": 16,
-              "skGames": 5,
-              "plDiffSum": 37.0,
-              "plGames": 5
+              "skGames": 6,
+              "plDiffSum": 32.0,
+              "plGames": 6
             },
             "요릭": {
               "games": 11,
@@ -49031,15 +49254,15 @@
               "plGames": 4
             },
             "다리우스": {
-              "games": 26,
+              "games": 27,
               "wins": 9,
-              "skDiffSum": -36.0,
+              "skDiffSum": -37.0,
               "skCount": 20,
               "plateDiffSum": -69.0,
               "plateCount": 20,
-              "skGames": 6,
-              "plDiffSum": -13.0,
-              "plGames": 6
+              "skGames": 7,
+              "plDiffSum": -15.0,
+              "plGames": 7
             },
             "럼블": {
               "games": 7,
@@ -49066,26 +49289,26 @@
               "plateCount": 1
             },
             "가렌": {
-              "games": 15,
+              "games": 16,
               "wins": 7,
-              "skDiffSum": -10.0,
+              "skDiffSum": -13.0,
               "skCount": 12,
               "plateDiffSum": -3.0,
               "plateCount": 12,
-              "skGames": 3,
-              "plDiffSum": -42.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -53.0,
+              "plGames": 4
             },
             "그웬": {
-              "games": 14,
-              "wins": 4,
-              "skDiffSum": 14.0,
+              "games": 15,
+              "wins": 5,
+              "skDiffSum": 19.0,
               "skCount": 13,
               "plateDiffSum": -48.0,
               "plateCount": 13,
-              "skGames": 1,
-              "plDiffSum": 17.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 32.0,
+              "plGames": 2
             },
             "볼리베어": {
               "games": 13,
@@ -49251,15 +49474,15 @@
               "plGames": 2
             },
             "클레드": {
-              "games": 9,
-              "wins": 5,
-              "skDiffSum": 4.0,
+              "games": 10,
+              "wins": 6,
+              "skDiffSum": 3.0,
               "skCount": 6,
               "plateDiffSum": 9.0,
               "plateCount": 6,
-              "skGames": 3,
-              "plDiffSum": -4.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -7.0,
+              "plGames": 4
             },
             "워윅": {
               "games": 4,
@@ -49454,12 +49677,15 @@
               "plateCount": 1
             },
             "초가스": {
-              "games": 1,
-              "wins": 1,
-              "skDiffSum": 7.0,
+              "games": 2,
+              "wins": 2,
+              "skDiffSum": 10.0,
               "skCount": 1,
               "plateDiffSum": 14.0,
-              "plateCount": 1
+              "plateCount": 1,
+              "skGames": 1,
+              "plDiffSum": 8.0,
+              "plGames": 1
             },
             "애니비아": {
               "games": 5,
@@ -49593,9 +49819,9 @@
           }
         },
         "그라가스": {
-          "games": 419,
+          "games": 423,
           "wins": 215,
-          "bans": 44,
+          "bans": 45,
           "vs": {
             "다리우스": {
               "games": 9,
@@ -49658,15 +49884,15 @@
               "plateCount": 1
             },
             "올라프": {
-              "games": 10,
+              "games": 11,
               "wins": 5,
-              "skDiffSum": 5.0,
+              "skDiffSum": 6.0,
               "skCount": 7,
               "plateDiffSum": 7.0,
               "plateCount": 7,
-              "skGames": 3,
+              "skGames": 4,
               "plDiffSum": -30.0,
-              "plGames": 3
+              "plGames": 4
             },
             "리산드라": {
               "games": 3,
@@ -49734,15 +49960,15 @@
               "plGames": 3
             },
             "카밀": {
-              "games": 10,
+              "games": 11,
               "wins": 4,
               "skDiffSum": -1.0,
               "skCount": 7,
               "plateDiffSum": 28.0,
               "plateCount": 7,
-              "skGames": 3,
-              "plDiffSum": -8.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -19.0,
+              "plGames": 4
             },
             "제이스": {
               "games": 37,
@@ -49960,15 +50186,15 @@
               "plGames": 2
             },
             "크산테": {
-              "games": 10,
+              "games": 11,
               "wins": 5,
-              "skDiffSum": -23.0,
+              "skDiffSum": -28.0,
               "skCount": 7,
               "plateDiffSum": -27.0,
               "plateCount": 7,
-              "skGames": 3,
-              "plDiffSum": 4.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -13.0,
+              "plGames": 4
             },
             "아트록스": {
               "games": 9,
@@ -50128,15 +50354,15 @@
               "plateCount": 1
             },
             "케넨": {
-              "games": 4,
+              "games": 5,
               "wins": 3,
-              "skDiffSum": 6.0,
+              "skDiffSum": 7.0,
               "skCount": 3,
               "plateDiffSum": 28.0,
               "plateCount": 3,
-              "skGames": 1,
-              "plDiffSum": 26.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 29.0,
+              "plGames": 2
             },
             "코르키": {
               "games": 2,
@@ -50307,9 +50533,9 @@
           }
         },
         "판테온": {
-          "games": 554,
+          "games": 557,
           "wins": 279,
-          "bans": 747,
+          "bans": 761,
           "vs": {
             "아트록스": {
               "games": 19,
@@ -50380,15 +50606,15 @@
               "plateCount": 4
             },
             "카밀": {
-              "games": 14,
+              "games": 15,
               "wins": 4,
-              "skDiffSum": -4.0,
+              "skDiffSum": -6.0,
               "skCount": 13,
               "plateDiffSum": -45.0,
               "plateCount": 13,
-              "skGames": 1,
-              "plDiffSum": -5.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -19.0,
+              "plGames": 2
             },
             "암베사": {
               "games": 17,
@@ -50685,15 +50911,15 @@
               "plateCount": 4
             },
             "사이온": {
-              "games": 15,
+              "games": 16,
               "wins": 8,
-              "skDiffSum": -5.0,
+              "skDiffSum": -1.0,
               "skCount": 12,
               "plateDiffSum": -21.0,
               "plateCount": 12,
-              "skGames": 3,
-              "plDiffSum": 6.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -7.0,
+              "plGames": 4
             },
             "아칼리": {
               "games": 13,
@@ -50837,15 +51063,15 @@
               "plateCount": 1
             },
             "갱플랭크": {
-              "games": 9,
+              "games": 10,
               "wins": 2,
-              "skDiffSum": -1.0,
+              "skDiffSum": -5.0,
               "skCount": 5,
               "plateDiffSum": -20.0,
               "plateCount": 5,
-              "skGames": 4,
-              "plDiffSum": -17.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": -31.0,
+              "plGames": 5
             },
             "라이즈": {
               "games": 2,
@@ -51219,9 +51445,9 @@
           }
         },
         "사이온": {
-          "games": 622,
-          "wins": 328,
-          "bans": 104,
+          "games": 630,
+          "wins": 331,
+          "bans": 107,
           "vs": {
             "아칼리": {
               "games": 15,
@@ -51246,15 +51472,15 @@
               "plGames": 6
             },
             "세트": {
-              "games": 9,
-              "wins": 6,
-              "skDiffSum": -16.0,
+              "games": 10,
+              "wins": 7,
+              "skDiffSum": -17.0,
               "skCount": 5,
               "plateDiffSum": 21.0,
               "plateCount": 5,
-              "skGames": 4,
-              "plDiffSum": -2.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": -21.0,
+              "plGames": 5
             },
             "자헨": {
               "games": 18,
@@ -51276,15 +51502,15 @@
               "plateCount": 5
             },
             "제이스": {
-              "games": 39,
+              "games": 40,
               "wins": 22,
               "skDiffSum": -25.0,
               "skCount": 31,
               "plateDiffSum": -89.0,
               "plateCount": 31,
-              "skGames": 8,
-              "plDiffSum": 32.0,
-              "plGames": 8
+              "skGames": 9,
+              "plDiffSum": 27.0,
+              "plGames": 9
             },
             "나르": {
               "games": 12,
@@ -51320,15 +51546,15 @@
               "plGames": 8
             },
             "갱플랭크": {
-              "games": 15,
-              "wins": 9,
-              "skDiffSum": 1.0,
+              "games": 16,
+              "wins": 10,
+              "skDiffSum": 0.0,
               "skCount": 13,
               "plateDiffSum": 56.0,
               "plateCount": 13,
-              "skGames": 2,
+              "skGames": 3,
               "plDiffSum": 10.0,
-              "plGames": 2
+              "plGames": 3
             },
             "탐 켄치": {
               "games": 5,
@@ -51342,15 +51568,15 @@
               "plGames": 1
             },
             "그웬": {
-              "games": 30,
+              "games": 31,
               "wins": 19,
-              "skDiffSum": -6.0,
+              "skDiffSum": -9.0,
               "skCount": 20,
               "plateDiffSum": -10.0,
               "plateCount": 20,
-              "skGames": 10,
-              "plDiffSum": -15.0,
-              "plGames": 10
+              "skGames": 11,
+              "plDiffSum": -17.0,
+              "plGames": 11
             },
             "워윅": {
               "games": 9,
@@ -51383,15 +51609,15 @@
               "plGames": 1
             },
             "크산테": {
-              "games": 24,
+              "games": 25,
               "wins": 11,
-              "skDiffSum": -21.0,
+              "skDiffSum": -23.0,
               "skCount": 19,
               "plateDiffSum": 45.0,
               "plateCount": 19,
-              "skGames": 5,
-              "plDiffSum": -26.0,
-              "plGames": 5
+              "skGames": 6,
+              "plDiffSum": -34.0,
+              "plGames": 6
             },
             "리븐": {
               "games": 4,
@@ -51492,15 +51718,15 @@
               "plGames": 6
             },
             "다리우스": {
-              "games": 12,
+              "games": 13,
               "wins": 7,
               "skDiffSum": -30.0,
               "skCount": 10,
               "plateDiffSum": -18.0,
               "plateCount": 10,
-              "skGames": 2,
-              "plDiffSum": -14.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": -24.0,
+              "plGames": 3
             },
             "트리스타나": {
               "games": 2,
@@ -51576,15 +51802,15 @@
               "plGames": 1
             },
             "문도 박사": {
-              "games": 10,
+              "games": 11,
               "wins": 4,
-              "skDiffSum": -6.0,
+              "skDiffSum": -8.0,
               "skCount": 9,
               "plateDiffSum": -21.0,
               "plateCount": 9,
-              "skGames": 1,
-              "plDiffSum": -9.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -22.0,
+              "plGames": 2
             },
             "일라오이": {
               "games": 9,
@@ -51625,15 +51851,15 @@
               "plGames": 4
             },
             "판테온": {
-              "games": 15,
-              "wins": 7,
-              "skDiffSum": 5.0,
+              "games": 16,
+              "wins": 8,
+              "skDiffSum": 1.0,
               "skCount": 12,
               "plateDiffSum": 21.0,
               "plateCount": 12,
-              "skGames": 3,
-              "plDiffSum": -6.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 7.0,
+              "plGames": 4
             },
             "가렌": {
               "games": 6,
@@ -52216,7 +52442,7 @@
           }
         },
         "워윅": {
-          "games": 237,
+          "games": 238,
           "wins": 117,
           "bans": 78,
           "vs": {
@@ -52594,12 +52820,15 @@
               "plGames": 1
             },
             "클레드": {
-              "games": 3,
+              "games": 4,
               "wins": 3,
-              "skDiffSum": -6.0,
+              "skDiffSum": -2.0,
               "skCount": 3,
               "plateDiffSum": -6.0,
-              "plateCount": 3
+              "plateCount": 3,
+              "skGames": 1,
+              "plDiffSum": -6.0,
+              "plGames": 1
             },
             "말파이트": {
               "games": 6,
@@ -52803,9 +53032,9 @@
           }
         },
         "카밀": {
-          "games": 863,
-          "wins": 449,
-          "bans": 209,
+          "games": 873,
+          "wins": 454,
+          "bans": 210,
           "vs": {
             "피오라": {
               "games": 18,
@@ -52852,26 +53081,26 @@
               "plGames": 4
             },
             "갱플랭크": {
-              "games": 20,
+              "games": 22,
               "wins": 9,
-              "skDiffSum": 14.0,
+              "skDiffSum": 8.0,
               "skCount": 16,
               "plateDiffSum": 45.0,
               "plateCount": 16,
-              "skGames": 4,
-              "plDiffSum": -12.0,
-              "plGames": 4
+              "skGames": 6,
+              "plDiffSum": -8.0,
+              "plGames": 6
             },
             "잭스": {
-              "games": 64,
+              "games": 65,
               "wins": 27,
-              "skDiffSum": -54.0,
+              "skDiffSum": -62.0,
               "skCount": 52,
               "plateDiffSum": -332.0,
               "plateCount": 52,
-              "skGames": 12,
-              "plDiffSum": -60.0,
-              "plGames": 12
+              "skGames": 13,
+              "plDiffSum": -82.0,
+              "plGames": 13
             },
             "모데카이저": {
               "games": 21,
@@ -52929,15 +53158,15 @@
               "plGames": 5
             },
             "판테온": {
-              "games": 14,
-              "wins": 10,
-              "skDiffSum": 4.0,
+              "games": 15,
+              "wins": 11,
+              "skDiffSum": 6.0,
               "skCount": 13,
               "plateDiffSum": 45.0,
               "plateCount": 13,
-              "skGames": 1,
-              "plDiffSum": 5.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 19.0,
+              "plGames": 2
             },
             "사이온": {
               "games": 14,
@@ -52951,26 +53180,26 @@
               "plGames": 3
             },
             "다리우스": {
-              "games": 16,
-              "wins": 9,
-              "skDiffSum": -24.0,
+              "games": 17,
+              "wins": 10,
+              "skDiffSum": -21.0,
               "skCount": 14,
               "plateDiffSum": -8.0,
               "plateCount": 14,
-              "skGames": 2,
-              "plDiffSum": -16.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": -4.0,
+              "plGames": 3
             },
             "암베사": {
-              "games": 48,
+              "games": 49,
               "wins": 23,
-              "skDiffSum": 10.0,
+              "skDiffSum": 8.0,
               "skCount": 42,
               "plateDiffSum": 25.0,
               "plateCount": 42,
-              "skGames": 6,
-              "plDiffSum": -9.0,
-              "plGames": 6
+              "skGames": 7,
+              "plDiffSum": -17.0,
+              "plGames": 7
             },
             "사일러스": {
               "games": 7,
@@ -53080,15 +53309,15 @@
               "plGames": 3
             },
             "올라프": {
-              "games": 53,
+              "games": 54,
               "wins": 30,
-              "skDiffSum": -8.0,
+              "skDiffSum": -7.0,
               "skCount": 39,
               "plateDiffSum": 2.0,
               "plateCount": 39,
-              "skGames": 14,
-              "plDiffSum": 42.0,
-              "plGames": 14
+              "skGames": 15,
+              "plDiffSum": 31.0,
+              "plGames": 15
             },
             "아트록스": {
               "games": 25,
@@ -53110,15 +53339,15 @@
               "plateCount": 3
             },
             "그라가스": {
-              "games": 10,
-              "wins": 6,
+              "games": 11,
+              "wins": 7,
               "skDiffSum": 1.0,
               "skCount": 7,
               "plateDiffSum": -28.0,
               "plateCount": 7,
-              "skGames": 3,
-              "plDiffSum": 8.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 19.0,
+              "plGames": 4
             },
             "케일": {
               "games": 1,
@@ -53181,15 +53410,15 @@
               "plGames": 3
             },
             "세트": {
-              "games": 10,
-              "wins": 4,
-              "skDiffSum": -7.0,
+              "games": 11,
+              "wins": 5,
+              "skDiffSum": 0.0,
               "skCount": 7,
               "plateDiffSum": 38.0,
               "plateCount": 7,
-              "skGames": 3,
-              "plDiffSum": -49.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -34.0,
+              "plGames": 4
             },
             "리븐": {
               "games": 6,
@@ -53564,15 +53793,15 @@
               "plateCount": 2
             },
             "우르곳": {
-              "games": 4,
-              "wins": 2,
-              "skDiffSum": -8.0,
+              "games": 5,
+              "wins": 3,
+              "skDiffSum": -13.0,
               "skCount": 2,
               "plateDiffSum": -19.0,
               "plateCount": 2,
-              "skGames": 2,
-              "plDiffSum": -12.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": -11.0,
+              "plGames": 3
             },
             "코르키": {
               "games": 2,
@@ -53612,9 +53841,9 @@
           }
         },
         "럼블": {
-          "games": 437,
-          "wins": 205,
-          "bans": 290,
+          "games": 439,
+          "wins": 206,
+          "bans": 293,
           "vs": {
             "갱플랭크": {
               "games": 19,
@@ -53890,15 +54119,15 @@
               "plateCount": 6
             },
             "암베사": {
-              "games": 14,
+              "games": 15,
               "wins": 8,
-              "skDiffSum": 0.0,
+              "skDiffSum": -5.0,
               "skCount": 12,
               "plateDiffSum": -6.0,
               "plateCount": 12,
-              "skGames": 2,
-              "plDiffSum": 14.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": 0.0,
+              "plGames": 3
             },
             "오공": {
               "games": 4,
@@ -53955,12 +54184,15 @@
               "plateCount": 1
             },
             "가렌": {
-              "games": 2,
-              "wins": 1,
-              "skDiffSum": -5.0,
+              "games": 3,
+              "wins": 2,
+              "skDiffSum": -8.0,
               "skCount": 2,
               "plateDiffSum": -28.0,
-              "plateCount": 2
+              "plateCount": 2,
+              "skGames": 1,
+              "plDiffSum": 5.0,
+              "plGames": 1
             },
             "아칼리": {
               "games": 3,
@@ -54742,9 +54974,9 @@
           }
         },
         "일라오이": {
-          "games": 287,
+          "games": 291,
           "wins": 160,
-          "bans": 202,
+          "bans": 204,
           "vs": {
             "문도 박사": {
               "games": 4,
@@ -55052,26 +55284,26 @@
               "plGames": 1
             },
             "요네": {
-              "games": 12,
+              "games": 13,
               "wins": 8,
-              "skDiffSum": 27.0,
+              "skDiffSum": 26.0,
               "skCount": 8,
               "plateDiffSum": 69.0,
               "plateCount": 8,
-              "skGames": 4,
-              "plDiffSum": 56.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": 50.0,
+              "plGames": 5
             },
             "암베사": {
-              "games": 9,
+              "games": 10,
               "wins": 4,
-              "skDiffSum": 5.0,
+              "skDiffSum": 3.0,
               "skCount": 8,
               "plateDiffSum": 35.0,
               "plateCount": 8,
-              "skGames": 1,
-              "plDiffSum": -1.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 2.0,
+              "plGames": 2
             },
             "말파이트": {
               "games": 6,
@@ -55156,15 +55388,15 @@
               "plateCount": 1
             },
             "그웬": {
-              "games": 5,
+              "games": 6,
               "wins": 2,
-              "skDiffSum": -3.0,
+              "skDiffSum": 1.0,
               "skCount": 3,
               "plateDiffSum": -15.0,
               "plateCount": 3,
-              "skGames": 2,
-              "plDiffSum": -4.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": 0.0,
+              "plGames": 3
             },
             "오른": {
               "games": 3,
@@ -55356,6 +55588,14 @@
               "skGames": 1,
               "plDiffSum": 12.0,
               "plGames": 1
+            },
+            "탐 켄치": {
+              "games": 1,
+              "wins": 0,
+              "skDiffSum": 3.0,
+              "skGames": 1,
+              "plDiffSum": 14.0,
+              "plGames": 1
             }
           }
         },
@@ -55366,20 +55606,20 @@
           "vs": {}
         },
         "세트": {
-          "games": 483,
-          "wins": 247,
+          "games": 489,
+          "wins": 248,
           "bans": 95,
           "vs": {
             "사이온": {
-              "games": 9,
+              "games": 10,
               "wins": 3,
-              "skDiffSum": 16.0,
+              "skDiffSum": 17.0,
               "skCount": 5,
               "plateDiffSum": -21.0,
               "plateCount": 5,
-              "skGames": 4,
-              "plDiffSum": 2.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": 21.0,
+              "plGames": 5
             },
             "리산드라": {
               "games": 4,
@@ -55519,15 +55759,15 @@
               "plGames": 3
             },
             "갱플랭크": {
-              "games": 11,
+              "games": 12,
               "wins": 7,
-              "skDiffSum": -12.0,
+              "skDiffSum": -18.0,
               "skCount": 9,
               "plateDiffSum": 2.0,
               "plateCount": 9,
-              "skGames": 2,
-              "plDiffSum": 9.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": 0.0,
+              "plGames": 3
             },
             "판테온": {
               "games": 11,
@@ -55574,15 +55814,15 @@
               "plGames": 4
             },
             "카밀": {
-              "games": 10,
+              "games": 11,
               "wins": 6,
-              "skDiffSum": 7.0,
+              "skDiffSum": 0.0,
               "skCount": 7,
               "plateDiffSum": -38.0,
               "plateCount": 7,
-              "skGames": 3,
-              "plDiffSum": 49.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 34.0,
+              "plGames": 4
             },
             "자헨": {
               "games": 12,
@@ -55691,15 +55931,15 @@
               "plateCount": 3
             },
             "아트록스": {
-              "games": 20,
+              "games": 21,
               "wins": 10,
-              "skDiffSum": -17.0,
+              "skDiffSum": -16.0,
               "skCount": 16,
               "plateDiffSum": 45.0,
               "plateCount": 16,
-              "skGames": 4,
-              "plDiffSum": 22.0,
-              "plGames": 4
+              "skGames": 5,
+              "plDiffSum": 29.0,
+              "plGames": 5
             },
             "말자하": {
               "games": 2,
@@ -55778,15 +56018,15 @@
               "plGames": 1
             },
             "말파이트": {
-              "games": 10,
-              "wins": 5,
+              "games": 11,
+              "wins": 6,
               "skDiffSum": -10.0,
               "skCount": 9,
               "plateDiffSum": 1.0,
               "plateCount": 9,
-              "skGames": 1,
-              "plDiffSum": 8.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 6.0,
+              "plGames": 2
             },
             "샤코": {
               "games": 1,
@@ -55960,12 +56200,15 @@
               "plateCount": 1
             },
             "요릭": {
-              "games": 3,
+              "games": 4,
               "wins": 1,
-              "skDiffSum": 0.0,
+              "skDiffSum": -1.0,
               "skCount": 3,
               "plateDiffSum": -29.0,
-              "plateCount": 3
+              "plateCount": 3,
+              "skGames": 1,
+              "plDiffSum": -9.0,
+              "plGames": 1
             },
             "빅토르": {
               "games": 1,
@@ -56668,9 +56911,9 @@
           }
         },
         "쉔": {
-          "games": 281,
+          "games": 282,
           "wins": 139,
-          "bans": 35,
+          "bans": 37,
           "vs": {
             "나서스": {
               "games": 3,
@@ -57144,15 +57387,15 @@
               "plateCount": 2
             },
             "애니비아": {
-              "games": 3,
+              "games": 4,
               "wins": 1,
-              "skDiffSum": -1.0,
+              "skDiffSum": -2.0,
               "skCount": 2,
               "plateDiffSum": -35.0,
               "plateCount": 2,
-              "skGames": 1,
-              "plDiffSum": 10.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -3.0,
+              "plGames": 2
             },
             "아칼리": {
               "games": 2,
@@ -57332,9 +57575,9 @@
           }
         },
         "리산드라": {
-          "games": 116,
+          "games": 117,
           "wins": 54,
-          "bans": 334,
+          "bans": 336,
           "vs": {
             "세트": {
               "games": 4,
@@ -57345,15 +57588,15 @@
               "plateCount": 4
             },
             "잭스": {
-              "games": 9,
+              "games": 10,
               "wins": 5,
-              "skDiffSum": 7.0,
+              "skDiffSum": 8.0,
               "skCount": 8,
               "plateDiffSum": -11.0,
               "plateCount": 8,
-              "skGames": 1,
-              "plDiffSum": 1.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -14.0,
+              "plGames": 2
             },
             "트위스티드 페이트": {
               "games": 2,
@@ -57796,7 +58039,7 @@
         "카시오페아": {
           "games": 94,
           "wins": 50,
-          "bans": 322,
+          "bans": 323,
           "vs": {
             "쉔": {
               "games": 1,
@@ -58586,8 +58829,8 @@
           }
         },
         "신지드": {
-          "games": 367,
-          "wins": 193,
+          "games": 369,
+          "wins": 194,
           "bans": 115,
           "vs": {
             "나르": {
@@ -58613,15 +58856,15 @@
               "plGames": 2
             },
             "요네": {
-              "games": 19,
+              "games": 20,
               "wins": 10,
-              "skDiffSum": -33.0,
+              "skDiffSum": -41.0,
               "skCount": 13,
               "plateDiffSum": -25.0,
               "plateCount": 13,
-              "skGames": 6,
-              "plDiffSum": -30.0,
-              "plGames": 6
+              "skGames": 7,
+              "plDiffSum": -46.0,
+              "plGames": 7
             },
             "베인": {
               "games": 5,
@@ -59045,12 +59288,15 @@
               "plateCount": 2
             },
             "말파이트": {
-              "games": 5,
-              "wins": 3,
-              "skDiffSum": 0.0,
+              "games": 6,
+              "wins": 4,
+              "skDiffSum": -2.0,
               "skCount": 5,
               "plateDiffSum": -7.0,
-              "plateCount": 5
+              "plateCount": 5,
+              "skGames": 1,
+              "plDiffSum": 6.0,
+              "plGames": 1
             },
             "우르곳": {
               "games": 3,
@@ -59349,8 +59595,8 @@
           }
         },
         "클레드": {
-          "games": 284,
-          "wins": 151,
+          "games": 287,
+          "wins": 153,
           "bans": 112,
           "vs": {
             "렝가": {
@@ -59593,15 +59839,15 @@
               "plateCount": 3
             },
             "갱플랭크": {
-              "games": 7,
-              "wins": 4,
+              "games": 8,
+              "wins": 5,
               "skDiffSum": 8.0,
               "skCount": 4,
               "plateDiffSum": 46.0,
               "plateCount": 4,
-              "skGames": 3,
-              "plDiffSum": -21.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": -13.0,
+              "plGames": 4
             },
             "일라오이": {
               "games": 4,
@@ -59639,15 +59885,15 @@
               "plGames": 3
             },
             "레넥톤": {
-              "games": 9,
+              "games": 10,
               "wins": 4,
-              "skDiffSum": -4.0,
+              "skDiffSum": -3.0,
               "skCount": 6,
               "plateDiffSum": -9.0,
               "plateCount": 6,
-              "skGames": 3,
-              "plDiffSum": 4.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 7.0,
+              "plGames": 4
             },
             "볼리베어": {
               "games": 4,
@@ -59756,12 +60002,15 @@
               "plateCount": 1
             },
             "워윅": {
-              "games": 3,
-              "wins": 0,
-              "skDiffSum": 6.0,
+              "games": 4,
+              "wins": 1,
+              "skDiffSum": 2.0,
               "skCount": 3,
               "plateDiffSum": 6.0,
-              "plateCount": 3
+              "plateCount": 3,
+              "skGames": 1,
+              "plDiffSum": 6.0,
+              "plGames": 1
             },
             "요릭": {
               "games": 3,
@@ -59998,9 +60247,9 @@
           }
         },
         "렝가": {
-          "games": 103,
+          "games": 104,
           "wins": 60,
-          "bans": 321,
+          "bans": 325,
           "vs": {
             "클레드": {
               "games": 1,
@@ -60212,15 +60461,15 @@
               "plateCount": 1
             },
             "나르": {
-              "games": 3,
+              "games": 4,
               "wins": 0,
-              "skDiffSum": 1.0,
+              "skDiffSum": 5.0,
               "skCount": 2,
               "plateDiffSum": -23.0,
               "plateCount": 2,
-              "skGames": 1,
-              "plDiffSum": 10.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 12.0,
+              "plGames": 2
             },
             "카밀": {
               "games": 2,
@@ -60519,9 +60768,9 @@
           }
         },
         "신 짜오": {
-          "games": 65,
-          "wins": 34,
-          "bans": 133,
+          "games": 66,
+          "wins": 35,
+          "bans": 135,
           "vs": {
             "레넥톤": {
               "games": 4,
@@ -60744,12 +60993,12 @@
               "plateCount": 1
             },
             "다리우스": {
-              "games": 2,
-              "wins": 1,
-              "skDiffSum": -11.0,
-              "skGames": 2,
-              "plDiffSum": -14.0,
-              "plGames": 2
+              "games": 3,
+              "wins": 2,
+              "skDiffSum": 1.0,
+              "skGames": 3,
+              "plDiffSum": 10.0,
+              "plGames": 3
             },
             "오로라": {
               "games": 1,
@@ -60851,7 +61100,7 @@
         "바루스": {
           "games": 103,
           "wins": 36,
-          "bans": 137,
+          "bans": 138,
           "vs": {
             "올라프": {
               "games": 5,
@@ -61732,8 +61981,8 @@
           }
         },
         "케일": {
-          "games": 171,
-          "wins": 87,
+          "games": 173,
+          "wins": 88,
           "bans": 38,
           "vs": {
             "세주아니": {
@@ -61956,15 +62205,15 @@
               "plGames": 2
             },
             "갱플랭크": {
-              "games": 6,
+              "games": 7,
               "wins": 1,
-              "skDiffSum": -17.0,
+              "skDiffSum": -20.0,
               "skCount": 5,
               "plateDiffSum": -31.0,
               "plateCount": 5,
-              "skGames": 1,
-              "plDiffSum": -1.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -8.0,
+              "plGames": 2
             },
             "아칼리": {
               "games": 1,
@@ -62027,15 +62276,15 @@
               "plateCount": 1
             },
             "이렐리아": {
-              "games": 7,
-              "wins": 4,
-              "skDiffSum": -12.0,
+              "games": 8,
+              "wins": 5,
+              "skDiffSum": -11.0,
               "skCount": 6,
               "plateDiffSum": -20.0,
               "plateCount": 6,
-              "skGames": 1,
-              "plDiffSum": 5.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 20.0,
+              "plGames": 2
             },
             "그웬": {
               "games": 1,
@@ -62573,9 +62822,9 @@
           }
         },
         "블라디미르": {
-          "games": 186,
+          "games": 187,
           "wins": 85,
-          "bans": 66,
+          "bans": 67,
           "vs": {
             "나서스": {
               "games": 6,
@@ -62654,15 +62903,15 @@
               "plateCount": 1
             },
             "잭스": {
-              "games": 16,
+              "games": 17,
               "wins": 10,
               "skDiffSum": 5.0,
               "skCount": 11,
               "plateDiffSum": 8.0,
               "plateCount": 11,
-              "skGames": 5,
-              "plDiffSum": -10.0,
-              "plGames": 5
+              "skGames": 6,
+              "plDiffSum": -23.0,
+              "plGames": 6
             },
             "제이스": {
               "games": 15,
@@ -63119,9 +63368,9 @@
           }
         },
         "퀸": {
-          "games": 127,
+          "games": 128,
           "wins": 66,
-          "bans": 66,
+          "bans": 67,
           "vs": {
             "나서스": {
               "games": 2,
@@ -63372,15 +63621,15 @@
               "plateCount": 1
             },
             "아칼리": {
-              "games": 4,
+              "games": 5,
               "wins": 3,
-              "skDiffSum": -9.0,
+              "skDiffSum": -15.0,
               "skCount": 3,
               "plateDiffSum": -2.0,
               "plateCount": 3,
-              "skGames": 1,
-              "plDiffSum": 7.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": -2.0,
+              "plGames": 2
             },
             "갱플랭크": {
               "games": 1,
@@ -63705,9 +63954,9 @@
           }
         },
         "자크": {
-          "games": 92,
+          "games": 93,
           "wins": 51,
-          "bans": 102,
+          "bans": 103,
           "vs": {
             "애니비아": {
               "games": 1,
@@ -63842,12 +64091,15 @@
               "plGames": 1
             },
             "갱플랭크": {
-              "games": 1,
+              "games": 2,
               "wins": 1,
               "skDiffSum": 4.0,
               "skCount": 1,
               "plateDiffSum": 8.0,
-              "plateCount": 1
+              "plateCount": 1,
+              "skGames": 1,
+              "plDiffSum": -8.0,
+              "plGames": 1
             },
             "오른": {
               "games": 2,
@@ -64439,8 +64691,8 @@
           }
         },
         "오른": {
-          "games": 375,
-          "wins": 194,
+          "games": 376,
+          "wins": 195,
           "bans": 22,
           "vs": {
             "아트록스": {
@@ -64490,15 +64742,15 @@
               "plGames": 3
             },
             "제이스": {
-              "games": 20,
-              "wins": 12,
-              "skDiffSum": 10.0,
+              "games": 21,
+              "wins": 13,
+              "skDiffSum": 12.0,
               "skCount": 15,
               "plateDiffSum": 10.0,
               "plateCount": 15,
-              "skGames": 5,
+              "skGames": 6,
               "plDiffSum": -17.0,
-              "plGames": 5
+              "plGames": 6
             },
             "말파이트": {
               "games": 18,
@@ -65139,8 +65391,8 @@
           }
         },
         "우디르": {
-          "games": 79,
-          "wins": 36,
+          "games": 80,
+          "wins": 37,
           "bans": 24,
           "vs": {
             "요릭": {
@@ -65343,12 +65595,15 @@
               "plGames": 2
             },
             "암베사": {
-              "games": 4,
-              "wins": 1,
-              "skDiffSum": 1.0,
+              "games": 5,
+              "wins": 2,
+              "skDiffSum": 0.0,
               "skCount": 4,
               "plateDiffSum": -15.0,
-              "plateCount": 4
+              "plateCount": 4,
+              "skGames": 1,
+              "plDiffSum": 4.0,
+              "plGames": 1
             },
             "아칼리": {
               "games": 1,
@@ -66576,9 +66831,9 @@
           }
         },
         "우르곳": {
-          "games": 192,
+          "games": 194,
           "wins": 109,
-          "bans": 19,
+          "bans": 20,
           "vs": {
             "요네": {
               "games": 9,
@@ -66874,15 +67129,15 @@
               "plateCount": 1
             },
             "올라프": {
-              "games": 8,
+              "games": 9,
               "wins": 5,
-              "skDiffSum": 8.0,
+              "skDiffSum": 9.0,
               "skCount": 5,
               "plateDiffSum": 28.0,
               "plateCount": 5,
-              "skGames": 3,
-              "plDiffSum": 14.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 4.0,
+              "plGames": 4
             },
             "말파이트": {
               "games": 3,
@@ -66990,15 +67245,15 @@
               "plateCount": 1
             },
             "카밀": {
-              "games": 4,
+              "games": 5,
               "wins": 2,
-              "skDiffSum": 8.0,
+              "skDiffSum": 13.0,
               "skCount": 2,
               "plateDiffSum": 19.0,
               "plateCount": 2,
-              "skGames": 2,
-              "plDiffSum": 12.0,
-              "plGames": 2
+              "skGames": 3,
+              "plDiffSum": 11.0,
+              "plGames": 3
             },
             "이즈리얼": {
               "games": 1,
@@ -67078,7 +67333,7 @@
           }
         },
         "리븐": {
-          "games": 257,
+          "games": 258,
           "wins": 132,
           "bans": 20,
           "vs": {
@@ -67329,15 +67584,15 @@
               "plGames": 3
             },
             "나서스": {
-              "games": 5,
+              "games": 6,
               "wins": 3,
-              "skDiffSum": 4.0,
+              "skDiffSum": 5.0,
               "skCount": 2,
               "plateDiffSum": 2.0,
               "plateCount": 2,
-              "skGames": 3,
-              "plDiffSum": 25.0,
-              "plGames": 3
+              "skGames": 4,
+              "plDiffSum": 26.0,
+              "plGames": 4
             },
             "볼리베어": {
               "games": 4,
@@ -67630,8 +67885,8 @@
           }
         },
         "탐 켄치": {
-          "games": 114,
-          "wins": 54,
+          "games": 116,
+          "wins": 56,
           "bans": 50,
           "vs": {
             "사이온": {
@@ -67760,15 +68015,15 @@
               "plateCount": 1
             },
             "그웬": {
-              "games": 5,
-              "wins": 3,
-              "skDiffSum": -1.0,
+              "games": 6,
+              "wins": 4,
+              "skDiffSum": 0.0,
               "skCount": 4,
               "plateDiffSum": -10.0,
               "plateCount": 4,
-              "skGames": 1,
-              "plDiffSum": 13.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 16.0,
+              "plGames": 2
             },
             "리븐": {
               "games": 1,
@@ -68055,12 +68310,20 @@
               "skGames": 1,
               "plDiffSum": 8.0,
               "plGames": 1
+            },
+            "일라오이": {
+              "games": 1,
+              "wins": 1,
+              "skDiffSum": -3.0,
+              "skGames": 1,
+              "plDiffSum": -14.0,
+              "plGames": 1
             }
           }
         },
         "트런들": {
-          "games": 111,
-          "wins": 53,
+          "games": 112,
+          "wins": 54,
           "bans": 21,
           "vs": {
             "케일": {
@@ -68140,15 +68403,15 @@
               "plateCount": 1
             },
             "제이스": {
-              "games": 5,
-              "wins": 1,
-              "skDiffSum": -3.0,
+              "games": 6,
+              "wins": 2,
+              "skDiffSum": 2.0,
               "skCount": 4,
               "plateDiffSum": -3.0,
               "plateCount": 4,
-              "skGames": 1,
-              "plDiffSum": 4.0,
-              "plGames": 1
+              "skGames": 2,
+              "plDiffSum": 18.0,
+              "plGames": 2
             },
             "갱플랭크": {
               "games": 2,
@@ -68768,7 +69031,7 @@
           }
         },
         "마오카이": {
-          "games": 115,
+          "games": 116,
           "wins": 56,
           "bans": 27,
           "vs": {
@@ -69207,6 +69470,14 @@
               "skGames": 2,
               "plDiffSum": -17.0,
               "plGames": 2
+            },
+            "볼리베어": {
+              "games": 1,
+              "wins": 0,
+              "skDiffSum": -4.0,
+              "skGames": 1,
+              "plDiffSum": -14.0,
+              "plGames": 1
             }
           }
         },
