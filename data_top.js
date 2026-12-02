@@ -12,7 +12,7 @@ window.BANPICK_DATA.top = {
   "lane": "top",
   "patch": "16.23",
   "tierScope": "EMERALD_PLUS",
-  "tierAvgWinRate": 50.02,
+  "tierAvgWinRate": 50.01,
   "isCollecting": false,
   "updatedAt": "2026-12-02",
   "rosterCutline": {
@@ -50,7 +50,7 @@ window.BANPICK_DATA.top = {
       "lane_trap": "⚠ 초반 압박 주의"
     }
   },
-  "totalPatchMatches": 17439
+  "totalPatchMatches": 17666
 },
   externalChampions: {
   "카르마": {
@@ -96,10 +96,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 50.93,
-      "pr": 2.78,
+      "wr": 50.51,
+      "pr": 2.79,
       "br": 0.94,
-      "games": 485
+      "games": 493
     },
     "patchFlag": {
       "status": null,
@@ -173,10 +173,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "OP",
     "stats": {
-      "wr": 54.62,
-      "pr": 5.33,
-      "br": 25.39,
-      "games": 930
+      "wr": 54.56,
+      "pr": 5.34,
+      "br": 25.42,
+      "games": 944
     },
     "patchFlag": {
       "status": "meta_up",
@@ -247,10 +247,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 50.43,
-      "pr": 2.65,
+      "wr": 50.0,
+      "pr": 2.64,
       "br": 0.29,
-      "games": 462
+      "games": 466
     },
     "patchFlag": {
       "status": null,
@@ -303,10 +303,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 48.92,
+      "wr": 48.5,
       "pr": 2.65,
-      "br": 0.69,
-      "games": 462
+      "br": 0.68,
+      "games": 468
     },
     "patchFlag": {
       "status": null,
@@ -350,9 +350,9 @@ window.BANPICK_DATA.top = {
     "tier": "2티어",
     "stats": {
       "wr": 49.66,
-      "pr": 5.05,
-      "br": 2.93,
-      "games": 880
+      "pr": 5.03,
+      "br": 2.95,
+      "games": 888
     },
     "patchFlag": {
       "status": "buff",
@@ -423,10 +423,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 47.79,
-      "pr": 2.46,
-      "br": 2.63,
-      "games": 429
+      "wr": 47.92,
+      "pr": 2.45,
+      "br": 2.64,
+      "games": 432
     },
     "patchFlag": {
       "status": null,
@@ -467,10 +467,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 51.06,
+      "wr": 50.92,
       "pr": 4.59,
-      "br": 7.01,
-      "games": 801
+      "br": 7.04,
+      "games": 811
     },
     "patchFlag": {
       "status": "buff",
@@ -525,10 +525,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 48.75,
-      "pr": 0.92,
+      "wr": 48.19,
+      "pr": 0.94,
       "br": 0.49,
-      "games": 160
+      "games": 166
     },
     "patchFlag": {
       "status": null,
@@ -567,10 +567,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 46.58,
+      "wr": 46.83,
       "pr": 2.77,
-      "br": 1.89,
-      "games": 483
+      "br": 1.87,
+      "games": 489
     },
     "patchFlag": {
       "status": null,
@@ -662,10 +662,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 46.7,
-      "pr": 6.35,
-      "br": 4.61,
-      "games": 1107
+      "wr": 46.68,
+      "pr": 6.4,
+      "br": 4.6,
+      "games": 1131
     },
     "patchFlag": {
       "status": "meta_up",
@@ -709,10 +709,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 55.65,
-      "pr": 0.66,
-      "br": 2.01,
-      "games": 115
+      "wr": 55.93,
+      "pr": 0.67,
+      "br": 1.99,
+      "games": 118
     },
     "patchFlag": {
       "status": null,
@@ -751,10 +751,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 51.99,
-      "pr": 1.59,
-      "br": 0.13,
-      "games": 277
+      "wr": 51.77,
+      "pr": 1.6,
+      "br": 0.12,
+      "games": 282
     },
     "patchFlag": {
       "status": null,
@@ -826,10 +826,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 46.4,
-      "pr": 0.72,
-      "br": 2.13,
-      "games": 125
+      "wr": 46.03,
+      "pr": 0.71,
+      "br": 2.16,
+      "games": 126
     },
     "patchFlag": {
       "status": "meta_up",
@@ -869,10 +869,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 47.76,
-      "pr": 0.77,
+      "wr": 48.15,
+      "pr": 0.76,
       "br": 0.17,
-      "games": 134
+      "games": 135
     },
     "patchFlag": {
       "status": null,
@@ -912,10 +912,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 51.43,
-      "pr": 6.2,
-      "br": 12.42,
-      "games": 1081
+      "wr": 51.32,
+      "pr": 6.21,
+      "br": 12.52,
+      "games": 1097
     },
     "patchFlag": {
       "status": "meta_up",
@@ -972,10 +972,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 50.46,
+      "wr": 50.63,
       "pr": 3.15,
-      "br": 1.43,
-      "games": 549
+      "br": 1.42,
+      "games": 557
     },
     "patchFlag": {
       "status": "meta_up",
@@ -1060,10 +1060,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 49.7,
+      "wr": 49.5,
       "pr": 2.85,
       "br": 0.43,
-      "games": 497
+      "games": 503
     },
     "patchFlag": {
       "status": null,
@@ -1121,10 +1121,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 33.6,
-      "pr": 0.72,
+      "wr": 33.33,
+      "pr": 0.71,
       "br": 0.88,
-      "games": 125
+      "games": 126
     },
     "patchFlag": {
       "status": "nerf",
@@ -1164,10 +1164,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 46.69,
-      "pr": 1.99,
+      "wr": 46.7,
+      "pr": 1.98,
       "br": 2.28,
-      "games": 347
+      "games": 349
     },
     "patchFlag": {
       "status": null,
@@ -1221,10 +1221,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 52.97,
-      "pr": 3.18,
+      "wr": 53.25,
+      "pr": 3.22,
       "br": 1.16,
-      "games": 555
+      "games": 569
     },
     "patchFlag": {
       "status": null,
@@ -1279,10 +1279,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 45.23,
-      "pr": 1.14,
+      "wr": 44.83,
+      "pr": 1.15,
       "br": 0.41,
-      "games": 199
+      "games": 203
     },
     "patchFlag": {
       "status": null,
@@ -1322,10 +1322,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.47,
+      "wr": 52.42,
       "pr": 1.28,
-      "br": 9.7,
-      "games": 223
+      "br": 9.63,
+      "games": 227
     },
     "patchFlag": {
       "status": "meta_up",
@@ -1367,10 +1367,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.33,
-      "pr": 3.93,
-      "br": 0.64,
-      "games": 686
+      "wr": 52.32,
+      "pr": 3.91,
+      "br": 0.63,
+      "games": 690
     },
     "patchFlag": {
       "status": "meta_up",
@@ -1413,10 +1413,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 45.8,
-      "pr": 1.64,
-      "br": 24.49,
-      "games": 286
+      "wr": 45.89,
+      "pr": 1.65,
+      "br": 24.58,
+      "games": 292
     },
     "patchFlag": {
       "status": null,
@@ -1459,10 +1459,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 52.42,
-      "pr": 3.19,
+      "wr": 52.65,
+      "pr": 3.2,
       "br": 0.62,
-      "games": 557
+      "games": 566
     },
     "patchFlag": {
       "status": null,
@@ -1518,10 +1518,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 49.19,
-      "pr": 1.76,
+      "wr": 49.04,
+      "pr": 1.78,
       "br": 0.22,
-      "games": 307
+      "games": 314
     },
     "patchFlag": {
       "status": null,
@@ -1578,10 +1578,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 54.05,
-      "pr": 0.21,
+      "wr": 55.26,
+      "pr": 0.22,
       "br": 0.14,
-      "games": 37
+      "games": 38
     },
     "patchFlag": {
       "status": null,
@@ -1621,10 +1621,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 50.7,
+      "wr": 49.32,
       "pr": 0.41,
       "br": 0.85,
-      "games": 71
+      "games": 73
     },
     "patchFlag": {
       "status": null,
@@ -1664,10 +1664,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 52.88,
-      "pr": 2.39,
-      "br": 0.72,
-      "games": 416
+      "wr": 52.97,
+      "pr": 2.38,
+      "br": 0.71,
+      "games": 421
     },
     "patchFlag": {
       "status": "meta_up",
@@ -1708,10 +1708,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 48.36,
-      "pr": 3.66,
-      "br": 19.68,
-      "games": 639
+      "wr": 48.15,
+      "pr": 3.67,
+      "br": 19.64,
+      "games": 648
     },
     "patchFlag": {
       "status": null,
@@ -1752,10 +1752,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 49.62,
-      "pr": 5.99,
-      "br": 2.72,
-      "games": 1044
+      "wr": 49.53,
+      "pr": 6.0,
+      "br": 2.73,
+      "games": 1060
     },
     "patchFlag": {
       "status": null,
@@ -1850,10 +1850,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 48.88,
-      "pr": 6.39,
-      "br": 3.06,
-      "games": 1115
+      "wr": 48.93,
+      "pr": 6.37,
+      "br": 3.05,
+      "games": 1126
     },
     "patchFlag": {
       "status": null,
@@ -1950,10 +1950,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 50.92,
+      "wr": 50.9,
       "pr": 2.5,
-      "br": 19.61,
-      "games": 436
+      "br": 19.59,
+      "games": 442
     },
     "patchFlag": {
       "status": null,
@@ -1992,8 +1992,8 @@ window.BANPICK_DATA.top = {
     "tier": "3티어",
     "stats": {
       "wr": 51.6,
-      "pr": 1.08,
-      "br": 2.36,
+      "pr": 1.06,
+      "br": 2.37,
       "games": 188
     },
     "patchFlag": {
@@ -2038,10 +2038,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 51.38,
+      "wr": 51.09,
       "pr": 1.04,
-      "br": 4.69,
-      "games": 181
+      "br": 4.73,
+      "games": 184
     },
     "patchFlag": {
       "status": null,
@@ -2083,10 +2083,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 50.0,
+      "wr": 50.39,
       "pr": 0.73,
       "br": 0.57,
-      "games": 128
+      "games": 129
     },
     "patchFlag": {
       "status": null,
@@ -2126,10 +2126,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.13,
-      "pr": 2.42,
+      "wr": 52.21,
+      "pr": 2.43,
       "br": 0.14,
-      "games": 422
+      "games": 429
     },
     "patchFlag": {
       "status": "meta_up",
@@ -2198,10 +2198,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.28,
-      "pr": 5.53,
-      "br": 7.72,
-      "games": 964
+      "wr": 52.42,
+      "pr": 5.5,
+      "br": 7.69,
+      "games": 971
     },
     "patchFlag": {
       "status": null,
@@ -2254,10 +2254,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 47.65,
-      "pr": 8.78,
-      "br": 13.54,
-      "games": 1532
+      "wr": 47.62,
+      "pr": 8.79,
+      "br": 13.52,
+      "games": 1552
     },
     "patchFlag": {
       "status": null,
@@ -2298,10 +2298,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 46.73,
+      "wr": 47.37,
       "pr": 2.37,
       "br": 3.82,
-      "games": 413
+      "games": 418
     },
     "patchFlag": {
       "status": null,
@@ -2369,10 +2369,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 44.05,
-      "pr": 0.48,
-      "br": 0.14,
-      "games": 84
+      "wr": 45.35,
+      "pr": 0.49,
+      "br": 0.15,
+      "games": 86
     },
     "patchFlag": {
       "status": null,
@@ -2413,10 +2413,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 54.75,
-      "pr": 1.27,
+      "wr": 54.63,
+      "pr": 1.28,
       "br": 0.12,
-      "games": 221
+      "games": 227
     },
     "patchFlag": {
       "status": "meta_up",
@@ -2454,10 +2454,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 51.29,
-      "pr": 1.55,
+      "wr": 51.27,
+      "pr": 1.56,
       "br": 0.48,
-      "games": 271
+      "games": 275
     },
     "patchFlag": {
       "status": null,
@@ -2498,10 +2498,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 51.39,
-      "pr": 6.39,
-      "br": 25.08,
-      "games": 1115
+      "wr": 51.5,
+      "pr": 6.4,
+      "br": 25.07,
+      "games": 1130
     },
     "patchFlag": {
       "status": "meta_up",
@@ -2586,10 +2586,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 54.75,
+      "wr": 54.55,
       "pr": 1.81,
-      "br": 1.32,
-      "games": 316
+      "br": 1.33,
+      "games": 319
     },
     "patchFlag": {
       "status": null,
@@ -2644,10 +2644,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 55.45,
-      "pr": 0.58,
-      "br": 0.63,
-      "games": 101
+      "wr": 54.81,
+      "pr": 0.59,
+      "br": 0.62,
+      "games": 104
     },
     "patchFlag": {
       "status": null,
@@ -2688,10 +2688,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 49.59,
-      "pr": 4.24,
-      "br": 0.7,
-      "games": 740
+      "wr": 49.73,
+      "pr": 4.27,
+      "br": 0.72,
+      "games": 754
     },
     "patchFlag": {
       "status": "meta_up",
@@ -2748,10 +2748,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 48.69,
-      "pr": 9.22,
-      "br": 16.06,
-      "games": 1608
+      "wr": 48.86,
+      "pr": 9.2,
+      "br": 16.08,
+      "games": 1625
     },
     "patchFlag": {
       "status": null,
@@ -2877,10 +2877,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 47.15,
-      "pr": 0.71,
-      "br": 23.4,
-      "games": 123
+      "wr": 47.58,
+      "pr": 0.7,
+      "br": 23.38,
+      "games": 124
     },
     "patchFlag": {
       "status": "nerf",
@@ -2922,10 +2922,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 48.24,
-      "pr": 10.4,
-      "br": 23.33,
-      "games": 1814
+      "wr": 48.2,
+      "pr": 10.38,
+      "br": 23.45,
+      "games": 1834
     },
     "patchFlag": {
       "status": null,
@@ -3032,7 +3032,7 @@ window.BANPICK_DATA.top = {
     "tier": "3티어",
     "stats": {
       "wr": 52.41,
-      "pr": 1.07,
+      "pr": 1.06,
       "br": 0.88,
       "games": 187
     },
@@ -3075,10 +3075,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 51.5,
-      "pr": 5.53,
+      "wr": 51.58,
+      "pr": 5.56,
       "br": 1.3,
-      "games": 965
+      "games": 983
     },
     "patchFlag": {
       "status": null,
@@ -3134,10 +3134,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 52.0,
+      "wr": 51.49,
       "pr": 0.57,
       "br": 2.02,
-      "games": 100
+      "games": 101
     },
     "patchFlag": {
       "status": null,
@@ -3176,10 +3176,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 48.51,
-      "pr": 3.46,
-      "br": 2.8,
-      "games": 604
+      "wr": 48.44,
+      "pr": 3.45,
+      "br": 2.77,
+      "games": 609
     },
     "patchFlag": {
       "status": null,
@@ -3219,10 +3219,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 49.75,
-      "pr": 1.15,
+      "wr": 49.5,
+      "pr": 1.14,
       "br": 0.24,
-      "games": 201
+      "games": 202
     },
     "patchFlag": {
       "status": "buff",
@@ -3265,10 +3265,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 52.17,
+      "wr": 52.52,
       "pr": 0.79,
       "br": 0.44,
-      "games": 138
+      "games": 139
     },
     "patchFlag": {
       "status": null,
@@ -3351,10 +3351,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 48.16,
+      "wr": 48.48,
       "pr": 8.73,
-      "br": 5.37,
-      "games": 1522
+      "br": 5.35,
+      "games": 1543
     },
     "patchFlag": {
       "status": "buff",
@@ -3465,10 +3465,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 53.7,
-      "pr": 1.86,
-      "br": 0.69,
-      "games": 324
+      "wr": 52.85,
+      "pr": 1.88,
+      "br": 0.68,
+      "games": 333
     },
     "patchFlag": {
       "status": null,
@@ -3526,10 +3526,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 50.38,
-      "pr": 0.76,
+      "wr": 50.36,
+      "pr": 0.79,
       "br": 0.31,
-      "games": 133
+      "games": 139
     },
     "patchFlag": {
       "status": null,
@@ -3567,10 +3567,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 49.23,
+      "wr": 48.87,
       "pr": 0.75,
-      "br": 0.12,
-      "games": 130
+      "br": 0.13,
+      "games": 133
     },
     "patchFlag": {
       "status": null,
@@ -3608,10 +3608,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 54.32,
-      "pr": 2.52,
-      "br": 1.12,
-      "games": 440
+      "wr": 54.18,
+      "pr": 2.51,
+      "br": 1.14,
+      "games": 443
     },
     "patchFlag": {
       "status": null,
@@ -3668,10 +3668,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 51.08,
+      "wr": 50.97,
       "pr": 2.91,
       "br": 4.99,
-      "games": 507
+      "games": 514
     },
     "patchFlag": {
       "status": null,
@@ -3767,10 +3767,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 50.87,
-      "pr": 3.64,
-      "br": 4.78,
-      "games": 635
+      "wr": 51.01,
+      "pr": 3.63,
+      "br": 4.77,
+      "games": 641
     },
     "patchFlag": {
       "status": null,
@@ -3822,10 +3822,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 51.68,
+      "wr": 51.51,
       "pr": 5.63,
       "br": 5.85,
-      "games": 981
+      "games": 994
     },
     "patchFlag": {
       "status": null,
@@ -3924,10 +3924,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 47.55,
+      "wr": 48.06,
       "pr": 1.17,
-      "br": 2.02,
-      "games": 204
+      "br": 2.0,
+      "games": 206
     },
     "patchFlag": {
       "status": null,
