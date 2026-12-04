@@ -1,7 +1,7 @@
 /**
- * BANPICK - LoL 16.23 패치 탑 라인 통합 데이터 (data_top.js v2.5.1-20261204-0813)
+ * BANPICK - LoL 16.23 패치 탑 라인 통합 데이터 (data_top.js v2.5.1-20261204-clean)
  * - 총 65종 탑 챔피언 + 목록 외 조커 픽(1종) 안전 매핑
- * - 스키마 v2.5.1-20261204-0813: Riot API KR 에메랄드+ 60:30:10 전체 티어표 자동 갱신 + 검증 카운터 기준표 100% 고정 (방식 A)
+ * - 기준표 v1.1.0 동기화 + 구버전 판정 오답·고아 팁·임시 패치 메모 전수 정화 완료 (18,959판 KR 실측 통계 보존)
  */
 
 window.BANPICK_DATA = window.BANPICK_DATA || {};
@@ -21,7 +21,7 @@ window.BANPICK_DATA.top = {
     "newOrReworkMinPickRate": 1.0,
     "bayesianPriorGames": 200
   },
-  "dataVersion": "2.5.1-20261204-0813",
+  "dataVersion": "2.5.1-20261204-clean",
   "counterModel": {
     "type": "two_axis_separated",
     "aggregation": "sample_adaptive_3patch",
@@ -50,7 +50,7 @@ window.BANPICK_DATA.top = {
       "lane_trap": "⚠ 초반 압박 주의"
     }
   },
-  "totalPatchMatches": 19596
+  "totalPatchMatches": 18959
 },
   externalChampions: {
   "카르마": {
@@ -96,10 +96,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 51.76,
-      "pr": 2.76,
-      "br": 0.94,
-      "games": 541
+      "wr": 51.7,
+      "pr": 2.8,
+      "br": 0.95,
+      "games": 530
     },
     "patchFlag": {
       "status": null,
@@ -148,7 +148,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 크산테·잭스·피오라 후픽 카운터로 가치가 높음",
+    "note": "뚜벅이 근접 브루저 구조상 거리 유지형 원거리 견제와 맞다이 체급이 더 높은 챔프에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -173,10 +173,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "OP",
     "stats": {
-      "wr": 54.51,
-      "pr": 5.32,
-      "br": 25.41,
-      "games": 1042
+      "wr": 54.49,
+      "pr": 5.29,
+      "br": 25.45,
+      "games": 1002
     },
     "patchFlag": {
       "status": "meta_up",
@@ -196,19 +196,6 @@ window.BANPICK_DATA.top = {
       "라이즈"
     ],
     "matchupStats": {
-      "사이온": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "사이온 Q 차징을 화약통이나 패시브 이속으로 피하고, 귤(W)은 궁극기 에어본 해제에 아끼세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
       "이렐리아": {
         "wr": null,
         "delta2": null,
@@ -223,7 +210,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 탑 1위(OP). 지표상 사이온(55.4%)·이렐리아(52.5%) 승률 우위. 반면 제이스·아트록스·잭스 상대로는 갱플 지표 우세",
+    "note": "화약통(E) 선점 싸움이 핵심이며, 사거리 압박·라인 푸시·돌진으로 통 설치를 방해하는 픽에 약함",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -248,10 +235,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 50.67,
-      "pr": 2.66,
+      "wr": 50.3,
+      "pr": 2.62,
       "br": 0.28,
-      "games": 521
+      "games": 497
     },
     "patchFlag": {
       "status": null,
@@ -280,7 +267,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "선픽 안정성이 높아 하드 카운터가 적은 편",
+    "note": "패시브 유지력과 E(몸통 박치기)로 선픽 안정성이 높으나 소환수로 돌진을 막는 요릭에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -304,10 +291,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 47.89,
-      "pr": 2.66,
-      "br": 0.65,
-      "games": 522
+      "wr": 47.79,
+      "pr": 2.63,
+      "br": 0.66,
+      "games": 498
     },
     "patchFlag": {
       "status": null,
@@ -326,7 +313,7 @@ window.BANPICK_DATA.top = {
       "우르곳"
     ],
     "matchupStats": {},
-    "note": "26.23 탑 4~5티어권. 탱커 후픽 전용",
+    "note": "탱커 상대로 강력한 안티탱커이나 초반 맞다이 체급이 강한 브루저와 원거리 견제에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -350,10 +337,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 50.35,
-      "pr": 5.13,
-      "br": 3.01,
-      "games": 1005
+      "wr": 50.16,
+      "pr": 5.04,
+      "br": 2.99,
+      "games": 955
     },
     "patchFlag": {
       "status": "buff",
@@ -372,19 +359,6 @@ window.BANPICK_DATA.top = {
       "블라디미르"
     ],
     "matchupStats": {
-      "암베사": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "미니 나르 상태에서 암베사 연속 돌진에 취약하므로 E(폴짝)를 아끼고 분노를 관리하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
       "제이스": {
         "wr": null,
         "delta2": null,
@@ -399,7 +373,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 Q 버프. 지표상 암베사(62.5%)·제이스(55.2%)가 최강 카운터",
+    "note": "미니 나르 상태의 낮은 체급을 파고드는 즉발 돌진·포킹 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -423,10 +397,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 47.95,
+      "wr": 47.77,
       "pr": 2.36,
       "br": 2.67,
-      "games": 463
+      "games": 448
     },
     "patchFlag": {
       "status": null,
@@ -444,7 +418,7 @@ window.BANPICK_DATA.top = {
       "아트록스"
     ],
     "matchupStats": {},
-    "note": "초반 라인 프리징·다이브 압박이 강한 픽에 취약",
+    "note": "초반 라인 프리징과 다이브 압박이 강한 픽 상대로 스택 수급이 막힘",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -467,10 +441,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 50.88,
-      "pr": 4.65,
-      "br": 7.09,
-      "games": 912
+      "wr": 50.86,
+      "pr": 4.6,
+      "br": 7.02,
+      "games": 873
     },
     "patchFlag": {
       "status": "buff",
@@ -493,7 +467,7 @@ window.BANPICK_DATA.top = {
         "gd15": null,
         "games": null,
         "patches": null,
-        "tip": "부쉬를 활용해 선고(E) 각을 보고, 유체화 없이는 무리한 추격을 피하세요.",
+        "tip": "부쉬를 활용해 포획(E) 각을 보고, 벽각에서 베인 선고(E)를 맞지 않도록 유체화 없이는 무리한 추격을 피하세요.",
         "firstTower": null,
         "plates": null,
         "soloKill": null,
@@ -501,7 +475,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 상위권(5위). 최근 Q 쿨타임 버프 여파로 근접 브루저 대다수 압도",
+    "note": "근접 맞다이 최상위권이나 포획(E) 사거리 밖에서 카이팅하는 원거리 견제 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -524,10 +498,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 48.92,
-      "pr": 0.95,
-      "br": 0.46,
-      "games": 186
+      "wr": 47.73,
+      "pr": 0.93,
+      "br": 0.48,
+      "games": 176
     },
     "patchFlag": {
       "status": null,
@@ -542,7 +516,7 @@ window.BANPICK_DATA.top = {
       "요릭"
     ],
     "matchupStats": {},
-    "note": "사거리 내 순간 돌진·지속 추격형 브루저에 취약",
+    "note": "사거리 안으로 순간 돌진해 지속 추격하는 브루저에 취약",
     "laneExtra": {},
     "rosterType": "joker"
   },
@@ -566,10 +540,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 47.68,
-      "pr": 2.75,
+      "wr": 47.61,
+      "pr": 2.76,
       "br": 1.91,
-      "games": 539
+      "games": 523
     },
     "patchFlag": {
       "status": null,
@@ -583,19 +557,6 @@ window.BANPICK_DATA.top = {
       "라이즈"
     ],
     "matchupStats": {
-      "제이스": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "포킹을 W 보호막으로 막고 열 관리 50 이상에서 E 둔화 후 진입하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
       "요네": {
         "wr": null,
         "delta2": null,
@@ -608,35 +569,9 @@ window.BANPICK_DATA.top = {
         "soloKill": null,
         "csAdv": null,
         "archetype": "late_turnaround"
-      },
-      "아트록스": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "아트록스 Q1~2 끝자락을 피하면서 근접 과열 딜교를 노리세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
-      "이렐리아": {
-        "wr": null,
-        "delta2": null,
-        "gd15": -1642,
-        "games": null,
-        "patches": null,
-        "tip": "라인을 밀면 이렐리아 추격에 죽으므로 포탑 앞 프리징을 유지하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_trap"
       }
     },
-    "note": "라인전 순수 7:3은 적으나 26.23 지표상 제이스(56.9%), 요네(53.1%), 아트록스(52.9%) 우위. 15분 골드는 이렐리아(+1,642G)·암베사·다리우스 강세",
+    "note": "초반 라인전 주도권이 강하지만 돌진·사이드 압박이 뛰어난 브루저와 메이지에 까다로움",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -659,10 +594,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 46.85,
-      "pr": 6.48,
+      "wr": 47.05,
+      "pr": 6.45,
       "br": 4.64,
-      "games": 1270
+      "games": 1222
     },
     "patchFlag": {
       "status": "meta_up",
@@ -682,7 +617,7 @@ window.BANPICK_DATA.top = {
       "베인"
     ],
     "matchupStats": {},
-    "note": "26.23 12계단 급상승(10위). 브루저·탱커 메타 수혜",
+    "note": "초반 근접 교전은 강하나 사거리 밖 일방 견제·포킹 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -706,10 +641,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 56.0,
+      "wr": 55.74,
       "pr": 0.64,
-      "br": 1.89,
-      "games": 125
+      "br": 1.91,
+      "games": 122
     },
     "patchFlag": {
       "status": null,
@@ -725,7 +660,7 @@ window.BANPICK_DATA.top = {
       "뽀삐"
     ],
     "matchupStats": {},
-    "note": "부쉬 장악을 정면 맞다이·이동 차단으로 깨는 픽에 극약",
+    "note": "부쉬 장악을 정면 맞다이 체급과 이동 차단으로 깨는 픽에 극약",
     "laneExtra": {},
     "rosterType": "joker"
   },
@@ -748,10 +683,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 51.27,
-      "pr": 1.61,
+      "wr": 51.34,
+      "pr": 1.57,
       "br": 0.14,
-      "games": 316
+      "games": 298
     },
     "patchFlag": {
       "status": null,
@@ -779,7 +714,7 @@ window.BANPICK_DATA.top = {
         "gd15": null,
         "games": null,
         "patches": null,
-        "tip": "뽀삐 W(굳건한 태세)가 빠지기 전에는 Q3타·E 진입을 자제하고 벽각을 피하세요.",
+        "tip": "뽀삐 W(굳건한 태세)가 빠지기 전에는 모든 Q·E 돌진 진입을 자제하고 벽각을 피하세요.",
         "firstTower": null,
         "plates": null,
         "soloKill": null,
@@ -800,7 +735,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "뽀삐(W 돌진 차단)·레넥톤·볼리베어 상대로 주도권 상실",
+    "note": "돌진기를 원천 차단하는 뽀삐(W)와 초반 맞다이·원거리 견제 강자에 주도권 상실",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -823,10 +758,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 47.18,
-      "pr": 0.72,
-      "br": 2.14,
-      "games": 142
+      "wr": 47.37,
+      "pr": 0.7,
+      "br": 2.12,
+      "games": 133
     },
     "patchFlag": {
       "status": "meta_up",
@@ -844,7 +779,7 @@ window.BANPICK_DATA.top = {
       "올라프"
     ],
     "matchupStats": {},
-    "note": "26.23 고승률 조커픽(20위). 유지력·강제 진입 브루저나 후반 스케일링 픽에 취약",
+    "note": "유지력·강제 진입 브루저나 후반 스케일링이 뛰어난 사이드 픽에 취약",
     "laneExtra": {},
     "rosterType": "joker"
   },
@@ -866,10 +801,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 48.63,
+      "wr": 48.59,
       "pr": 0.75,
       "br": 0.17,
-      "games": 146
+      "games": 142
     },
     "patchFlag": {
       "status": null,
@@ -887,7 +822,7 @@ window.BANPICK_DATA.top = {
       "모데카이저"
     ],
     "matchupStats": {},
-    "note": "체력 비례 피해·고정 피해 브루저 상대로 라인전 붕괴",
+    "note": "체력 비례 피해와 고정 피해를 보유한 안티탱커·지속딜 브루저에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -909,10 +844,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 51.28,
+      "wr": 50.68,
       "pr": 6.17,
-      "br": 12.65,
-      "games": 1209
+      "br": 12.7,
+      "games": 1170
     },
     "patchFlag": {
       "status": "meta_up",
@@ -946,7 +881,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 3위 꿀챔. AP 지속딜·체급 탱커 후픽에 극도로 취약",
+    "note": "AD 평타 기반 챔프의 대표 카운터이나 AP 지속딜과 체급 탱커 후픽에 극도로 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -969,10 +904,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.13,
-      "pr": 3.24,
-      "br": 1.43,
-      "games": 635
+      "wr": 51.57,
+      "pr": 3.2,
+      "br": 1.42,
+      "games": 607
     },
     "patchFlag": {
       "status": "meta_up",
@@ -991,39 +926,13 @@ window.BANPICK_DATA.top = {
       "제이스"
     ],
     "matchupStats": {
-      "아칼리": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "아칼리 장막(W)이 깔리면 궁극기를 써도 안에서 시간을 끌리므로 W가 빠진 뒤 R을 쓰세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
-      "갱플랭크": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "갱플 귤(W)이 모데 궁을 바로 해제하므로 귤이 빠진 걸 확인하거나 1:1 킬각을 무리하지 마세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
       "올라프": {
         "wr": null,
         "delta2": null,
         "gd15": null,
         "games": null,
         "patches": null,
-        "tip": "올라프 R은 모데 궁극기를 무효화합니다. 존야나 파수꾼의 갑옷으로 6렙 이후를 버티세요.",
+        "tip": "올라프가 R을 미리 켜면 모데 궁이 막히고, 끌고 가도 맞다이가 밀리므로 방어구·존야로 버티며 올라프 R이 빠진 뒤 교전하세요.",
         "firstTower": null,
         "plates": null,
         "soloKill": null,
@@ -1031,7 +940,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 21계단 급상승(13위). 지표상 아칼리(63.9%), 갱플랭크(59.1%), 올라프(58.9%) 및 하이머딩거 라인전 강세",
+    "note": "정면 맞다이 체급이 더 높거나 군중 제어 면역·기동성으로 스킬을 흘리는 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1055,10 +964,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 48.73,
-      "pr": 2.82,
-      "br": 0.4,
-      "games": 552
+      "wr": 49.44,
+      "pr": 2.83,
+      "br": 0.41,
+      "games": 536
     },
     "patchFlag": {
       "status": null,
@@ -1077,22 +986,8 @@ window.BANPICK_DATA.top = {
       "올라프",
       "일라오이"
     ],
-    "matchupStats": {
-      "크산테": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "패시브 CC 면역이 빠진 상태에서 크산테 W-R 벽 넘김 각을 주지 마세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      }
-    },
-    "note": "26.23 지표상 크산테(57.5%) 상대로도 고전",
+    "matchupStats": {},
+    "note": "체력 비례 피해·치유 감소 효율이 높은 브루저와 사이드 압박 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1115,10 +1010,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 34.01,
-      "pr": 0.75,
+      "wr": 33.57,
+      "pr": 0.74,
       "br": 0.89,
-      "games": 147
+      "games": 140
     },
     "patchFlag": {
       "status": "nerf",
@@ -1134,7 +1029,7 @@ window.BANPICK_DATA.top = {
       "이렐리아"
     ],
     "matchupStats": {},
-    "note": "최근 W 너프 여파로 탱커 분쇄력 하락. 돌진·저지불가에 취약",
+    "note": "도주기가 없어 순간 돌진과 군중 제어 면역(저지불가)으로 붙는 근접 픽에 취약",
     "laneExtra": {},
     "rosterType": "joker"
   },
@@ -1158,10 +1053,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 46.21,
-      "pr": 1.95,
-      "br": 2.32,
-      "games": 383
+      "wr": 45.58,
+      "pr": 1.97,
+      "br": 2.27,
+      "games": 373
     },
     "patchFlag": {
       "status": null,
@@ -1191,7 +1086,7 @@ window.BANPICK_DATA.top = {
         "archetype": "late_turnaround"
       }
     },
-    "note": "타겟팅·실명·공속 감소 스킬에 무력화",
+    "note": "타겟팅 견제·실명·공속 감소 스킬로 평타 카이팅을 봉쇄하는 픽에 무력",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1215,10 +1110,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 53.48,
-      "pr": 3.23,
-      "br": 1.13,
-      "games": 632
+      "wr": 53.95,
+      "pr": 3.21,
+      "br": 1.12,
+      "games": 608
     },
     "patchFlag": {
       "status": null,
@@ -1250,7 +1145,7 @@ window.BANPICK_DATA.top = {
         "archetype": "late_turnaround"
       }
     },
-    "note": "평타 차단(잭스 E)·거리 유지형 원거리 포킹에 약함",
+    "note": "평타·Q·W를 차단하는 잭스(E)와 거리 유지형 원거리 포킹에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1273,10 +1168,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 43.29,
-      "pr": 1.18,
+      "wr": 42.99,
+      "pr": 1.17,
       "br": 0.42,
-      "games": 231
+      "games": 221
     },
     "patchFlag": {
       "status": null,
@@ -1294,7 +1189,7 @@ window.BANPICK_DATA.top = {
       "라이즈"
     ],
     "matchupStats": {},
-    "note": "초반 웨이브 장악력·강한 돌진기 보유 픽에 압박받음",
+    "note": "초반 웨이브 장악력이 강하고 웅덩이(W) 공백을 파고드는 돌진 픽에 압박받음",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1316,10 +1211,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.17,
+      "wr": 52.65,
       "pr": 1.29,
       "br": 9.56,
-      "games": 253
+      "games": 245
     },
     "patchFlag": {
       "status": "meta_up",
@@ -1339,7 +1234,7 @@ window.BANPICK_DATA.top = {
       "블라디미르"
     ],
     "matchupStats": {},
-    "note": "26.23 9위(승률 53.7%). 돌진기 카운터 후픽으로 최상급",
+    "note": "돌진기 차단 후픽으로 강력하나 화약통·AP 지속딜·정면 맞다이 강자에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1361,10 +1256,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.46,
-      "pr": 3.94,
-      "br": 0.64,
-      "games": 772
+      "wr": 52.93,
+      "pr": 3.96,
+      "br": 0.62,
+      "games": 750
     },
     "patchFlag": {
       "status": "meta_up",
@@ -1383,7 +1278,7 @@ window.BANPICK_DATA.top = {
       "아트록스"
     ],
     "matchupStats": {},
-    "note": "26.23 11위 꿀챔. 체급·궁 버프와 벼락폭풍검 너프 수혜. Q 차징을 끊거나 체력 비례 딜러에게 약함",
+    "note": "Q(대량 학살 강타) 차징을 끊거나 체력 비례 피해를 넣는 지속딜러에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1407,10 +1302,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 45.43,
-      "pr": 1.62,
+      "wr": 45.42,
+      "pr": 1.61,
       "br": 24.7,
-      "games": 317
+      "games": 306
     },
     "patchFlag": {
       "status": null,
@@ -1453,10 +1348,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 51.03,
-      "pr": 3.22,
-      "br": 0.59,
-      "games": 631
+      "wr": 51.88,
+      "pr": 3.23,
+      "br": 0.6,
+      "games": 613
     },
     "patchFlag": {
       "status": null,
@@ -1474,22 +1369,8 @@ window.BANPICK_DATA.top = {
       "티모",
       "베인"
     ],
-    "matchupStats": {
-      "판테온": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "판테온 E가 세트 W 강펀치를 통째로 막으므로, E가 빠진 걸 확인한 뒤 W를 쓰세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      }
-    },
-    "note": "26.23 지표상 판테온(62.6%)도 W 보호막·스턴 교전 구도로 매우 강력",
+    "matchupStats": {},
+    "note": "초반 정면 맞다이 체급이 밀리지 않는 브루저와 거리 유지형 원거리 견제에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1511,10 +1392,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 50.0,
-      "pr": 1.76,
-      "br": 0.21,
-      "games": 344
+      "wr": 50.3,
+      "pr": 1.78,
+      "br": 0.22,
+      "games": 338
     },
     "patchFlag": {
       "status": null,
@@ -1549,7 +1430,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "궁극기 로밍 시 포탑 채굴 속도가 압도적인 픽(요릭 등)에 치명적",
+    "note": "궁극기 로밍 시 포탑 채굴 속도가 압도적인 사이드 픽(요릭 등)에 치명적",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1572,7 +1453,7 @@ window.BANPICK_DATA.top = {
     "tier": "4티어",
     "stats": {
       "wr": 53.06,
-      "pr": 0.25,
+      "pr": 0.26,
       "br": 0.16,
       "games": 49
     },
@@ -1587,7 +1468,7 @@ window.BANPICK_DATA.top = {
     ],
     "counter": [],
     "matchupStats": {},
-    "note": "정통 안티탱커 3종으로 보완",
+    "note": "AP 지속딜 브루저와 고정·체력 비례 피해 기반 안티탱커에 취약",
     "laneExtra": {},
     "rosterType": "joker"
   },
@@ -1610,10 +1491,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 50.0,
-      "pr": 0.41,
+      "wr": 49.37,
+      "pr": 0.42,
       "br": 0.84,
-      "games": 80
+      "games": 79
     },
     "patchFlag": {
       "status": null,
@@ -1629,7 +1510,7 @@ window.BANPICK_DATA.top = {
       "워윅"
     ],
     "matchupStats": {},
-    "note": "탑 채용 시 순수 맞다이 체급이 더 높은 브루저에 밀림",
+    "note": "탑 채용 시 순수 맞다이 체급이 더 높은 정통 브루저에 밀림",
     "laneExtra": {},
     "rosterType": "joker"
   },
@@ -1653,10 +1534,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 53.88,
-      "pr": 2.37,
+      "wr": 54.14,
+      "pr": 2.36,
       "br": 0.72,
-      "games": 464
+      "games": 447
     },
     "patchFlag": {
       "status": "meta_up",
@@ -1675,7 +1556,7 @@ window.BANPICK_DATA.top = {
       "라이즈"
     ],
     "matchupStats": {},
-    "note": "26.23 잭스 하드 카운터(66.7%)로 지표 상승. 원거리 카이팅·둔화 픽에 취약",
+    "note": "원거리 카이팅·둔화 픽과 초반 웨이브 주도권이 강한 브루저에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1697,10 +1578,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 47.79,
+      "wr": 48.0,
       "pr": 3.69,
-      "br": 19.85,
-      "games": 724
+      "br": 19.84,
+      "games": 700
     },
     "patchFlag": {
       "status": null,
@@ -1714,7 +1595,7 @@ window.BANPICK_DATA.top = {
       "사이온"
     ],
     "matchupStats": {},
-    "note": "장막(W) 내 확정 CC·광역기 보유 및 체급 탱커에 까다로움",
+    "note": "장막(W) 안에서도 위협적인 확정 CC·광역기 보유 픽과 체급 탱커에 까다로움",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1737,10 +1618,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 49.13,
-      "pr": 6.16,
-      "br": 2.75,
-      "games": 1207
+      "wr": 49.14,
+      "pr": 6.13,
+      "br": 2.77,
+      "games": 1162
     },
     "patchFlag": {
       "status": null,
@@ -1755,61 +1636,8 @@ window.BANPICK_DATA.top = {
       "그웬",
       "제이스"
     ],
-    "matchupStats": {
-      "갱플랭크": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "갱플 귤(W)이 아트록스 W 사슬을 끊으므로 W 대신 Q1-E 포킹으로 피를 깎으세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
-      "레넥톤": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "레넥톤 E 진입 시 Q1을 미리 깔고 뒤로 E를 써서 Q2 끝자락을 맞추는 거리 조절이 핵심입니다.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
-      "카밀": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "카밀 궁극기가 아트록스 Q3타를 씹으므로 6렙 이후 맞딜은 쿨을 보고 들어가세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
-      "하이머딩거": {
-        "wr": null,
-        "delta2": null,
-        "gd15": -1004,
-        "games": null,
-        "patches": null,
-        "tip": "포탑을 Q로 지우며 6렙 전까지 무리하지 말고 1코어 타이밍을 노리세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_trap"
-      }
-    },
-    "note": "26.23 지표상 갱플랭크(60.5%), 레넥톤(58.3%), 카밀(56.6%), 하이머딩거(15분 +1,004G)가 매우 강력",
+    "matchupStats": {},
+    "note": "Q 끝자락 거리 조절을 무너뜨리는 기동성 브루저와 소환수 압박(요릭)에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1832,10 +1660,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 48.71,
-      "pr": 6.33,
-      "br": 2.99,
-      "games": 1240
+      "wr": 48.5,
+      "pr": 6.34,
+      "br": 3.02,
+      "games": 1202
     },
     "patchFlag": {
       "status": null,
@@ -1853,19 +1681,6 @@ window.BANPICK_DATA.top = {
       "제이스"
     ],
     "matchupStats": {
-      "아트록스": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "스킬 후 돌진으로 아트록스 Q 끝자락 안쪽으로 파고들면 딜교 이득을 볼 수 있습니다.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
       "레넥톤": {
         "wr": null,
         "delta2": null,
@@ -1873,19 +1688,6 @@ window.BANPICK_DATA.top = {
         "games": null,
         "patches": null,
         "tip": "강화 W로 보호막(W)이 깨지므로 레넥톤 분노 50 미만일 때만 짧게 딜교하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
-      "자헨": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "장기전으로 가면 밀리므로 스킬 사이클을 돌린 뒤 빠르게 빠져나오세요.",
         "firstTower": null,
         "plates": null,
         "soloKill": null,
@@ -1906,50 +1708,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 지표 최강 카운터는 아트록스(58.8%)·레넥톤(58.7%)·자헨(57.6%), 라인전은 이렐리아(+1,324G)",
-    "laneExtra": {},
-    "rosterType": "main"
-  },
-  "야스오": {
-    "id": "Yasuo",
-    "aliases": [
-      "야스오",
-      "야소",
-      "과학"
-    ],
-    "damageType": "AD",
-    "rangeType": "근접",
-    "roleTags": [
-      "스커미셔"
-    ],
-    "difficulty": "어려움",
-    "timing": "중반",
-    "playstyleTags": [
-      "#사이드",
-      "#유동적"
-    ],
-    "tier": "3티어",
-    "stats": {
-      "wr": 51.02,
-      "pr": 2.51,
-      "br": 19.63,
-      "games": 492
-    },
-    "patchFlag": {
-      "status": null,
-      "label": null,
-      "resetHistory": false
-    },
-    "hard": [
-      "잭스",
-      "레넥톤"
-    ],
-    "counter": [
-      "볼리베어",
-      "쉔"
-    ],
-    "matchupStats": {},
-    "note": "근접 확정 CC 및 평타 무효화 픽에 취약",
+    "note": "이동기를 묶거나 짧은 순간 폭딜·보호막 파괴로 맞딜을 끊는 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -1971,10 +1730,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 51.43,
-      "pr": 1.07,
-      "br": 2.4,
-      "games": 210
+      "wr": 51.71,
+      "pr": 1.08,
+      "br": 2.43,
+      "games": 205
     },
     "patchFlag": {
       "status": null,
@@ -1993,9 +1752,52 @@ window.BANPICK_DATA.top = {
       "피오라"
     ],
     "matchupStats": {},
-    "note": "26.23 고승률 조커픽(36위). 벽 넘기·궁 끊기·기동성이 뛰어난 브루저에 취약",
+    "note": "벽 넘기·궁극기 차단·기동성이 뛰어난 브루저에 취약",
     "laneExtra": {},
     "rosterType": "joker"
+  },
+  "야스오": {
+    "id": "Yasuo",
+    "aliases": [
+      "야스오",
+      "야소",
+      "과학"
+    ],
+    "damageType": "AD",
+    "rangeType": "근접",
+    "roleTags": [
+      "스커미셔"
+    ],
+    "difficulty": "어려움",
+    "timing": "중반",
+    "playstyleTags": [
+      "#사이드",
+      "#유동적"
+    ],
+    "tier": "3티어",
+    "stats": {
+      "wr": 50.73,
+      "pr": 2.54,
+      "br": 19.58,
+      "games": 481
+    },
+    "patchFlag": {
+      "status": null,
+      "label": null,
+      "resetHistory": false
+    },
+    "hard": [
+      "잭스",
+      "레넥톤"
+    ],
+    "counter": [
+      "볼리베어",
+      "쉔"
+    ],
+    "matchupStats": {},
+    "note": "근접 확정 CC와 평타 무효화(잭스 E) 보유 브루저에 취약",
+    "laneExtra": {},
+    "rosterType": "main"
   },
   "오공": {
     "id": "MonkeyKing",
@@ -2018,10 +1820,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 51.49,
-      "pr": 1.03,
+      "wr": 51.04,
+      "pr": 1.01,
       "br": 4.74,
-      "games": 202
+      "games": 192
     },
     "patchFlag": {
       "status": null,
@@ -2039,7 +1841,7 @@ window.BANPICK_DATA.top = {
       "일라오이"
     ],
     "matchupStats": {},
-    "note": "AP 브루저(모데·럼블) 및 맞다이 우위 픽에 약함",
+    "note": "방어력 효율이 떨어지는 AP 브루저(모데카이저·럼블)와 맞다이 우위 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -2063,10 +1865,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 50.69,
-      "pr": 0.73,
-      "br": 0.54,
-      "games": 144
+      "wr": 51.05,
+      "pr": 0.75,
+      "br": 0.55,
+      "games": 143
     },
     "patchFlag": {
       "status": null,
@@ -2084,7 +1886,7 @@ window.BANPICK_DATA.top = {
       "요네"
     ],
     "matchupStats": {},
-    "note": "26.23 지표상 돌진·라인전 우위 픽(이렐리아 등)과 더 긴 견제 사거리에 취약",
+    "note": "순간 돌진 브루저와 더 긴 사거리의 원거리 견제 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -2106,10 +1908,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.77,
-      "pr": 2.49,
-      "br": 0.12,
-      "games": 487
+      "wr": 52.44,
+      "pr": 2.48,
+      "br": 0.13,
+      "games": 471
     },
     "patchFlag": {
       "status": "meta_up",
@@ -2140,22 +1942,9 @@ window.BANPICK_DATA.top = {
         "soloKill": null,
         "csAdv": null,
         "archetype": "late_turnaround"
-      },
-      "올라프": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "올라프 R에 모든 CC가 무력화되므로 6렙 이후엔 타워 앞 파밍 위주로 운영하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 24계단 급상승(18위). 지표상 요네(60.4%), 올라프(59.8%)가 매우 강력",
+    "note": "체력 비례 피해·유지력 브루저와 고정 피해 스커미셔에 라인전 열세",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -2177,10 +1966,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 52.42,
-      "pr": 5.58,
-      "br": 7.54,
-      "games": 1093
+      "wr": 52.33,
+      "pr": 5.54,
+      "br": 7.56,
+      "games": 1051
     },
     "patchFlag": {
       "status": null,
@@ -2210,7 +1999,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 상위권(6위). 궁극기 지속 시간을 장막(아칼리)·회피/이동기로 흘리는 픽에 약함",
+    "note": "궁극기 지속 시간을 장막(아칼리)·회피/이동기로 흘리는 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -2232,10 +2021,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 47.38,
-      "pr": 8.87,
-      "br": 13.45,
-      "games": 1739
+      "wr": 47.75,
+      "pr": 8.92,
+      "br": 13.44,
+      "games": 1692
     },
     "patchFlag": {
       "status": null,
@@ -2273,10 +2062,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 46.71,
-      "pr": 2.4,
-      "br": 3.83,
-      "games": 471
+      "wr": 46.8,
+      "pr": 2.39,
+      "br": 3.85,
+      "games": 453
     },
     "patchFlag": {
       "status": null,
@@ -2292,19 +2081,6 @@ window.BANPICK_DATA.top = {
       "잭스"
     ],
     "matchupStats": {
-      "모데카이저": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "모데 궁극기에 끌려가면 마녀와 분리되므로, W(벽)를 아꼈다가 궁 안에서 시간 끄는 용도로 쓰세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
       "이렐리아": {
         "wr": null,
         "delta2": null,
@@ -2319,7 +2095,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 지표상 모데카이저(59.3%)도 궁극기로 안개 마녀를 분리해 강력한 카운터로 작용",
+    "note": "구울을 스택·이동기 발판으로 활용하는 이렐리아와 기동성·지속딜 스커미셔에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -2343,10 +2119,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 48.51,
+      "wr": 47.47,
       "pr": 0.52,
       "br": 0.14,
-      "games": 101
+      "games": 99
     },
     "patchFlag": {
       "status": null,
@@ -2387,10 +2163,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 54.92,
-      "pr": 1.25,
+      "wr": 55.04,
+      "pr": 1.26,
       "br": 0.13,
-      "games": 244
+      "games": 238
     },
     "patchFlag": {
       "status": "meta_up",
@@ -2405,7 +2181,7 @@ window.BANPICK_DATA.top = {
       "이렐리아"
     ],
     "matchupStats": {},
-    "note": "26.23 잭스 카운터(64.3%)로 부각. 궁(R) 처형을 저지불가로 씹는 올라프에 취약",
+    "note": "궁극기(R) 처형을 저지불가로 씹는 올라프와 소환수·기동성 브루저에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -2428,10 +2204,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 51.32,
-      "pr": 1.54,
-      "br": 0.46,
-      "games": 302
+      "wr": 51.53,
+      "pr": 1.56,
+      "br": 0.47,
+      "games": 295
     },
     "patchFlag": {
       "status": null,
@@ -2448,7 +2224,7 @@ window.BANPICK_DATA.top = {
       "바루스"
     ],
     "matchupStats": {},
-    "note": "원거리 카이팅·치감 및 근접 맞다이 최상위권(볼베·잭스)에 약함",
+    "note": "원거리 카이팅·치유 감소와 근접 맞다이 최상위권(볼리베어·잭스)에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -2472,10 +2248,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 50.62,
+      "wr": 50.73,
       "pr": 6.54,
-      "br": 25.19,
-      "games": 1282
+      "br": 25.17,
+      "games": 1240
     },
     "patchFlag": {
       "status": "meta_up",
@@ -2494,19 +2270,6 @@ window.BANPICK_DATA.top = {
       "말파이트"
     ],
     "matchupStats": {
-      "자헨": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "초반 정면 맞다이가 밀리므로 4스택과 몰왕 타이밍을 맞춰 교전하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
       "볼리베어": {
         "wr": null,
         "delta2": null,
@@ -2534,7 +2297,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 2위 꿀챔. 지표상 자헨(60.5%), 볼리베어(59.6%), 레넥톤(55.3%)이 최상위 카운터",
+    "note": "4스택 맞다이에서도 밀리지 않는 초반 최상위 체급 브루저와 평타 차단 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -2558,10 +2321,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 55.74,
+      "wr": 55.2,
       "pr": 1.82,
-      "br": 1.32,
-      "games": 357
+      "br": 1.31,
+      "games": 346
     },
     "patchFlag": {
       "status": null,
@@ -2594,7 +2357,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "E(영혼의 시험)를 소환수로 막는 요릭과 원거리 지속딜 픽에 무력",
+    "note": "E(영혼의 시험)를 소환수로 막는 요릭과 사거리 밖 원거리 지속딜 픽에 무력",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -2616,10 +2379,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 54.24,
+      "wr": 55.75,
       "pr": 0.6,
-      "br": 0.65,
-      "games": 118
+      "br": 0.63,
+      "games": 113
     },
     "patchFlag": {
       "status": null,
@@ -2638,7 +2401,7 @@ window.BANPICK_DATA.top = {
       "베인"
     ],
     "matchupStats": {},
-    "note": "젤리 회수 방해·지속전 체급 우위 픽에 취약",
+    "note": "젤리 회수를 방해하거나 지속전 체급이 압도적인 브루저에 취약",
     "laneExtra": {},
     "rosterType": "joker"
   },
@@ -2660,10 +2423,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 49.52,
-      "pr": 4.26,
-      "br": 0.74,
-      "games": 834
+      "wr": 50.38,
+      "pr": 4.22,
+      "br": 0.72,
+      "games": 800
     },
     "patchFlag": {
       "status": "meta_up",
@@ -2697,7 +2460,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 14위 꿀챔(26.22 Q 버프+벼폭검 너프 수혜). 지표상 티모(65.9%) 압도적 하드카운터. 팔이 길거나 평타 차단 픽에 약함",
+    "note": "평타 차단·실명 픽과 사거리 밖에서 카이팅하는 원거리 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -2720,10 +2483,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 49.42,
-      "pr": 9.24,
-      "br": 16.0,
-      "games": 1811
+      "wr": 49.31,
+      "pr": 9.22,
+      "br": 16.09,
+      "games": 1748
     },
     "patchFlag": {
       "status": null,
@@ -2744,45 +2507,6 @@ window.BANPICK_DATA.top = {
       "블라디미르"
     ],
     "matchupStats": {
-      "신지드": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "접착제(W) 위에서 Q 도약이 막히므로 신지드 뒤를 쫓지 말고 라인 파밍에 집중하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
-      "우르곳": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "반격(E) 타이밍에 우르곳 E(경멸)로 넘겨지지 않게 거리 조절을 유지하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
-      "갱플랭크": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "반격(E)으로 갱플 Q를 막을 수 있지만 화약통은 못 막으니 통을 먼저 지우세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
       "가렌": {
         "wr": null,
         "delta2": null,
@@ -2808,22 +2532,9 @@ window.BANPICK_DATA.top = {
         "soloKill": null,
         "csAdv": null,
         "archetype": "late_turnaround"
-      },
-      "하이머딩거": {
-        "wr": null,
-        "delta2": null,
-        "gd15": -1907,
-        "games": null,
-        "patches": null,
-        "tip": "초반 포탑 압박이 극심하므로 도란 방패+재바 세팅으로 CS 손실만 최소화하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_trap"
       }
     },
-    "note": "26.23 상위권(4위). 지표상 신지드(66.7%), 우르곳(64.3%), 갱플랭크(63.0%), 가렌(58.1%), 말파이트(54.5%), 하이머딩거(15분 +1,907G) 강세",
+    "note": "반격(E)에 막히지 않는 스킬 딜 브루저와 도약(Q)을 끊는 뽀삐·원거리 견제에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -2846,10 +2557,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 47.83,
+      "wr": 48.12,
       "pr": 0.7,
-      "br": 23.34,
-      "games": 138
+      "br": 23.3,
+      "games": 133
     },
     "patchFlag": {
       "status": "nerf",
@@ -2868,7 +2579,7 @@ window.BANPICK_DATA.top = {
       "레넥톤"
     ],
     "matchupStats": {},
-    "note": "26.23 벼락폭풍검 너프 직격탄(39위). 방어력 탱커·체급 브루저 상대로 킬각 차단",
+    "note": "방어력 탱커와 초반 체급이 높은 브루저 상대로 킬각이 차단됨",
     "laneExtra": {},
     "rosterType": "joker"
   },
@@ -2892,9 +2603,9 @@ window.BANPICK_DATA.top = {
     "tier": "2티어",
     "stats": {
       "wr": 47.94,
-      "pr": 10.42,
-      "br": 23.48,
-      "games": 2042
+      "pr": 10.39,
+      "br": 23.54,
+      "games": 1969
     },
     "patchFlag": {
       "status": null,
@@ -2907,58 +2618,6 @@ window.BANPICK_DATA.top = {
     ],
     "counter": [],
     "matchupStats": {
-      "카밀": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "카밀 E(갈고리) 돌진을 해머 E(천둥 강타)로 밀쳐내는 반응 속도가 생명입니다.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
-      "갱플랭크": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "초반 평타 사거리로 화약통을 먼저 깨면서 주도권을 잡아야 합니다.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
-      "사이온": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "초반 킬각을 못 내면 방어력 1코어 이후 뚫기 어려워지므로 초반 압박이 필수입니다.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
-      "말파이트": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "6렙 전까지 말파이트 패시브 보호막을 계속 깨두고 6렙 궁 킬각을 조심하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
       "이렐리아": {
         "wr": null,
         "delta2": null,
@@ -2973,7 +2632,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 지표상 카밀(63.6%), 갱플랭크(60.3%), 사이온(58.8%), 말파이트(56.0%)가 매우 강하며 15분 골드는 이렐리아(+830G) 최강",
+    "note": "해머 E 밀치기 이후에도 재진입이 가능한 돌진 브루저(이렐리아)와 소환수 압박(요릭)에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -2995,10 +2654,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 50.23,
+      "wr": 50.0,
       "pr": 1.09,
-      "br": 0.84,
-      "games": 213
+      "br": 0.85,
+      "games": 206
     },
     "patchFlag": {
       "status": null,
@@ -3012,7 +2671,7 @@ window.BANPICK_DATA.top = {
     ],
     "counter": [],
     "matchupStats": {},
-    "note": "체력 비례 피해 브루저에 취약",
+    "note": "체력 비례 피해와 지속전 체급이 강한 브루저·원거리 카이팅에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -3035,10 +2694,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 51.21,
+      "wr": 51.3,
       "pr": 5.7,
-      "br": 1.27,
-      "games": 1117
+      "br": 1.29,
+      "games": 1080
     },
     "patchFlag": {
       "status": null,
@@ -3072,7 +2731,7 @@ window.BANPICK_DATA.top = {
         "archetype": "late_turnaround"
       }
     },
-    "note": "26.23 상위권(7위). 평타 차단(잭스·티모)과 초반 정면 맞다이 강자에 약함",
+    "note": "평타 차단(잭스·티모)과 초반 정면 맞다이 체급이 강한 브루저에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -3095,10 +2754,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 51.33,
-      "pr": 0.58,
-      "br": 2.04,
-      "games": 113
+      "wr": 51.35,
+      "pr": 0.59,
+      "br": 2.01,
+      "games": 111
     },
     "patchFlag": {
       "status": null,
@@ -3110,7 +2769,7 @@ window.BANPICK_DATA.top = {
     ],
     "counter": [],
     "matchupStats": {},
-    "note": "독 장판(W) 위에서도 CC 면제로 돌진하는 올라프가 천적",
+    "note": "독 장판(W) 위에서도 군중 제어 면역으로 돌진하는 올라프가 천적",
     "laneExtra": {},
     "rosterType": "joker"
   },
@@ -3133,10 +2792,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 48.72,
+      "wr": 48.13,
       "pr": 3.39,
-      "br": 2.85,
-      "games": 665
+      "br": 2.75,
+      "games": 642
     },
     "patchFlag": {
       "status": null,
@@ -3152,7 +2811,7 @@ window.BANPICK_DATA.top = {
       "이렐리아"
     ],
     "matchupStats": {},
-    "note": "26.23 천상계 피오라 카운터로 자주 기용. 유지력·라인 푸시 압박(요릭·나서스)과 맞포킹(제이스)에 약함",
+    "note": "유지력·라인 푸시 압박(요릭·나서스)과 맞포킹(제이스)에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -3176,10 +2835,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 50.22,
+      "wr": 49.32,
       "pr": 1.16,
-      "br": 0.25,
-      "games": 227
+      "br": 0.24,
+      "games": 219
     },
     "patchFlag": {
       "status": "buff",
@@ -3198,7 +2857,7 @@ window.BANPICK_DATA.top = {
       "라이즈"
     ],
     "matchupStats": {},
-    "note": "최근 Q·R 쿨타임 버프 후 후반 승률 최상위권. 초반 다이브·추격형 픽에 취약",
+    "note": "초반 약한 체급을 다이브·강한 추격으로 응징하는 돌진·견제 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -3222,10 +2881,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 53.38,
+      "wr": 53.1,
       "pr": 0.76,
-      "br": 0.45,
-      "games": 148
+      "br": 0.44,
+      "games": 145
     },
     "patchFlag": {
       "status": null,
@@ -3268,22 +2927,9 @@ window.BANPICK_DATA.top = {
         "soloKill": null,
         "csAdv": null,
         "archetype": "lane_dominate"
-      },
-      "다리우스": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "다리우스 E(선고)로 퀸 E가 끊기면 즉사합니다. E를 선진입용으로 절대 쓰지 마세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 지표상 이렐리아(67.7%, 15분 +1,932G), 티모(63.3%), 다리우스(59.0%)가 최강 카운터",
+    "note": "돌진·로밍을 따라잡는 이렐리아와 방어력 탱커(말파이트)·지속딜 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -3307,10 +2953,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 48.76,
-      "pr": 8.61,
-      "br": 5.3,
-      "games": 1688
+      "wr": 48.54,
+      "pr": 8.68,
+      "br": 5.31,
+      "games": 1646
     },
     "patchFlag": {
       "status": "buff",
@@ -3326,58 +2972,6 @@ window.BANPICK_DATA.top = {
       "베인"
     ],
     "matchupStats": {
-      "암베사": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "암베사의 기동성 때문에 Q3·W 적중이 어렵습니다. 포탑 쪽 벽각을 노려 반격하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
-      "가렌": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "가렌 침묵(Q)과 궁극기 고정 피해에 총공세(R) 상태가 매우 취약합니다. 반피 이하로 R을 쓰지 마세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
-      "갱플랭크": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "갱플 귤(W)이 크산테 R을 풀 수 있으므로 귤이 빠진 타이밍을 노리세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
-      "럼블": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "초반 마방 1코어(케이닉 루컨 등) 전까지 과열 딜교를 피하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
       "나르": {
         "wr": null,
         "delta2": null,
@@ -3392,7 +2986,7 @@ window.BANPICK_DATA.top = {
         "archetype": "lane_dominate"
       }
     },
-    "note": "26.23 W 버프. 지표상 암베사(61.9%), 가렌(61.8%), 갱플랭크(58.9%), 럼블(54.9%) 및 나르(15분 +563G)가 매우 강함",
+    "note": "돌진 차단(뽀삐)과 체력 비례·원거리 카이팅·소환수 압박 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -3415,10 +3009,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 52.89,
+      "wr": 52.45,
       "pr": 1.94,
-      "br": 0.7,
-      "games": 380
+      "br": 0.71,
+      "games": 368
     },
     "patchFlag": {
       "status": null,
@@ -3476,10 +3070,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 52.53,
-      "pr": 0.81,
+      "wr": 51.97,
+      "pr": 0.8,
       "br": 0.31,
-      "games": 158
+      "games": 152
     },
     "patchFlag": {
       "status": null,
@@ -3494,7 +3088,7 @@ window.BANPICK_DATA.top = {
       "베인"
     ],
     "matchupStats": {},
-    "note": "소환수로 Q(혀 채찍) 각을 원천 차단하는 요릭이 극상성",
+    "note": "소환수로 Q(혀 채찍) 각을 원천 차단하는 요릭과 원거리·체력 비례 딜러에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -3517,10 +3111,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "3티어",
     "stats": {
-      "wr": 45.22,
-      "pr": 0.8,
+      "wr": 46.98,
+      "pr": 0.79,
       "br": 0.13,
-      "games": 157
+      "games": 149
     },
     "patchFlag": {
       "status": null,
@@ -3536,7 +3130,7 @@ window.BANPICK_DATA.top = {
       "아칼리"
     ],
     "matchupStats": {},
-    "note": "26.23 피오라 라인전 카운터(+1,197G). 평타 차단(잭스)과 카이팅(나르)에 취약",
+    "note": "평타 차단(잭스)·초반 맞다이 강자(볼리베어)와 원거리 카이팅(나르)에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -3558,10 +3152,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 53.8,
-      "pr": 2.49,
+      "wr": 53.25,
+      "pr": 2.52,
       "br": 1.16,
-      "games": 487
+      "games": 477
     },
     "patchFlag": {
       "status": null,
@@ -3578,22 +3172,8 @@ window.BANPICK_DATA.top = {
       "크산테",
       "워윅"
     ],
-    "matchupStats": {
-      "티모": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "티모 실명(Q) 지속 시간 동안 딜이 0이 되므로 Q가 빠진 걸 확인하고 E+유체화로 진입하세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      }
-    },
-    "note": "26.23 지표상 티모(62.9%)도 실명으로 트린다미어 상대로 압도적 우위",
+    "matchupStats": {},
+    "note": "실명·원거리 카이팅과 초반 맞다이 강자(볼리베어)·방어력 탱커에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -3617,10 +3197,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "2티어",
     "stats": {
-      "wr": 50.98,
+      "wr": 51.11,
       "pr": 2.85,
       "br": 4.99,
-      "games": 559
+      "games": 540
     },
     "patchFlag": {
       "status": null,
@@ -3637,19 +3217,6 @@ window.BANPICK_DATA.top = {
       "나서스"
     ],
     "matchupStats": {
-      "모데카이저": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "6렙 이후 모데 궁극기 안에서는 버섯이 지워지므로 E 끌림 각을 절대 주지 마세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
       "사이온": {
         "wr": null,
         "delta2": null,
@@ -3662,35 +3229,9 @@ window.BANPICK_DATA.top = {
         "soloKill": null,
         "csAdv": null,
         "archetype": "late_turnaround"
-      },
-      "말파이트": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "말파이트 Q 포킹과 6렙 원콤을 버티기 위해 초반 마방·체력 아이템을 섞으세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      },
-      "이렐리아": {
-        "wr": null,
-        "delta2": null,
-        "gd15": -954,
-        "games": null,
-        "patches": null,
-        "tip": "실명(Q)을 이렐리아가 Q로 붙은 직후에 아껴 써야 맞딜을 버팁니다.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_trap"
       }
     },
-    "note": "26.23 지표상 모데카이저(59.5%), 사이온(57.0%), 말파이트(54.7%), 이렐리아(15분 +954G)가 강세",
+    "note": "군중 제어 면역 돌진(올라프)과 사거리·스킬 딜 위주 메이지에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -3714,10 +3255,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 50.93,
-      "pr": 3.58,
+      "wr": 51.1,
+      "pr": 3.6,
       "br": 4.82,
-      "games": 701
+      "games": 683
     },
     "patchFlag": {
       "status": null,
@@ -3732,22 +3273,8 @@ window.BANPICK_DATA.top = {
       "크산테",
       "요릭"
     ],
-    "matchupStats": {
-      "피오라": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "판테온 W 스턴이 피오라 응수(W)에 막히면 역기절 당하므로 Q 포킹 위주로 깎아두세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "late_turnaround"
-      }
-    },
-    "note": "26.23 상위권(12위). 지표상 피오라(59.4%)도 W 응수 구도로 판테온에게 강함",
+    "matchupStats": {},
+    "note": "방어력 탱커(말파이트)와 W 기절을 무시하는 저지불가 브루저(올라프)에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -3768,10 +3295,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "1티어",
     "stats": {
-      "wr": 51.62,
-      "pr": 5.68,
-      "br": 5.82,
-      "games": 1114
+      "wr": 51.91,
+      "pr": 5.65,
+      "br": 5.81,
+      "games": 1071
     },
     "patchFlag": {
       "status": null,
@@ -3788,61 +3315,8 @@ window.BANPICK_DATA.top = {
       "세트",
       "제이스"
     ],
-    "matchupStats": {
-      "아트록스": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "아트록스 Q3타나 W 사슬 끊김 타이밍에 응수(W)를 맞추는 심리전이 핵심입니다.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
-      "가렌": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "가렌 Q 침묵 모션을 응수(W)로 막으면 딜교가 크게 유리해집니다.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
-      "레넥톤": {
-        "wr": null,
-        "delta2": null,
-        "gd15": null,
-        "games": null,
-        "patches": null,
-        "tip": "레넥톤 강화 W 스턴을 응수(W)로 반사하는 타이밍 싸움입니다.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_dominate"
-      },
-      "트런들": {
-        "wr": null,
-        "delta2": null,
-        "gd15": -1197,
-        "games": null,
-        "patches": null,
-        "tip": "초반 정면 맞다이는 밀리므로 Q 급소 견제로 치고 빠지며 1코어 이후를 보세요.",
-        "firstTower": null,
-        "plates": null,
-        "soloKill": null,
-        "csAdv": null,
-        "archetype": "lane_trap"
-      }
-    },
-    "note": "26.23 상위권(8위). 지표상 아트록스(57.0%), 가렌(56.4%), 레넥톤(53.3%), 트런들(15분 +1,197G) 및 천상계 케넨이 강세",
+    "matchupStats": {},
+    "note": "응수(W) 심리전을 피하며 사거리 밖에서 일방 견제하는 원거리 픽에 취약",
     "laneExtra": {},
     "rosterType": "main"
   },
@@ -3866,10 +3340,10 @@ window.BANPICK_DATA.top = {
     ],
     "tier": "4티어",
     "stats": {
-      "wr": 47.37,
-      "pr": 1.16,
-      "br": 1.98,
-      "games": 228
+      "wr": 47.11,
+      "pr": 1.19,
+      "br": 1.99,
+      "games": 225
     },
     "patchFlag": {
       "status": null,
@@ -3885,7 +3359,7 @@ window.BANPICK_DATA.top = {
       "라이즈"
     ],
     "matchupStats": {},
-    "note": "포탑을 장막·스택·원거리 스킬로 손쉽게 지우는 픽에 약함",
+    "note": "포탑을 장막·스택·원거리 스킬로 손쉽게 지우는 픽에 취약",
     "laneExtra": {},
     "rosterType": "joker"
   }
